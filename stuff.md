@@ -114,6 +114,10 @@ for the security and privacy ones, there's [a whole evening](/blog/one-boring-ev
 - [Call of the Night](https://anilist.co/anime/141391): a boy who can't sleep meets a vampire, and the city at night is the best part.
 - [To Me, the One Who Loved You](https://anilist.co/anime/139311) and [To Every You I've Loved Before](https://anilist.co/anime/139310): two films about the same boy in parallel worlds. the ending changes depending on which one you watch first, so choose carefully. or don't.
 - [The Wind Rises](https://anilist.co/anime/16662): he only wants to build beautiful airplanes. the world wants them for war.
+- [Girls' Last Tour](https://anilist.co/anime/99420): the world already ended. two girls ride through what's left of it, looking for fuel and their next bowl of soup.
+- [Kaguya-sama: Love is War](https://anilist.co/anime/101921): two geniuses like each other, and each one is trying to make the other say it first.
+- [Clannad](https://anilist.co/anime/2167): a delinquent meets a girl who's repeating the school year, and his life starts to change. then comes [After Story](https://anilist.co/anime/4181).
+- [Saint Cecilia and Pastor Lawrence](https://anilist.co/anime/150972): the whole town looks up to the saint. only the pastor knows she's hopeless once everyone goes home.
 
 <p id="films">films:</p>
 
