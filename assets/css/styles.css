@@ -139,7 +139,7 @@ select {
 .avatar {
   display: block;
   margin-bottom: 16px;
-  border-radius: 50%;
+  border-radius: 8px;
 }
 
 .lead {
