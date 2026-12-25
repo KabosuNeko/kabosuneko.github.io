@@ -64,13 +64,12 @@
         80: 'Light showers', 81: 'Showers', 82: 'Violent showers', 85: 'Snow showers', 86: 'Snow showers',
         95: 'Thunderstorm', 96: 'Thunderstorm with hail', 99: 'Thunderstorm with hail'
     };
-    // Remembered between runs. The visitor's own location is asked for only when they press a button.
-    var campPlace = { place: DEFAULT_PLACE, note: 'Showing ' + DEFAULT_PLACE.label + '. "Use my location" looks up yours.' };
+    var campPlace = null; // null until a button picks a place: nothing is requested before that
     var campRun = 0;
 
     function storeGet(key, ttl) {
         try {
-            var raw = localStorage.getItem(key);
+            var raw = sessionStorage.getItem(key);
             if (!raw) return null;
             var v = JSON.parse(raw);
             if (!v || Date.now() - v.t > ttl) return null;
@@ -78,8 +77,18 @@
         } catch (e) { return null; }
     }
 
+    // Keys hold the visitor's rough location, so they must not outlive the tab.
     function storeSet(key, data) {
-        try { localStorage.setItem(key, JSON.stringify({ t: Date.now(), d: data })); } catch (e) {}
+        try { sessionStorage.setItem(key, JSON.stringify({ t: Date.now(), d: data })); } catch (e) {}
+    }
+
+    // Earlier versions kept those keys in localStorage for good.
+    function forgetOldPlaces() {
+        try {
+            Object.keys(localStorage).forEach(function (key) {
+                if (/^v1:(wx|camp|mirror)/.test(key)) localStorage.removeItem(key);
+            });
+        } catch (e) {}
     }
 
     function fetchJson(url, ms) {
@@ -365,7 +374,9 @@
             body.setAttribute('aria-busy', 'true');
             body.textContent = '';
             body.appendChild(line('meta', 'Looking for you…'));
+            campPlace = null; // a radius change must wait for the new place
             return locate().then(function (found) {
+                if (run !== campRun) return; // another button was pressed meanwhile
                 campPlace = found;
                 return runCampCheck(false);
             });
@@ -405,13 +416,18 @@
         });
 
         greet();
+        forgetOldPlaces();
 
         if (document.getElementById('campBody')) {
             var radius = document.getElementById('campRadius');
-            if (radius) radius.addEventListener('change', function () { runCampCheck(false); });
+            if (radius) radius.addEventListener('change', function () { if (campPlace) runCampCheck(false); });
+            var fixed = document.getElementById('campDefault');
+            if (fixed) fixed.addEventListener('click', function () {
+                campPlace = { place: DEFAULT_PLACE, note: 'Showing ' + DEFAULT_PLACE.label + '.' };
+                runCampCheck(false);
+            });
             var relocate = document.getElementById('campLocate');
             if (relocate) relocate.addEventListener('click', function () { runCampCheck(true); });
-            runCampCheck(false);
         }
     });
 })();

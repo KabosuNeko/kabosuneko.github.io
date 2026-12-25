@@ -27,7 +27,7 @@
     <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/css/styles.css?v=11">
-    <script src="/assets/js/app.js?v=5" defer></script>
+    <script src="/assets/js/app.js?v=6" defer></script>
 </head>
 
 <body>
@@ -51,10 +51,13 @@
                 <option value="50000" selected>50 km</option>
                 <option value="100000">100 km</option>
             </select>
+            <button id="campDefault" type="button">Show Hanoi</button>
             <button id="campLocate" type="button">Use my location</button>
         </div>
 
-        <div id="campBody" aria-live="polite"></div>
+        <div id="campBody" aria-live="polite">
+            <p class="meta">Pick a place. Only then does this page ask Open-Meteo for the weather and OpenStreetMap for the camp sites.</p>
+        </div>
 
         <noscript>
             <p>This page needs JavaScript: it reads the

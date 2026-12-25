@@ -53,7 +53,7 @@ Browsers cache both. When new HTML depends on the change, raise `?v=` in the han
 
 In `assets/js/app.js`:
 
-- `DEFAULT_PLACE` is where the camp check starts.
+- `DEFAULT_PLACE` is the place behind the "Show Hanoi" button. The button text is in `camp/index.html`.
 - `CACHE_V` goes up when a cached object changes shape.
 - Weather comes from Open-Meteo, camp sites from OpenStreetMap through Overpass. No keys, but both licences
   require the credit on the page.

@@ -57,8 +57,8 @@ Ratios are against the page.
 - The lightbox uses the page colour and text buttons, and works by click and by arrow keys.
 - The camp check paints the forecast as soon as it arrives instead of waiting for the camp list, names
   the place it fell back to, and says so when a service does not answer.
-- The camp check asks for a location only on a button press. A permission prompt on arrival is the first
-  thing a visitor would see, before knowing what it is for.
+- The camp check requests nothing until a button is pressed, and asks for a location only on "Use my
+  location". What it caches holds a rough location, so it lives in `sessionStorage` and goes with the tab.
 - Pages may load only their own files, and links do not tell the next site where the reader came from. The
   browser enforces both, so an outside request cannot slip in by accident. The camp check names the three
   services it needs.
