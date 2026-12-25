@@ -1,15 +1,18 @@
 # Nainne
 
-Personal page and photo gallery, served as static files by GitHub Pages at
+Personal page, photo gallery and blog, served as static files by GitHub Pages at
 https://nainne.living-the.life/ (the domain in `CNAME`).
 
-No build step, no dependencies, no framework. Plain HTML, CSS, and JavaScript.
+No dependencies, no framework. Plain HTML, CSS, and JavaScript. Blog posts are Markdown, turned into HTML by
+`build.sh` before a commit; GitHub Pages only serves files.
 
 ## Files
 
     index.html          projects and contact
     gallery/index.html  photo gallery
     camp/index.html     camp check: weather and nearby camp sites
+    blog/               posts as .md, and the HTML that build.sh makes from them
+    build.sh            blog generator, needs cmark
     404.html            error page
     robots.txt          crawler policy
     sitemap.xml         indexable URLs
@@ -19,6 +22,25 @@ No build step, no dependencies, no framework. Plain HTML, CSS, and JavaScript.
     assets/fonts/       Inter and Newsreader subsets with their OFL licences
     assets/img/         logo, avatar, mascots
     assets/gallery/     photos and their display variants
+
+## Writing a post
+
+1. Create `blog/<name>.md`. The file name becomes the address, `/blog/<name>/`. Start with three lines,
+   then write Markdown:
+
+       # Title
+       2026-12-25
+       One sentence that says what the post is about.
+
+2. Run `./build.sh` (needs `cmark`), look at it with the local server, and commit the `.md` and the HTML
+   together. Forgetting to run it means the change does not show up.
+
+There are no posts yet, so nothing links to the blog. With the first one, add
+`<a class="meta" href="blog/">Blog</a>` before the clock in `index.html`, and `/blog/` to `sitemap.xml`.
+
+`cmark` has no table syntax; write an HTML `<table>` in the Markdown when one is needed. To delete or
+rename a post, remove its old `blog/<name>/` directory as well. The page head in `build.sh` is a copy of
+the other pages' head, so change both.
 
 ## Adding a photo
 
@@ -47,9 +69,9 @@ The first photo in the grid loads eagerly with `fetchpriority="high"`; the rest 
 with a radius switch (10/50/100 km) and a seven day forecast. Nadeshiko links to it from every
 other page; on this one she is a button that re-runs the lookup.
 
-The page asks the browser for a location when it loads and again if you press "Use my location"; it
-waits 2.5 s at most and falls back to `DEFAULT_PLACE` in `assets/js/app.js` (Hanoi), naming the place
-it used. The forecast paints as soon as it arrives, so a slow camp list never holds it back.
+The page opens on `DEFAULT_PLACE` in `assets/js/app.js` (Hanoi) and says so. It asks the browser for a
+location only when the visitor presses "Use my location" or Nadeshiko, waits 15 s at most, and goes back
+to the default place, with a message, if there is no answer. The forecast paints as soon as it arrives, so a slow camp list never holds it back.
 
 Two keyless services are involved, and both licences require the attribution the page displays:
 

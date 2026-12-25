@@ -9,6 +9,8 @@ not from boxes or colour. The two Yuru Camp mascots are the only ornament and th
   voice in the one place that can carry it.
 - Inter for everything else: section heading 20px/600, lead 17px/400, body 15px/420, row name 15px/600,
   secondary text 13px. Line height 1.55, tracking 0.01em.
+- Blog posts are set looser, 16px with a line height of 1.7 and 20px between paragraphs: rows are scanned,
+  posts are read.
 - Sizes are in rem, so a reader's own font size is respected.
 - Newsreader ships without its optical size axis: the file with it is 61 KB instead of 24 KB for a
   handful of words.
@@ -54,7 +56,15 @@ Ratios are against the page.
 - The lightbox uses the page colour and text buttons, and works by click and by arrow keys.
 - The camp check paints the forecast as soon as it arrives instead of waiting for the camp list, names
   the place it fell back to, and says so when a service does not answer.
+- The camp check asks for a location only on a button press. A permission prompt on arrival is the first
+  thing a visitor would see, before knowing what it is for.
 - The OpenStreetMap and Open-Meteo credit is a licence condition, not decoration.
+- Blog posts are Markdown files and the HTML is committed. One short script and `cmark` do the work, so
+  deploying is still a plain push and the site does not depend on a generator to keep running.
+- Blog pages load no JavaScript. That leaves out the clock and the greeting, so they have no mascots:
+  they are for reading.
+- The blog is linked from the top bar once it has a post, never before: an empty list is a placeholder.
+  The mascots already have their two places.
 - The 404 page has the same header and mascots, so an error does not look like another site.
 
 ## Constraints
@@ -62,5 +72,6 @@ Ratios are against the page.
 - No shadows, gradients or animation. Hover changes an underline or a border colour, never size or
   position. With nothing moving, reduced motion needs no special case.
 - WCAG AA text contrast in both schemes, visible keyboard focus, touch targets from 44px.
-- No framework, build step, dependency or third-party font request.
+- No framework, dependency or third-party font request. The only build is `build.sh`, run by hand for
+  the blog.
 - No invented content: no made-up numbers, testimonials or placeholder sections.

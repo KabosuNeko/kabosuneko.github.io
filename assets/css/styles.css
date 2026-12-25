@@ -119,16 +119,22 @@ select {
 .bar {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  gap: 16px;
   height: 44px;
   padding: 0 20px;
   border-bottom: 1px solid var(--line);
 }
 
-.home {
+.bar > :first-child {
+  margin-right: auto;
+}
+
+.bar a {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
+  min-width: 44px;
   height: 44px;
   text-decoration: none;
 }
@@ -243,12 +249,61 @@ section {
   color: var(--muted);
 }
 
-.home:hover,
+.bar a:hover,
 .row:hover .row-name,
 .mascot:hover span {
   color: var(--heading);
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+.posts {
+  margin-top: 24px;
+}
+
+h1 + .lead + .meta {
+  margin-top: 8px;
+}
+
+.post {
+  margin-top: 40px;
+  font-size: 1rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.post > * + * {
+  margin-top: 20px;
+}
+
+.post h2 {
+  margin-top: 56px;
+}
+
+.post ul,
+.post ol {
+  padding-left: 20px;
+}
+
+.post li + li {
+  margin-top: 12px;
+}
+
+.post img {
+  max-width: 100%;
+  height: auto;
+}
+
+.post pre {
+  padding: 16px;
+  overflow-x: auto;
+  border-radius: 8px;
+  background: var(--fill);
+}
+
+.post code {
+  font-family: ui-monospace, monospace;
+  font-size: 0.875rem;
 }
 
 .camp-controls {
