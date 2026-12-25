@@ -39,6 +39,8 @@
   --heading: #171717;
   --text: #383838;
   --muted: #6b6b6b;
+  --accent: #8a6700;
+  --fill: #f3f3f3;
   --gap: 80px;
 }
 
@@ -49,6 +51,8 @@
     --heading: #ffffff;
     --text: #f8f8f8;
     --muted: #a4a4a4;
+    --accent: #eed55b;
+    --fill: #262626;
   }
 }
 
@@ -86,6 +90,16 @@ a {
   color: inherit;
 }
 
+button,
+select {
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+}
+
 :focus-visible {
   outline: 2px solid var(--heading);
   outline-offset: 2px;
@@ -94,6 +108,12 @@ a {
 .meta {
   color: var(--muted);
   font-size: 0.8125rem;
+}
+
+/* 44px tall touch target for a link in small text. */
+.meta a {
+  display: inline-block;
+  padding: 12px 0;
 }
 
 .bar {
@@ -105,6 +125,14 @@ a {
   border-bottom: 1px solid var(--line);
 }
 
+.home {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  text-decoration: none;
+}
+
 #clock {
   font-variant-numeric: tabular-nums;
 }
@@ -113,6 +141,10 @@ a {
   max-width: 640px;
   margin: 0 auto;
   padding: var(--gap) 20px;
+}
+
+.wide {
+  max-width: 1092px;
 }
 
 .intro {
@@ -168,6 +200,12 @@ a {
   border-top: 1px solid var(--line);
 }
 
+.mascot[aria-current] span {
+  padding-top: 7px;
+  border-top: 2px solid var(--accent);
+  color: var(--heading);
+}
+
 section {
   margin-top: var(--gap);
 }
@@ -205,11 +243,74 @@ section {
   color: var(--muted);
 }
 
+.home:hover,
 .row:hover .row-name,
 .mascot:hover span {
   color: var(--heading);
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+.camp-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 48px 0 32px;
+}
+
+.camp-controls select,
+.camp-controls button {
+  height: 44px;
+  padding: 0 12px;
+  border-radius: 8px;
+  background: var(--fill);
+  font-size: 1rem;
+}
+
+#campBody > p {
+  margin-bottom: 4px;
+}
+
+#campBody h2 {
+  margin: 48px 0 10px;
+}
+
+.camp-temp {
+  color: var(--heading);
+  font-size: 2.125rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.camp-credit {
+  margin-top: 32px;
+  border-top: 1px solid var(--line);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+th {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 420;
+}
+
+th,
+td {
+  padding: 10px 16px 10px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+th:nth-child(n + 3),
+td:nth-child(n + 3) {
+  padding-right: 0;
+  text-align: right;
 }
 
 @media (max-width: 600px) {
