@@ -36,7 +36,7 @@ everything else on this site is me talking. this page is things other people mad
 - [Writing](https://blog.evanchen.cc/writing/): a math person who still hates english class explains why he changed his mind about writing.
 - [The Whispering Earring](https://web.archive.org/web/20121008025245/http://squid314.livejournal.com/332946.html): a very short story about an earring that always gives you good advice. its first advice is to take it off. it's from 2012, ten years before chatgpt.
 - [GPT is Getting Worse](https://franklantz.substack.com/p/gpt-is-getting-worse): from 2023. the old models were weird, and the weird was the good part.
-- [Does your AI perform badly because you are a bad person?](https://nataliercargill.substack.com/p/does-your-ai-perform-badly-because): someone asks claude for the same terrible letter five times, a little less sorry each time.
+- [Does your AI perform badly because you are a bad person?](https://nataliercargill.substack.com/p/does-your-ai-perform-badly-because): the author plays a man convicted of assaulting his wife, in five versions, each less sorry than the last. they all ask claude for the same letter. the less sorry he is, the less it tries to help. it's one small test, not proof.
 
 <h2 id="sites">sites i like</h2>
 
@@ -160,14 +160,14 @@ for the security and privacy ones, there's [a whole evening](/blog/one-boring-ev
 - [Hoa](https://pmstudios.itch.io/hoa): a small hand-painted platformer by a vietnamese studio.
 - [Persona 3](https://en.wikipedia.org/wiki/Persona_3): school by day, a tower full of monsters at midnight, and about a year to live it.
 - [Kara no Shoujo](https://vndb.org/v810): a detective in 1956 tokyo, a string of murders, and a girl who asks him to find her true self. gory, and adults only.
-- [Until Then](https://untilthengame.com/): a student in the philippines, a disaster that hit the whole world, and the feeling that all of this happened before.
+- [Until Then](https://untilthengame.com/): a student in the philippines keeps feeling like he's been here before.
 - [Signalis](https://rose-engine.org/signalis/): an android looks for her missing pilot in a mine full of androids gone wrong. survival horror, the old kind.
 - [Ultrakill](https://hakita.itch.io/ultrakill-prelude): you're a machine that runs on blood, so you go to hell to get more. be fast. the link is a free demo.
 - [Omori](https://www.omori-game.com/en): a boy who never leaves the house, and the dream world he goes to instead. it deals with depression and suicide, so know that before you start.
-- [Disco Elysium](https://discoelysium.com/): a detective with no idea who he is has to solve a murder.
+- [Disco Elysium](https://discoelysium.com/): there's a murder to solve, and the detective can't remember his own name. the detective is you.
 - [OneShot](https://en.wikipedia.org/wiki/OneShot): a kid carries the sun to the top of a tower. the sun is a lightbulb, and the game knows you're there.
-- [In Other Waters](https://www.fellowtraveller.games/in-other-waters): you're the AI that guides a stranded scientist through an alien ocean.
-- [A Space for the Unbound](https://www.togeproductions.com/project/a-space-for-the-unbound/): a boy, his girlfriend, and some strange powers in indonesia at the end of the 90s.
+- [In Other Waters](https://www.fellowtraveller.games/in-other-waters): a scientist is stranded in an alien ocean, and you're the AI she has to trust.
+- [A Space for the Unbound](https://www.togeproductions.com/project/a-space-for-the-unbound/): two teenagers in 90s indonesia get strange powers. it goes about as well as you'd expect.
 - [FAR: Lone Sails](https://www.far-game.com/): you cross a dried-out ocean in one odd vehicle, and you keep it moving.
 - [Hello Charlotte](https://etherane.itch.io/hello-charlotte-ep1): charlotte is a puppet, and you're the one controlling her. keep her safe. or don't.
 
