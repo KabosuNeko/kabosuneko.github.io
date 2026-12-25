@@ -1,5 +1,5 @@
 # please track me like everyone else
-2024-02-03
+2024-02-03, updated 2026
 i tried every privacy tip i could find, and all i got was easier to recognize.
 
 i used to have a vpn on 24/7. i tried to use Tor Browser, Mullvad Browser and LibreWolf as my normal, everyday browser. if a privacy tip existed on the internet, i had probably done it.
@@ -25,20 +25,6 @@ even the way you move your mouse can give you away: researchers have [spent year
 i don't think you can disappear from the internet and still use it like a normal person. you can be less interesting, though, and that's a lot less work.
 
 Tor Browser is the serious version of this idea. it tries to make its users look alike, and even they [say](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) that making everyone identical is practically impossible.
-
-## do this shit first
-
-before you touch a single privacy setting, do the dull part:
-
-- get a password manager, a real one that lives outside your browser.
-- let it make a long, different password for every site. you only have to remember the one that opens it.
-- turn on 2fa, starting with your email. even a plain SMS code [stopped every automated bot](https://security.googleblog.com/2019/05/new-research-how-effective-is-basic.html) in a google study.
-- save the recovery codes somewhere that isn't your phone.
-- install the updates. yes, the ones you've been [snoozing](https://www.cisa.gov/secure-our-world/update-software).
-
-yes, this is security and not privacy. but nobody needs to fingerprint your browser if your password is your dog's name and a 1.
-
-this part is just my opinion, but i really think one evening of this does more for a normal person than a month of the stuff i used to do. it also breaks zero websites.
 
 ## when i leave the house
 

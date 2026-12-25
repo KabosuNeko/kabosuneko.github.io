@@ -1,6 +1,7 @@
 #!/bin/sh
 # Turn each blog/<name>.md into blog/<name>/index.html and list them in blog/index.html.
 # Needs cmark. The first three lines of a post are "# Title", YYYY-MM-DD and a one-sentence summary.
+# The date may be followed by ", updated YYYY".
 set -eu
 cd "$(dirname "$0")"
 
@@ -52,7 +53,8 @@ rows=$(
     for post in blog/*.md; do
         name=$(basename "$post" .md)
         title=$(sed -n '1s/^# //p' "$post" | escape)
-        date=$(sed -n '2{/^[0-9]\{4\}-[0-9][0-9]-[0-9][0-9]$/p;}' "$post")
+        dates=$(sed -n '2{/^[0-9]\{4\}-[0-9][0-9]-[0-9][0-9]\(, updated [0-9]\{4\}\)\{0,1\}$/p;}' "$post")
+        date=${dates%%,*}
         summary=$(sed -n 3p "$post" | escape)
         if [ -z "$title" ] || [ -z "$date" ] || [ -z "$summary" ]; then
             echo "$post: the first three lines must be '# Title', YYYY-MM-DD and a summary" >&2
@@ -63,7 +65,7 @@ rows=$(
         page "$title" "$summary" "/blog/$name/" article > "blog/$name/index.html" <<EOF
 <h1>$title</h1>
 <p class="lead">$summary</p>
-<p class="meta"><time datetime="$date">$date</time></p>
+<p class="meta"><time datetime="$date">$date</time>${dates#"$date"}</p>
 <article class="post">
 $body
 </article>
@@ -77,7 +79,7 @@ rows=$(echo "$rows" | sort -r | cut -c11-)
 
 page Blog "Notes on the things Nainne builds." /blog/ website > blog/index.html <<EOF
 <h1>Blog</h1>
-<p class="lead">this is where i talk to myself. most of these were written a long time ago, i just only recently felt like posting them.</p>
+<p class="lead">this is where i talk to myself. most of these are old, i just only recently felt like cleaning them up, updating them and posting them.</p>
 <ul class="rows posts">
 $rows
 </ul>

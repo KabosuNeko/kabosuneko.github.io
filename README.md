@@ -32,6 +32,8 @@ No dependencies, no framework. Plain HTML, CSS, and JavaScript. Blog posts are M
        2026-12-25
        One sentence that says what the post is about.
 
+   For an old post brought up to date, write the date line as `2024-02-03, updated 2026`.
+
 2. Run `./build.sh` (needs `cmark`), look at it with the local server, and commit the `.md` and the HTML
    together. Forgetting to run it means the change does not show up.
 
