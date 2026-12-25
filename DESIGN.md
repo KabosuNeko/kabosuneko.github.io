@@ -55,10 +55,10 @@ Ratios are against the page.
 - Contact rows show the address itself, so it can be read and copied with scripts off.
 - The forecast is a table, since it is one: named columns say what each number is.
 - The lightbox uses the page colour and text buttons, and works by click and by arrow keys.
-- The camp check paints the forecast as soon as it arrives instead of waiting for the camp list, names
-  the place it fell back to, and says so when a service does not answer.
-- The camp check requests nothing until a button is pressed, and asks for a location only on "Use my
-  location". What it caches holds a rough location, so it lives in `sessionStorage` and goes with the tab.
+- The camp check paints the forecast as soon as it arrives instead of waiting for the camp list, and
+  says so when a service does not answer.
+- The camp check requests nothing until "Use my location" is pressed, and nothing without a location. What
+  it caches holds a rough location, so it lives in `sessionStorage` and goes with the tab.
 - Pages may load only their own files, and links do not tell the next site where the reader came from. The
   browser enforces both, so an outside request cannot slip in by accident. The camp check names the three
   services it needs.
