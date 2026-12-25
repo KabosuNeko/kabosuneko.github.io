@@ -20,6 +20,9 @@ GitHub Pages serves the files.
 The page head, the links row and the footer exist in `build.sh` and in the four hand-written pages. Change
 them together.
 
+The browser blocks everything a page's `Content-Security-Policy` does not name. Only the camp check may
+contact other sites, so a new service has to be added to its `connect-src`.
+
 ## Write a post
 
 Create `blog/<name>.md`. It becomes `/blog/<name>/`. The first three lines are fixed:

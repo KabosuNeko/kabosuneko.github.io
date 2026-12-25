@@ -16,6 +16,8 @@ page() {
 <html lang="en">
 <head>
     <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+    <meta name="referrer" content="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>$1 - Nainne</title>
     <meta name="description" content="$2">
@@ -58,8 +60,8 @@ links() {
     <a href="/">home</a>
     <a href="/blog/">blog</a>
     <a href="/gallery/">photos</a>
-    <a href="/camp/">camp</a>
     <a href="/stuff/">stuff</a>
+    <a href="/camp/">camp</a>
     <a href="/why/">why</a>
 </nav>
 EOF

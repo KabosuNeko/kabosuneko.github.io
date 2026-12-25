@@ -59,6 +59,9 @@ Ratios are against the page.
   the place it fell back to, and says so when a service does not answer.
 - The camp check asks for a location only on a button press. A permission prompt on arrival is the first
   thing a visitor would see, before knowing what it is for.
+- Pages may load only their own files, and links do not tell the next site where the reader came from. The
+  browser enforces both, so an outside request cannot slip in by accident. The camp check names the three
+  services it needs.
 - The OpenStreetMap and Open-Meteo credit is a licence condition, not decoration.
 - Blog posts are Markdown files and the HTML is committed. One short script and `cmark` do the work, so
   deploying is still a plain push and the site does not depend on a generator to keep running.
