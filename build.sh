@@ -32,20 +32,26 @@ page() {
     <link rel="icon" type="image/png" href="/assets/img/logo.png">
     <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/assets/css/styles.css?v=9">
+    <link rel="stylesheet" href="/assets/css/styles.css?v=10">
 </head>
 <body>
     <main class="wrap">
 $(links "$3")
 $(cat)
     </main>
+
+    <footer class="mascots">
+        <img src="/assets/img/nadeshiko.webp" alt="" width="64" height="96" loading="lazy">
+        <p class="meta">the words and code here are <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a><br>everything i know came from somebody. pass it on.</p>
+        <img src="/assets/img/rin.webp" alt="" width="64" height="96" loading="lazy">
+    </footer>
 </body>
 </html>
 EOF
 }
 
 # links <path>: the row at the top of every page, with that page marked as current.
-# The four hand-written pages carry a copy of it.
+# The four hand-written pages carry a copy of it, and of the footer.
 links() {
     sed "s|href=\"$1\"|& aria-current=\"page\"|" <<'EOF'
 <nav class="meta links">

@@ -43,9 +43,11 @@ Ratios are against the page.
 
 ## Decisions and reasons
 
-- Mascots look over the bottom edge of the page, as decoration. Both drawings are cut flat at the
-  bottom, so the edge hides the cut. They used to be the links to the camp check and the gallery, which
-  made it hard to tell that they were a menu.
+- Mascots look over the bottom edge of every page, as decoration, one at each side of the column. Both
+  drawings are cut flat at the bottom, so the edge hides the cut. They used to be the links to the camp
+  check and the gallery, which made it hard to tell that they were a menu.
+- Between them is a small note about rights: CC0 for the words and code, or the photos' copyright in the
+  gallery. It does not say "all content", because the photos and the drawings are not CC0.
 - Nadeshiko's greeting is a line of text in a reserved space above her: nothing moves when it appears.
 - Projects are rows with a full-width target. Descriptions stay on phones, because the names alone say
   nothing about the projects.
@@ -60,9 +62,8 @@ Ratios are against the page.
 - The OpenStreetMap and Open-Meteo credit is a licence condition, not decoration.
 - Blog posts are Markdown files and the HTML is committed. One short script and `cmark` do the work, so
   deploying is still a plain push and the site does not depend on a generator to keep running.
-- Blog pages load no JavaScript. That leaves out the greeting, so they have no mascots:
-  they are for reading.
-- The 404 page has the same header and mascots, so an error does not look like another site.
+- Blog pages load no JavaScript, so their mascots do not say hello.
+- The 404 page has the same header and footer, so an error does not look like another site.
 
 ## Constraints
 

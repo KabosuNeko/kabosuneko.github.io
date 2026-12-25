@@ -149,19 +149,36 @@ select {
   line-height: 1.5;
 }
 
-/* Both drawings are cut flat at the bottom, so they look over the bottom edge of the page. */
+/* Both drawings are cut flat at the bottom, so they look over the bottom edge of the page.
+   Their outer sides have no transparent margin: they line up with the column as they are. */
 .mascots {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 20px;
   text-align: center;
 }
 
-.mascots p {
-  min-height: 28px;
+.mascots img {
+  display: block;
+  align-self: end;
 }
 
-.mascots img {
-  height: 96px;
-  margin: 0 8px;
-  vertical-align: bottom;
+/* Inline, so the padding makes it easy to tap without pushing the lines apart. */
+.mascots a {
+  display: inline;
+  margin: 0 -12px;
+  padding: 14px 12px;
+  white-space: nowrap;
+}
+
+.greeting {
+  grid-column: 1 / -1;
+  min-height: 2.15em;
+  text-align: left;
 }
 
 section {
