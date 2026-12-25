@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>your extensions are a name tag - Nainne</title>
+    <meta name="description" content="one privacy extension helps you. a whole collection introduces you.">
+    <meta property="og:title" content="your extensions are a name tag - Nainne">
+    <meta property="og:description" content="one privacy extension helps you. a whole collection introduces you.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://nainne.living-the.life/blog/name-tag/">
+    <meta property="og:image" content="https://nainne.living-the.life/assets/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://nainne.living-the.life/blog/name-tag/">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#171717" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/png" href="/assets/img/logo.png">
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+    <header class="bar">
+        <a class="meta" href="/">
+            <img src="/assets/img/logo-40.webp" alt="" width="20" height="20">
+            Nainne
+        </a>
+        <a class="meta" href="/blog/">Blog</a>
+    </header>
+
+    <main class="wrap">
+<h1>your extensions are a name tag</h1>
+<p class="lead">one privacy extension helps you. a whole collection introduces you.</p>
+<p class="meta"><time datetime="2024-10-20">2024-10-20</time>, updated 2026</p>
+<article class="post">
+<p>i already wrote about <a href="/blog/please-track-me/">trying too hard</a> to be private. extensions deserve their own post, because they're the easiest way to do it. one click, one more shield icon, and you feel safer.</p>
+<h2>how a website sees them</h2>
+<p>a website can't just ask for your list of extensions. it can knock, though. many extensions have files that any page is allowed to load, so the page tries to load them. if one loads, the extension is there.</p>
+<p>a <a href="https://arxiv.org/abs/1808.07359">2018 study</a> tried this on real visitors to their site, looking for almost 17,000 chrome extensions. among people who had at least one they could detect, 54.86% had a combination nobody else in the study had.</p>
+<p>that's more than half, from extensions alone. no screen size, no fonts, no cookies. (these were people who clicked a button to get tested, so probably a nerdier crowd than average. my crowd.)</p>
+<p>firefox fixes this by giving each extension a random id, so a page doesn't know which door to knock on. very clever. then a <a href="https://www.cse.chalmers.se/~andrei/ndss19.pdf">2019 study</a> pointed out that if an extension leaks that id by putting something on the page, the site now has a random number that belongs to you and nobody else.</p>
+<p>you got a name tag with a serial number.</p>
+<h2>so delete everything?</h2>
+<p>no, and this is the part people leave out.</p>
+<p>the same 2018 study looked at four privacy extensions: AdBlock, Disconnect, Ghostery and Privacy Badger. leave those four out of the count, and about 49% of people were unique. put them back in, and it's about 55%. so yes, they make you easier to recognize. a bit.</p>
+<p>they also got rid of most third-party cookies, and with nothing installed there were about 67 of those per site. so the researchers concluded that privacy extensions do more good than harm, and that a single good blocker is a fair trade.</p>
+<p>one. they didn't say eleven. stacking them didn't even always help: Disconnect and Ghostery together let more cookies through than Ghostery alone, and the researchers couldn't explain why.</p>
+<p>arkenfox, a very serious firefox config, has <a href="https://github.com/arkenfox/user.js/wiki/4.1-Extensions">a page</a> of extensions you don't need.</p>
+<p>even LibreWolf, a browser made for privacy people, <a href="https://librewolf.net/docs/faq/">says</a> in its own FAQ not to install too many add-ons, because each one can be a security hole and can make you stand out.</p>
+<h2>what i have now</h2>
+<p>for privacy: uBlock Origin, with the default lists.</p>
+<p>that's the list.</p>
+</article>
+    </main>
+</body>
+</html>
