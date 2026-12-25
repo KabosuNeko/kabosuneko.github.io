@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>firefox was mostly fine without me - Nainne</title>
+    <meta name="description" content="i put everyone's firefox tweaks in one file. it got worse with every line.">
+    <meta property="og:title" content="firefox was mostly fine without me - Nainne">
+    <meta property="og:description" content="i put everyone's firefox tweaks in one file. it got worse with every line.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://nainne.living-the.life/blog/yuzufox/">
+    <meta property="og:image" content="https://nainne.living-the.life/assets/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://nainne.living-the.life/blog/yuzufox/">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#171717" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/png" href="/assets/img/logo.png">
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/css/styles.css?v=8">
+</head>
+<body>
+    <main class="wrap">
+<nav class="meta links">
+    <a href="/">home</a>
+    <a href="/blog/">blog</a>
+    <a href="/gallery/">photos</a>
+    <a href="/camp/">camp</a>
+    <a href="/why/">why this site</a>
+</nav>
+<h1>firefox was mostly fine without me</h1>
+<p class="lead">i put everyone's firefox tweaks in one file. it got worse with every line.</p>
+<p class="meta"><time datetime="2026-07-15">2026-07-15</time>, updated 2026</p>
+<article class="post">
+<p>if you read about firefox for long enough, you end up at a user.js: one big file of settings that somebody else figured out for you. everyone talks about <a href="https://github.com/arkenfox/user.js">arkenfox</a>, <a href="https://github.com/yokoffing/Betterfox">Betterfox</a> and <a href="https://codeberg.org/Narsil/user.js">Narsil's</a>. then i moved to CachyOS, and found out it has <a href="https://github.com/CachyOS/CachyOS-PKGBUILDS/tree/master/cachyos-firefox-settings">its own</a> too.</p>
+<p>four files, all made by people who know more than me. so i did the obvious thing.</p>
+<p>i merged them.</p>
+<h2>all of them, at once</h2>
+<p>that was the first <a href="https://github.com/KabosuNeko/YuzuFox">YuzuFox</a>: 845 lines, 315 settings. i went back and compared it with those four configs as they are today, and 311 of the settings are in at least one of them. 4 were mine, and one of my 4 made the screen tear when you scrolled.</p>
+<p>and it kept getting worse. every firefox update meant going through the whole thing again, and i couldn't tell you which settings were dead, which ones firefox already did by itself, and which ones made it slower. one line turned off Pocket. mozilla had <a href="https://support.mozilla.org/en-US/kb/future-of-pocket">shut Pocket down</a> a year earlier.</p>
+<p>one of them wasn't funny. i had also copied the part that turns off Safe Browsing, the thing that warns you about phishing and malware, and i published it like that for almost four weeks. if you share a config, other people live in it.</p>
+<h2>so i measured it</h2>
+<p>some of the &quot;faster&quot; settings were slower on my laptop:</p>
+<ul>
+<li>no disk cache: after a restart, a test page took 389 ms instead of 121.</li>
+<li>a huge canvas cache: drawing images was three times slower than with a smaller one.</li>
+<li>compiling javascript earlier: about 7% lower in the benchmark.</li>
+</ul>
+<p>those three came from the CachyOS file. maybe they make sense on a stronger machine than mine. some of the others in there are just old.</p>
+<p>arkenfox and Narsil's have a different problem, which is that they're good at something i don't need. they're strict. arkenfox <a href="https://github.com/arkenfox/user.js">tells you</a> that things will break. for my everyday browser, that's too much.</p>
+<h2>starting over</h2>
+<p>so i threw it all out and started again, for my laptop, with my own tests. at one point there were 4 settings left. (an hour later there were 47. soft scrolling was back, along with other things i just like.)</p>
+<p>now there are 40, and <a href="https://github.com/KabosuNeko/YuzuFox/blob/main/TIPS.md#why-these-preferences">each one has its reason written down</a>. for 28 of them the reason is &quot;taste&quot;.</p>
+<p>what you get is firefox without the ads, the telemetry and the AI, with uBlock Origin already in it. in the benchmark it scores the same as normal firefox with uBlock Origin. it isn't faster. it just stopped being slower.</p>
+<p>and it's the best version so far. i like it a lot more than the one with 315.</p>
+<h2>be boring, again</h2>
+<p>here's what i know now: most of firefox's defaults were already the best option. the harder i tried, the worse it got, in almost every way. slower, harder to maintain, and for a few weeks less safe.</p>
+<p>i <a href="/blog/please-track-me/">said the same thing</a> about privacy, and it still took me one more project to notice that it works for settings too.</p>
+<p>so if your firefox is fine, maybe leave it alone. and if you find a user.js with 300 lines in it, don't merge it with three others.</p>
+<p>i did all this work to make my browser more special, and what i got is a more boring me.</p>
+<p>it loads pages. it's great.</p>
+</article>
+    </main>
+</body>
+</html>
