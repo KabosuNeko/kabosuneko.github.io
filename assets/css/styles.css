@@ -309,8 +309,12 @@ td {
 
 th:nth-child(n + 3),
 td:nth-child(n + 3) {
-  padding-right: 0;
   text-align: right;
+  white-space: nowrap;
+}
+
+tr > :last-child {
+  padding-right: 0;
 }
 
 @media (max-width: 600px) {
