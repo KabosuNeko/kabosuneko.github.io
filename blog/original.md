@@ -14,7 +14,7 @@ there's [a study from 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4313801/) w
 
 with 10 likes, it did better than a coworker. with 70, better than a friend. with 150, better than family. with 300, better than a husband or wife.
 
-so someone can live with you for years and still lose this game to a pile of likes. and that was 2015, before anyone was talking to a chatbot at 2 a.m.
+so someone can live with you for years and still lose this game to a pile of likes. and that was 2015.
 
 [another one](https://pubmed.ncbi.nlm.nih.gov/20167789/) followed where people went with their phones, and found that our movements are up to 93% predictable. not only for boring people. for pretty much everyone, including the ones who travel a lot.
 

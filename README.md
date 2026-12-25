@@ -17,7 +17,7 @@ No dependencies, no framework. Plain HTML, CSS, and JavaScript. Blog posts are M
     build.sh            generator for blog/, why/ and stuff/, needs cmark
     404.html            error page
     robots.txt          crawler policy
-    sitemap.xml         indexable URLs
+    sitemap.xml         indexable URLs, written by build.sh
     DESIGN.md           design direction and the reason for each decision
     assets/css/         styles.css (shared, colour tokens, font faces), gallery.css (grid, lightbox)
     assets/js/          app.js (email copy, greeting, star counts, camp check), gallery.js (lightbox)

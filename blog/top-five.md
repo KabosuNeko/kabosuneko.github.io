@@ -34,7 +34,7 @@ without that question everybody gets the answer for the most paranoid person in 
 
 ## i was also the comment section
 
-i can't be too smug here. i published [a firefox config](https://github.com/KabosuNeko/YuzuFox) that used to change about 190 settings. most of them repeated what firefox already does, did nothing i could measure, or made the browser easier to recognize. that's the same list, i just put it in a file.
+i can't be too smug here. i published [a firefox config](https://github.com/KabosuNeko/YuzuFox) that started with 315 settings, and still changed about 190 right before i threw most of them out. most of them repeated what firefox already does, did nothing i could measure, or made the browser easier to recognize. that's the same list, i just put it in a file.
 
 (it's a lot shorter now. sorry to everyone who installed the old one.)
 

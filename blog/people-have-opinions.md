@@ -26,15 +26,15 @@ yes. and?
 
 i've seen plenty of people who are really good at privacy and security, and still use windows. they know what it collects. they know the alternatives, probably better than the guy in the comments. they looked at all of it and chose windows anyway, because they wanted to.
 
-that's not hypocrisy, it's a choice. knowing a lot about something doesn't mean you have to live like it's the only thing that matters.
+that's their choice. knowing a lot about something doesn't mean you have to live like it's the only thing that matters.
 
-you can do this one to me, too. i write about privacy, and i have gmail, discord and zalo, and i pay with google wallet. [i said so myself](/blog/please-track-me/). go ahead, lol me.
+you can do this one to me, too. i write about privacy, and i have gmail, discord and zalo, and i pay with google wallet. [i said so myself](/blog/please-track-me/).
 
 if what they said is wrong, show where it's wrong. their operating system isn't an argument.
 
 ## i have opinions too
 
-this is the ninth post on this blog, and it's all opinions. i told you which [browsers](/blog/one-boring-evening/) i'd pick. i called xiaomi [the worst of them](/blog/nothing-to-hide/). if you're reading this on a xiaomi, in chrome, hi. you're fine. keep it.
+this blog is all opinions. i told you which [browsers](/blog/one-boring-evening/) i'd pick. i called xiaomi [the worst of them](/blog/nothing-to-hide/). if you're reading this on a xiaomi, in chrome, hi. you're fine. keep it.
 
 having an opinion was never the problem. if someone asks me what to use, i'll talk about linux until they regret it. and if something they use is actually dangerous for them, i'd say so. once, nicely, after helping with the thing they asked about.
 

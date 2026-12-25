@@ -26,7 +26,7 @@ then save the recovery codes somewhere that isn't your phone, and put your email
 
 ## pick a browser
 
-for every day there are two good answers, firefox and Brave. both are fine for privacy and both are fine for security, so mostly it's about taste.
+for every day there are two good answers, firefox and Brave. both are fine for privacy. for security Brave is ahead, more on that below. the rest is taste.
 
 **firefox, if you want to make it yours.** you can bend almost everything, it's not built on google's engine, and uBlock Origin [works best](https://github.com/gorhill/uBlock/wiki/uBlock-Origin-works-best-on-Firefox) there.
 
@@ -36,9 +36,9 @@ the bad part: it needs a bit of cleaning first, because [telemetry and sponsored
 
 the bad part: it comes with a crypto wallet, a rewards program and its own AI, so there's some cleaning here too. there's less to customize, and it still depends on google's engine. and in 2020 it got caught [adding its own affiliate code](https://www.theverge.com/2020/6/8/21283769/brave-browser-affiliate-links-crypto-privacy-ceo-apology) to a crypto link people typed. they said sorry and fixed it. i still remember.
 
-one place where it's not only taste: on android, and a little on linux, Brave has the [stronger sandbox](https://grapheneos.org/usage#web-browsing). if security is what you care about most, that's your tiebreaker.
+one place where it's not only taste: Brave has the [stronger sandbox](https://grapheneos.org/usage#web-browsing), on android and on desktop too, especially on linux. if security is what you care about most, that's your tiebreaker.
 
-i'm on firefox. i like changing things. (if you want firefox already cleaned by somebody else, that's [LibreWolf](https://librewolf.net/).)
+i'm on firefox. i like changing things. (if you want firefox already cleaned by somebody else, that's [LibreWolf](https://librewolf.net/), but it turns off Safe Browsing, the thing that warns you about phishing and malware.)
 
 ## then add almost nothing
 
@@ -52,7 +52,7 @@ i'm on firefox. i like changing things. (if you want firefox already cleaned by 
 **dns**, for the ads and trackers inside apps, where uBlock can't reach:
 
 - [NextDNS](https://nextdns.io/pricing): you choose what gets blocked. free up to 300,000 lookups a month.
-- [AdGuard DNS](https://adguard-dns.io/en/public-dns.html) or [Mullvad DNS](https://mullvad.net/en/help/dns-over-https-and-dns-over-tls): set it once and forget it.
+- [AdGuard DNS](https://adguard-dns.io/en/public-dns.html): set it once and forget it.
 - [Quad9](https://quad9.net/): blocks malicious sites, not ads.
 
 **email aliases**, if you're tired of giving everyone your real address: [SimpleLogin](https://simplelogin.io/pricing/), 10 for free.

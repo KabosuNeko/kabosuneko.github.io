@@ -140,10 +140,12 @@
     }
 
     function loadWeather(place) {
-        var key = CACHE_V + ':wx:' + place.lat.toFixed(2) + ',' + place.lon.toFixed(2);
+        // Two decimals, about 1 km: enough for a forecast, without sending the exact spot.
+        var lat = place.lat.toFixed(2), lon = place.lon.toFixed(2);
+        var key = CACHE_V + ':wx:' + lat + ',' + lon;
         var cached = storeGet(key, 20 * 60 * 1000);
         if (cached) return Promise.resolve(cached);
-        var url = 'https://api.open-meteo.com/v1/forecast?latitude=' + place.lat + '&longitude=' + place.lon +
+        var url = 'https://api.open-meteo.com/v1/forecast?latitude=' + lat + '&longitude=' + lon +
             '&current=temperature_2m,precipitation,weather_code,wind_speed_10m' +
             '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum' +
             '&forecast_days=' + FORECAST_DAYS + '&timezone=auto';
@@ -175,11 +177,12 @@
 
     function loadCamps(place, radiusM) {
         var km = Math.round(radiusM / 1000);
-        var key = CACHE_V + ':camp:' + km + ':' + place.lat.toFixed(2) + ',' + place.lon.toFixed(2);
+        var around = place.lat.toFixed(2) + ',' + place.lon.toFixed(2);
+        var key = CACHE_V + ':camp:' + km + ':' + around;
         var cached = storeGet(key, 24 * 60 * 60 * 1000);
         if (cached) return Promise.resolve(cached);
         var query = '[out:json][timeout:25];nwr["tourism"="camp_site"](around:' + radiusM + ',' +
-            place.lat + ',' + place.lon + ');out center 60;';
+            around + ');out center 60;';
         // Try the instance that answered last time first: the primary spend 7 s under load.
         var last = storeGet(CACHE_V + ':mirror', Infinity);
         var order = OVERPASS.slice();
@@ -191,6 +194,8 @@
             if (i >= order.length) return Promise.reject(new Error('overpass unavailable'));
             return fetchJson(order[i] + '?data=' + encodeURIComponent(query), 7000)
                 .then(function (d) {
+                    // Overpass reports a timeout as a remark on a 200 answer.
+                    if (d.remark) throw new Error(d.remark);
                     storeSet(CACHE_V + ':mirror', order[i]);
                     return d.elements || [];
                 })
@@ -227,7 +232,7 @@
         p.appendChild(document.createTextNode('OpenStreetMap did not answer just now: its Overpass instances get busy. '));
         var a = document.createElement('a');
         a.href = 'https://www.openstreetmap.org/#map=10/' +
-            campPlace.place.lat.toFixed(3) + '/' + campPlace.place.lon.toFixed(3);
+            campPlace.place.lat.toFixed(2) + '/' + campPlace.place.lon.toFixed(2);
         a.target = '_blank';
         a.rel = 'noopener';
         a.textContent = 'Look it up on openstreetmap.org';
@@ -301,7 +306,10 @@
                         d.rain + '%'
                     ].forEach(function (text) { tr.insertCell().textContent = text; });
                 });
-                body.appendChild(table);
+                var box = document.createElement('div');
+                box.className = 'table-scroll';
+                box.appendChild(table);
+                body.appendChild(box);
             }
         } else if (state.weatherDone) {
             body.appendChild(line('meta', 'Cannot reach the forecast right now.'));

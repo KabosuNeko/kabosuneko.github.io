@@ -294,6 +294,11 @@ h1 + .lead + .meta {
   border-top: 1px solid var(--line);
 }
 
+/* With enlarged text the forecast scrolls inside its own box, not the whole page. */
+.table-scroll {
+  overflow-x: auto;
+}
+
 table {
   width: 100%;
   border-collapse: collapse;
@@ -326,6 +331,10 @@ tr > :last-child {
 @media (max-width: 600px) {
   :root {
     --gap: 48px;
+  }
+
+  .row .meta {
+    overflow-wrap: anywhere;
   }
 
   h1 {

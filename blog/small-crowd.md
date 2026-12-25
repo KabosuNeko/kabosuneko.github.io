@@ -12,10 +12,10 @@ a website can still see you in these browsers. you're just supposed to look like
 
 a [2018 study](https://www.usenix.org/conference/usenixsecurity18/presentation/vastel) found that websites can often tell when you're using a tool that hides your fingerprint. with millions of users that's fine, you still blend in better than before. with a few thousand, the tool probably gives away more than it hides.
 
-[another one](https://arxiv.org/abs/1812.03920) from the same year tested 15 of these tools, browsers and extensions together. roughly, this is how many people you'd have to line up before finding another you:
+[another one](https://arxiv.org/abs/1812.03920) from the same year tested 15 of these tools, browsers and extensions together. roughly, and converted by me from the bits in their results, this is how many people you'd have to line up before finding another you:
 
 - no tool at all: 5,000 to 8,000
-- 13 of the 15 tools: 2,000 to 5,000
+- 13 of the 15 tools: 2,500 to 7,700
 - Brave: about 300
 - Tor Browser: about 8
 

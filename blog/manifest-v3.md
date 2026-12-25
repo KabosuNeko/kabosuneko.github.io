@@ -28,7 +28,7 @@ chrome turned the old extensions off for everyone in 2025, and [removed the last
 
 less bad than i wanted it to be. [a study](https://arxiv.org/abs/2503.01000) compared four blockers in their old and new versions, uBlock included, and found no significant drop in blocking ads or trackers.
 
-(it only looked at homepages, with default settings. it can't tell you about the weird site you visit at 2 a.m.)
+(it only looked at homepages, with default settings.)
 
 Lite even wins at something: on chrome, it's ready the moment the browser opens, and the old one wasn't always.
 

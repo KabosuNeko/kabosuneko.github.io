@@ -32,7 +32,7 @@ arkenfox and Narsil's have a different problem, which is that they're good at so
 
 so i threw it all out and started again, for my laptop, with my own tests. at one point there were 4 settings left. (an hour later there were 47. soft scrolling was back, along with other things i just like.)
 
-now there are 40, and [each one has its reason written down](https://github.com/KabosuNeko/YuzuFox/blob/main/TIPS.md#why-these-preferences). for 28 of them the reason is "taste".
+now there are 40, and [each one has its reason written down](https://github.com/KabosuNeko/YuzuFox/blob/main/TIPS.md#why-these-preferences). for 27 of them the reason is "taste".
 
 what you get is firefox without the ads, the telemetry and the AI, with uBlock Origin already in it. in the benchmark it scores the same as normal firefox with uBlock Origin. it isn't faster. it just stopped being slower.
 

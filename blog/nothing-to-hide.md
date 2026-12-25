@@ -47,5 +47,3 @@ i still had nothing to hide. i just wanted to use my phone.
 a little. i don't think privacy is mandatory, and i'm not going to tell anyone to delete their gmail. i have one.
 
 but i'd ask a different question. forget "do i have something to hide?" and try "what does this app get out of knowing this?" if a flashlight wants your location, say no. if an insurance app offers you a discount for watching you drive, at least know what you're selling.
-
-that's about ten seconds of caring per app. then go back to having nothing to hide.

@@ -1,6 +1,7 @@
 #!/bin/sh
 # Turn each blog/<name>.md into blog/<name>/index.html and list them in blog/index.html.
 # why.md and stuff.md become why/ and stuff/ the same way, but are not listed.
+# Every page goes into sitemap.xml.
 # Needs cmark. The first three lines of a post are "# Title", YYYY-MM-DD and a one-sentence summary.
 # The date may be followed by ", updated YYYY".
 set -eu
@@ -31,7 +32,7 @@ page() {
     <link rel="icon" type="image/png" href="/assets/img/logo.png">
     <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/assets/css/styles.css?v=8">
+    <link rel="stylesheet" href="/assets/css/styles.css?v=9">
 </head>
 <body>
     <main class="wrap">
@@ -94,10 +95,20 @@ rows=$(
 # Sorted outside the loop: in a pipe, a bad post would not stop the script.
 rows=$(echo "$rows" | sort -r | cut -c11-)
 
-page Blog "Notes on the things Nainne builds." /blog/ website > blog/index.html <<EOF
+page Blog "Posts about privacy, browsers and people, mostly opinions." /blog/ website > blog/index.html <<EOF
 <h1>Blog</h1>
 <p class="lead">this is where i talk to myself. most of these are old, i just only recently felt like cleaning them up, updating them and posting them.</p>
 <ul class="rows posts">
 $rows
 </ul>
 EOF
+
+{
+    echo '<?xml version="1.0" encoding="UTF-8"?>'
+    echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+    {
+        links "" | sed -n 's/.*href="\([^"]*\)".*/\1/p'
+        for post in blog/*.md; do echo "/${post%.md}/"; done
+    } | sed 's|.*|    <url><loc>https://nainne.living-the.life&</loc></url>|'
+    echo '</urlset>'
+} > sitemap.xml
