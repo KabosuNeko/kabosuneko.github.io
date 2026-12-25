@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>one boring evening - Nainne</title>
+    <meta name="description" content="that's about all the security and privacy a normal person needs.">
+    <meta property="og:title" content="one boring evening - Nainne">
+    <meta property="og:description" content="that's about all the security and privacy a normal person needs.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://nainne.living-the.life/blog/one-boring-evening/">
+    <meta property="og:image" content="https://nainne.living-the.life/assets/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://nainne.living-the.life/blog/one-boring-evening/">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#171717" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/png" href="/assets/img/logo.png">
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+    <header class="bar">
+        <a class="meta" href="/">
+            <img src="/assets/img/logo-40.webp" alt="" width="20" height="20">
+            Nainne
+        </a>
+        <a class="meta" href="/blog/">Blog</a>
+    </header>
+
+    <main class="wrap">
+<h1>one boring evening</h1>
+<p class="lead">that's about all the security and privacy a normal person needs.</p>
+<p class="meta"><time datetime="2025-03-08">2025-03-08</time>, updated 2026</p>
+<article class="post">
+<p>i keep telling people to <a href="/blog/please-track-me/">be boring</a> and <a href="/blog/very-private/">do security first</a>. fair question: ok, but with what? so here's a list. take one thing from each line. (yes, i also wrote <a href="/blog/top-five/">a post</a> making fun of lists. this one is short.)</p>
+<h2>do this shit first</h2>
+<p><strong>a password manager</strong>, with a different password for every site:</p>
+<ul>
+<li><a href="https://bitwarden.com/help/password-manager-plans/">Bitwarden</a>: the easy answer. free, with unlimited logins on any device. it's the one i use.</li>
+<li><a href="https://proton.me/pass/pricing">Proton Pass</a>: also free with unlimited logins, plus 10 email aliases.</li>
+<li><a href="https://keepassxc.org/">KeePassXC</a>: no cloud, just a file on your computer. the backups are your job.</li>
+</ul>
+<p><strong>two-factor codes</strong>, starting with your email:</p>
+<ul>
+<li><a href="https://ente.com/auth/">Ente Auth</a>: phone and desktop, with encrypted backups. mine.</li>
+<li><a href="https://getaegis.app/">Aegis</a>: android only, simple, open source.</li>
+<li><a href="https://2fas.com/">2FAS</a>: android and iphone, no account needed.</li>
+</ul>
+<p>then save the recovery codes somewhere that isn't your phone, and put your email into <a href="https://haveibeenpwned.com/">Have I Been Pwned</a>. whatever shows up there gets a new password first.</p>
+<p><strong>updates</strong>: turn on automatic ones for your phone, your computer and your browser. then actually restart.</p>
+<p><strong>a backup</strong> of the things you'd cry about, like your photos. one copy on a drive you unplug afterwards is a good start.</p>
+<h2>pick a browser</h2>
+<p>for every day there are two good answers, firefox and Brave. both are fine for privacy and both are fine for security, so mostly it's about taste.</p>
+<p><strong>firefox, if you want to make it yours.</strong> you can bend almost everything, it's not built on google's engine, and uBlock Origin <a href="https://github.com/gorhill/uBlock/wiki/uBlock-Origin-works-best-on-Firefox">works best</a> there.</p>
+<p>the bad part: it needs a bit of cleaning first, because <a href="https://www.mozilla.org/en-US/privacy/firefox/">telemetry and sponsored stuff</a> come turned on, and so do some AI features. and sometimes a site only cares about chrome.</p>
+<p><strong>Brave, if you want it to just work.</strong> it feels like chrome, and it <a href="https://brave.com/shields/">blocks ads and trackers</a> before you touch anything.</p>
+<p>the bad part: it comes with a crypto wallet, a rewards program and its own AI, so there's some cleaning here too. there's less to customize, and it still depends on google's engine. and in 2020 it got caught <a href="https://www.theverge.com/2020/6/8/21283769/brave-browser-affiliate-links-crypto-privacy-ceo-apology">adding its own affiliate code</a> to a crypto link people typed. they said sorry and fixed it. i still remember.</p>
+<p>one place where it's not only taste: on android, and a little on linux, Brave has the <a href="https://grapheneos.org/usage#web-browsing">stronger sandbox</a>. if security is what you care about most, that's your tiebreaker.</p>
+<p>i'm on firefox. i like changing things. (if you want firefox already cleaned by somebody else, that's <a href="https://librewolf.net/">LibreWolf</a>.)</p>
+<h2>then add almost nothing</h2>
+<p><strong>extensions:</strong> on firefox, <a href="https://ublockorigin.com/">uBlock Origin</a> with the default lists. on Brave, nothing, the blocker is already in there. <a href="/blog/name-tag/">that's enough</a>.</p>
+<p><strong>search</strong>, whichever annoys you least:</p>
+<ul>
+<li><a href="https://duckduckgo.com/">DuckDuckGo</a>, <a href="https://search.brave.com/">Brave Search</a> or <a href="https://www.startpage.com/">Startpage</a>: free.</li>
+<li><a href="https://kagi.com/pricing">Kagi</a>: no ads, because you pay for it. 100 free searches to try.</li>
+</ul>
+<p><strong>dns</strong>, for the ads and trackers inside apps, where uBlock can't reach:</p>
+<ul>
+<li><a href="https://nextdns.io/pricing">NextDNS</a>: you choose what gets blocked. free up to 300,000 lookups a month.</li>
+<li><a href="https://adguard-dns.io/en/public-dns.html">AdGuard DNS</a> or <a href="https://mullvad.net/en/help/dns-over-https-and-dns-over-tls">Mullvad DNS</a>: set it once and forget it.</li>
+<li><a href="https://quad9.net/">Quad9</a>: blocks malicious sites, not ads.</li>
+</ul>
+<p><strong>email aliases</strong>, if you're tired of giving everyone your real address: <a href="https://simplelogin.io/pricing/">SimpleLogin</a>, 10 for free.</p>
+<p>now close the settings. you're done. go outside.</p>
+</article>
+    </main>
+</body>
+</html>
