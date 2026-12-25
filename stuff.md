@@ -117,20 +117,20 @@ for the security and privacy ones, there's [a whole evening](/blog/one-boring-ev
 
 <p id="films">films:</p>
 
-- [Interstellar](https://en.wikipedia.org/wiki/Interstellar_(film)): a father leaves earth to save it, and time is the expensive part.
-- [Project Hail Mary](https://en.wikipedia.org/wiki/Project_Hail_Mary_(film)): a science teacher wakes up alone on a spaceship and can't remember why.
-- [In the Mood for Love](https://en.wikipedia.org/wiki/In_the_Mood_for_Love): two neighbors find out their spouses are having an affair with each other.
-- [Perfect Days](https://en.wikipedia.org/wiki/Perfect_Days): a man cleans toilets in tokyo, listens to tapes, and looks at trees.
-- [Blade Runner 2049](https://en.wikipedia.org/wiki/Blade_Runner_2049): a replicant whose job is hunting replicants digs up a secret that was supposed to stay buried.
-- [Oppenheimer](https://en.wikipedia.org/wiki/Oppenheimer_(film)): the man who built the bomb, and then had to live with it.
-- [Dune](https://en.wikipedia.org/wiki/Dune_(2021_film)): a family is given a desert planet. it's a trap. there are worms.
-- [Chungking Express](https://en.wikipedia.org/wiki/Chungking_Express): two heartbroken cops, one snack bar, and a lot of canned pineapple.
-- [All About Lily Chou-Chou](https://en.wikipedia.org/wiki/All_About_Lily_Chou-Chou): school is cruel, and one singer is the only place to hide.
+- [Interstellar](https://letterboxd.com/film/interstellar/): a father leaves earth to save it, and time is the expensive part.
+- [Project Hail Mary](https://letterboxd.com/film/project-hail-mary/): a science teacher wakes up alone on a spaceship and can't remember why.
+- [In the Mood for Love](https://letterboxd.com/film/in-the-mood-for-love/): two neighbors find out their spouses are having an affair with each other.
+- [Perfect Days](https://letterboxd.com/film/perfect-days-2023/): a man cleans toilets in tokyo, listens to tapes, and looks at trees.
+- [Blade Runner 2049](https://letterboxd.com/film/blade-runner-2049/): a replicant whose job is hunting replicants digs up a secret that was supposed to stay buried.
+- [Oppenheimer](https://letterboxd.com/film/oppenheimer-2023/): the man who built the bomb, and then had to live with it.
+- [Dune](https://letterboxd.com/film/dune-2021/): a family is given a desert planet. it's a trap. there are worms.
+- [Chungking Express](https://letterboxd.com/film/chungking-express/): two heartbroken cops, one snack bar, and a lot of canned pineapple.
+- [All About Lily Chou-Chou](https://letterboxd.com/film/all-about-lily-chou-chou/): school is cruel, and one singer is the only place to hide.
 - [it's such a beautiful day](https://www.bitterfilms.com/): a stick figure named bill is losing his mind and his memory. yes, a stick figure.
-- [Fallen Angels](https://en.wikipedia.org/wiki/Fallen_Angels_(1995_film)): a hitman who wants to quit, and other lonely people awake at night in hong kong.
-- [Memories of Murder](https://en.wikipedia.org/wiki/Memories_of_Murder): two detectives, one killer, and no idea what they're doing.
-- [Yi Yi](https://en.wikipedia.org/wiki/Yi_Yi): one family in taipei, and all of life in it.
-- [Dreams](https://en.wikipedia.org/wiki/Dreams_(1990_film)): eight dreams akira kurosawa really had, filmed.
+- [Fallen Angels](https://letterboxd.com/film/fallen-angels/): a hitman who wants to quit, and other lonely people awake at night in hong kong.
+- [Memories of Murder](https://letterboxd.com/film/memories-of-murder/): two detectives, one killer, and no idea what they're doing.
+- [Yi Yi](https://letterboxd.com/film/yi-yi/): one family in taipei, and all of life in it.
+- [Dreams](https://letterboxd.com/film/dreams/): eight dreams akira kurosawa really had, filmed.
 
 <p id="books">to read:</p>
 
