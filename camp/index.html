@@ -18,59 +18,63 @@
     <meta name="twitter:title" content="Camp check - Nainne">
     <meta name="twitter:description" content="Weather and the camp sites mapped in OpenStreetMap near you, for deciding whether tonight is a camping night.">
     <link rel="canonical" href="https://nainne.living-the.life/camp/">
-    <meta name="theme-color" content="#1d2021">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#171717" media="(prefers-color-scheme: dark)">
     <link rel="icon" type="image/png" href="/assets/img/logo.png">
-    <link rel="preload" href="/assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/assets/css/legacy.css">
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/css/styles.css">
     <script src="/assets/js/app.js" defer></script>
 </head>
 
 <body>
-    <header class="page-header">
-        <div class="clock-widget">
-            <img src="/assets/img/logo.png" alt="">
-            <span class="clock-time" id="clock">--:--</span>
-        </div>
+    <header class="bar">
+        <a class="home meta" href="/">
+            <img src="/assets/img/logo-40.webp" alt="" width="20" height="20">
+            Nainne
+        </a>
+        <span class="meta" id="clock"></span>
     </header>
 
-    <div class="wrap camp-page">
-        <div class="camp-header">
-            <a href="/" class="back-link">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="1em" height="1em" fill="currentColor" aria-hidden="true">
-                    <path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 214.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg>
-                Back home
-            </a>
-            <h1 class="camp-title">Camp check</h1>
-            <p class="camp-subtitle">Weather and the camp sites mapped in OpenStreetMap, for deciding whether tonight is a camping night.</p>
+    <main class="wrap">
+        <div class="intro">
+            <div>
+                <h1>Camp check</h1>
+                <p class="lead">Weather and the camp sites mapped in OpenStreetMap, for deciding whether tonight is a camping night.</p>
+            </div>
+            <nav class="mascots" aria-label="Other pages">
+                <p class="meta" id="nadeBubble" role="status"></p>
+                <div>
+                    <button class="mascot nadeshiko" type="button" aria-current="page">
+                        <img src="/assets/img/nadeshiko.webp" alt="" width="64" height="96">
+                        <span>Look up again</span>
+                    </button>
+                    <a class="mascot" href="/gallery/">
+                        <img src="/assets/img/rin.webp" alt="" width="64" height="96">
+                        <span>Photo gallery</span>
+                    </a>
+                </div>
+            </nav>
         </div>
 
         <div class="camp-controls">
-            <label class="camp-control" for="campRadius">Radius</label>
-            <select class="camp-select" id="campRadius">
+            <label for="campRadius">Radius</label>
+            <select id="campRadius">
                 <option value="10000">10 km</option>
                 <option value="50000" selected>50 km</option>
                 <option value="100000">100 km</option>
             </select>
-            <button class="camp-locate" id="campLocate" type="button">Use my location</button>
+            <button id="campLocate" type="button">Use my location</button>
         </div>
 
-        <div id="campBody" aria-live="polite">
-            <p class="camp-meta">Checking the sky…</p>
-        </div>
+        <div id="campBody" aria-live="polite"></div>
 
         <noscript>
-            <p class="camp-meta">This page needs JavaScript: it asks the browser for a location and reads the
+            <p>This page needs JavaScript: it asks the browser for a location and reads the
             weather from Open-Meteo and the camp sites from OpenStreetMap.</p>
         </noscript>
-    </div>
-
-    <button class="corner-character nadeshiko" type="button" aria-label="Look up my location again" data-tooltip="Look up again">
-        <img src="/assets/img/nadeshiko.webp" alt="">
-        <span class="nade-bubble" id="nadeBubble" role="status"></span>
-    </button>
-    <a class="corner-character rin" href="/gallery/" aria-label="Photo gallery" data-tooltip="Open gallery">
-        <img src="/assets/img/rin.webp" alt="">
-    </a>
+    </main>
 </body>
 
 </html>

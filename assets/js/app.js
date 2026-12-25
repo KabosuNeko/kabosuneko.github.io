@@ -235,7 +235,7 @@
 
     function osmFallback() {
         var p = document.createElement('p');
-        p.className = 'camp-meta';
+        p.className = 'meta';
         p.appendChild(document.createTextNode('OpenStreetMap did not answer just now: its Overpass instances get busy. '));
         var a = document.createElement('a');
         a.href = 'https://www.openstreetmap.org/#map=10/' +
@@ -250,7 +250,6 @@
 
     function heading(text) {
         var h = document.createElement('h2');
-        h.className = 'camp-section';
         h.textContent = text;
         return h;
     }
@@ -273,60 +272,51 @@
         if (!body) return;
         body.textContent = '';
 
-        if (!loc.sure) body.appendChild(line('camp-loc', 'No location permission, so this is ' + loc.place.label + '.'));
+        if (!loc.sure) body.appendChild(line('meta', 'No location permission, so this is ' + loc.place.label + '.'));
         if (!weather && !camps) {
             if (!(state.weatherDone && state.campsDone)) {
-                body.appendChild(line('camp-meta', 'Checking the sky…'));
+                body.appendChild(line('meta', 'Checking the sky…'));
                 return;
             }
-            body.appendChild(line('camp-meta', 'Cannot reach the forecast right now.'));
+            body.appendChild(line('meta', 'Cannot reach the forecast right now.'));
             body.appendChild(osmFallback());
             return;
         }
 
         if (weather) {
             var row = document.createElement('p');
-            row.className = 'camp-weather';
             var temp = document.createElement('span');
-            temp.className = 'camp-weather-temp';
+            temp.className = 'camp-temp';
             temp.textContent = Math.round(weather.temp) + '°C';
             var desc = document.createElement('span');
-            desc.className = 'camp-weather-desc';
-            desc.textContent = WEATHER_CODES[weather.code] || 'Weather code ' + weather.code;
+            desc.textContent = ' ' + (WEATHER_CODES[weather.code] || 'Weather code ' + weather.code);
             row.appendChild(temp);
             row.appendChild(desc);
             body.appendChild(row);
-            body.appendChild(line('camp-meta',
+            body.appendChild(line('meta',
                 'Rain today ' + weather.rain + '% · ' + Math.round(weather.tmin) + '–' + Math.round(weather.tmax) +
                 '°C · wind ' + Math.round(weather.wind) + ' km/h'));
             body.appendChild(line('camp-verdict', campVerdict(weather)));
 
             if (weather.days && weather.days.length > 1) {
                 body.appendChild(heading('Next ' + weather.days.length + ' days'));
-                var days = document.createElement('ul');
-                days.className = 'camp-days';
+                var table = document.createElement('table');
+                table.innerHTML = '<thead><tr><th scope="col">Day</th><th scope="col">Sky</th>' +
+                    '<th scope="col">Low–high</th><th scope="col">Rain</th></tr></thead>';
+                var rows = table.createTBody();
                 weather.days.forEach(function (d) {
-                    var li = document.createElement('li');
-                    var name = document.createElement('span');
-                    name.className = 'camp-day-name';
-                    name.textContent = dayLabel(d.date);
-                    var cond = document.createElement('span');
-                    cond.className = 'camp-day-cond';
-                    cond.textContent = WEATHER_CODES[d.code] || '';
-                    var temps = document.createElement('span');
-                    temps.className = 'camp-day-temps';
-                    temps.textContent = Math.round(d.tmin) + '–' + Math.round(d.tmax) + '°';
-                    var rain = document.createElement('span');
-                    rain.className = 'camp-day-rain';
-                    rain.textContent = d.rain + '%';
-                    li.appendChild(name);
-                    li.appendChild(cond);
-                    li.appendChild(temps);
-                    li.appendChild(rain);
-                    days.appendChild(li);
+                    var tr = rows.insertRow();
+                    [
+                        dayLabel(d.date),
+                        WEATHER_CODES[d.code] || '',
+                        Math.round(d.tmin) + '–' + Math.round(d.tmax) + '°',
+                        d.rain + '%'
+                    ].forEach(function (text) { tr.insertCell().textContent = text; });
                 });
-                body.appendChild(days);
+                body.appendChild(table);
             }
+        } else if (state.weatherDone) {
+            body.appendChild(line('meta', 'Cannot reach the forecast right now.'));
         }
 
         var radiusKm = document.getElementById('campRadius') ? Math.round(document.getElementById('campRadius').value / 1000) : 50;
@@ -335,23 +325,25 @@
             : 'Camp sites within ' + radiusKm + ' km';
         body.appendChild(heading(headingText));
         if (!camps && !state.campsDone) {
-            body.appendChild(line('camp-meta', 'Looking for camp sites…'));
+            body.appendChild(line('meta', 'Looking for camp sites…'));
         } else if (!camps) {
             body.appendChild(osmFallback());
         }
         if (camps && camps.length) {
             var list = document.createElement('ul');
-            list.className = 'camp-list';
+            list.className = 'rows';
             camps.forEach(function (s) {
                 var li = document.createElement('li');
                 var a = document.createElement('a');
+                a.className = 'row';
                 a.href = s.url;
                 a.target = '_blank';
                 a.rel = 'noopener';
                 var name = document.createElement('span');
+                name.className = 'row-name';
                 name.textContent = s.name;
                 var dist = document.createElement('span');
-                dist.className = 'camp-dist';
+                dist.className = 'meta';
                 dist.textContent = s.km + ' km';
                 a.appendChild(name);
                 a.appendChild(dist);
@@ -360,11 +352,11 @@
             });
             body.appendChild(list);
         } else if (camps) {
-            body.appendChild(line('camp-meta', 'Nothing mapped in OpenStreetMap at this radius. The map is thin outside cities.'));
+            body.appendChild(line('meta', 'Nothing mapped in OpenStreetMap at this radius. The map is thin outside cities.'));
         }
 
         var credit = document.createElement('p');
-        credit.className = 'camp-credit';
+        credit.className = 'meta camp-credit';
         var osm = document.createElement('a');
         osm.href = 'https://www.openstreetmap.org/copyright';
         osm.target = '_blank';
@@ -389,7 +381,7 @@
         if (!campPlace || askAgain) {
             body.setAttribute('aria-busy', 'true');
             body.textContent = '';
-            body.appendChild(line('camp-meta', 'Looking for you…'));
+            body.appendChild(line('meta', 'Looking for you…'));
             return locate().then(function (found) {
                 campPlace = found;
                 return runCampCheck(false);
