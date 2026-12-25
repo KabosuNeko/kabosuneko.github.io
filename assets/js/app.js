@@ -74,7 +74,7 @@
 
     // Camp check: the one part of the page that reaches outside itself. Weather comes from
     // Open-Meteo and camp sites from OpenStreetMap, both without a key, both needing attribution.
-    var DEFAULT_PLACE = { lat: 21.0285, lon: 105.8542, label: 'Hanoi (default)' };
+    var DEFAULT_PLACE = { lat: 21.0285, lon: 105.8542, label: 'Hanoi' };
     var OVERPASS = [
         'https://overpass-api.de/api/interpreter',
         'https://overpass.openstreetmap.fr/api/interpreter' // the .de instance 504s under load
@@ -90,7 +90,9 @@
         80: 'Light showers', 81: 'Showers', 82: 'Violent showers', 85: 'Snow showers', 86: 'Snow showers',
         95: 'Thunderstorm', 96: 'Thunderstorm with hail', 99: 'Thunderstorm with hail'
     };
-    var campPlace = null; // remembered between runs so changing the radius does not ask again
+    // Remembered between runs. The visitor's own location is asked for only when they press a button.
+    var campPlace = { place: DEFAULT_PLACE, note: 'Showing ' + DEFAULT_PLACE.label + '. "Use my location" looks up yours.' };
+    var campRun = 0;
 
     function storeGet(key, ttl) {
         try {
@@ -120,9 +122,10 @@
     }
 
     function locate() {
-        // Some browsers neither answer nor fail when no location provider is available, so the
-        // page never waits longer than this before falling back to the default place.
-        var WAIT_MS = 2500;
+        // Some browsers neither answer nor fail when no location provider is available, so the page
+        // stops waiting at some point. Long enough to read and answer the permission prompt.
+        var WAIT_MS = 15000;
+        var fallback = { place: DEFAULT_PLACE, note: 'Could not get your location, so this is ' + DEFAULT_PLACE.label + '.' };
         return new Promise(function (resolve) {
             var done = false;
             var settle = function (value) {
@@ -130,15 +133,12 @@
                 done = true;
                 resolve(value);
             };
-            setTimeout(function () { settle({ place: DEFAULT_PLACE, sure: false }); }, WAIT_MS);
-            if (!navigator.geolocation) return settle({ place: DEFAULT_PLACE, sure: false });
+            setTimeout(function () { settle(fallback); }, WAIT_MS);
+            if (!navigator.geolocation) return settle(fallback);
             navigator.geolocation.getCurrentPosition(function (pos) {
-                settle({
-                    place: { lat: pos.coords.latitude, lon: pos.coords.longitude, label: 'your position' },
-                    sure: true
-                });
+                settle({ place: { lat: pos.coords.latitude, lon: pos.coords.longitude } });
             }, function () {
-                settle({ place: DEFAULT_PLACE, sure: false });
+                settle(fallback);
             }, { timeout: WAIT_MS, maximumAge: 600000 });
         });
     }
@@ -272,7 +272,7 @@
         if (!body) return;
         body.textContent = '';
 
-        if (!loc.sure) body.appendChild(line('meta', 'No location permission, so this is ' + loc.place.label + '.'));
+        if (loc.note) body.appendChild(line('meta', loc.note));
         if (!weather && !camps) {
             if (!(state.weatherDone && state.campsDone)) {
                 body.appendChild(line('meta', 'Checking the sky…'));
@@ -376,9 +376,10 @@
     function runCampCheck(askAgain) {
         var body = document.getElementById('campBody');
         if (!body) return;
+        var run = ++campRun;
         var select = document.getElementById('campRadius');
         var radiusM = select ? parseInt(select.value, 10) : 50000;
-        if (!campPlace || askAgain) {
+        if (askAgain) {
             body.setAttribute('aria-busy', 'true');
             body.textContent = '';
             body.appendChild(line('meta', 'Looking for you…'));
@@ -391,6 +392,7 @@
         // (and up to two mirrors) so the list must not hold the weather hostage.
         var state = { weather: null, camps: null, weatherDone: false, campsDone: false };
         var paint = function () {
+            if (run !== campRun) return; // a slow answer to an earlier lookup
             // aria-busy keeps the live region quiet until both halves have landed, so a screen
             // reader hears the result once instead of every intermediate paint.
             body.setAttribute('aria-busy', state.weatherDone && state.campsDone ? 'false' : 'true');
@@ -449,7 +451,7 @@
             if (radius) radius.addEventListener('change', function () { runCampCheck(false); });
             var relocate = document.getElementById('campLocate');
             if (relocate) relocate.addEventListener('click', function () { runCampCheck(true); });
-            runCampCheck(true);
+            runCampCheck(false);
         }
     });
 })();
