@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>they fixed extensions and broke the best one - Nainne</title>
+    <meta name="description" content="manifest v3 made extensions safer. uBlock Origin paid for it.">
+    <meta property="og:title" content="they fixed extensions and broke the best one - Nainne">
+    <meta property="og:description" content="manifest v3 made extensions safer. uBlock Origin paid for it.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://nainne.living-the.life/blog/manifest-v3/">
+    <meta property="og:image" content="https://nainne.living-the.life/assets/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://nainne.living-the.life/blog/manifest-v3/">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#171717" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/png" href="/assets/img/logo.png">
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+    <header class="bar">
+        <a class="meta" href="/">
+            <img src="/assets/img/logo-40.webp" alt="" width="20" height="20">
+            Nainne
+        </a>
+        <a class="meta" href="/blog/">Blog</a>
+    </header>
+
+    <main class="wrap">
+<h1>they fixed extensions and broke the best one</h1>
+<p class="lead">manifest v3 made extensions safer. uBlock Origin paid for it.</p>
+<p class="meta"><time datetime="2025-07-24">2025-07-24</time>, updated 2026</p>
+<article class="post">
+<p>manifest v3 is the current rulebook for chrome extensions: what they can do, and how. the internet mostly has one opinion about it, which is that google is evil and wants you to watch ads.</p>
+<p>i have two opinions, and they don't like each other.</p>
+<h2>the good part</h2>
+<p>an extension can see a scary amount of your browser, so stricter rules are a good idea. <a href="/blog/very-private/">security comes first</a>, i did say that.</p>
+<p>the best new rule: an extension has to ship <a href="https://developer.chrome.com/docs/extensions/develop/migrate/improve-security">all of its code</a> in the package. before, it could look innocent in the store and download the bad part later. even the EFF, who really don't like manifest v3, <a href="https://www.eff.org/deeplinks/2021/12/googles-manifest-v3-still-hurts-privacy-security-innovation">say</a> google is right about this one.</p>
+<p>and it does something. <a href="https://arxiv.org/abs/2404.08310">researchers</a> took 517 malicious extensions and converted them to v3. only 154 still worked.</p>
+<p>then they changed one more thing, and it was 290. so it's a better lock, not a wall.</p>
+<h2>the sad part</h2>
+<p>the old uBlock Origin could look at every request and decide what to do with it, live. in v3, normal extensions <a href="https://developer.chrome.com/docs/extensions/reference/api/webRequest">can't block that way</a> anymore. they give chrome a list of rules, and chrome does the blocking.</p>
+<p>here's the part that annoys me: they can still <em>watch</em> the requests. the blocker lost its best tool, and a spy can keep looking.</p>
+<p>chrome turned the old extensions off for everyone in 2025, and <a href="https://developer.chrome.com/docs/extensions/develop/migrate/mv2-deprecation-timeline">removed the last ones</a> from its store in august 2026. what's left there is uBlock Origin Lite, by the same developer. it's good, but <a href="https://github.com/uBlockOrigin/uBOL-home/wiki/Frequently-asked-questions-(FAQ)">it can't do everything</a>: many filters don't fit the new rules, dynamic filtering is gone, and the lists only update when the whole extension does.</p>
+<h2>ok, but how bad is it</h2>
+<p>less bad than i wanted it to be. <a href="https://arxiv.org/abs/2503.01000">a study</a> compared four blockers in their old and new versions, uBlock included, and found no significant drop in blocking ads or trackers.</p>
+<p>(it only looked at homepages, with default settings. it can't tell you about the weird site you visit at 2 a.m.)</p>
+<p>Lite even wins at something: on chrome, it's ready the moment the browser opens, and the old one wasn't always.</p>
+<p>so for most people, on most sites, Lite is fine. what you lose is the extra: the control, and the filters for sites that fight back. for privacy i still count that as a step down. i want my blocker to be stronger than the trackers, not just allowed to exist next to them.</p>
+<h2>what i'd do</h2>
+<ul>
+<li><strong>on chrome:</strong> install uBlock Origin Lite. it's much better than nothing.</li>
+<li><strong>on Brave:</strong> the built-in blocker <a href="https://brave.com/blog/brave-shields-manifest-v3/">doesn't depend on any of this</a>, and they still host the old uBlock Origin, for as long as they can.</li>
+<li><strong>on firefox:</strong> nothing. mozilla <a href="https://www.osnews.com/story/141805/mozilla-reaffirms-it-wont-remove-manifest-v2-support-from-firefox/">supports both</a>, so the full version still works.</li>
+</ul>
+<p>that last one is where i am. i like that i can change everything in firefox, but the main reason i use it, besides that, is uBlock Origin.</p>
+<p>i can't prove google did this for the ads. but when an ad company makes the ad blocker weaker, by accident, for security, i'm allowed to make a face.</p>
+<p>:(</p>
+</article>
+    </main>
+</body>
+</html>
