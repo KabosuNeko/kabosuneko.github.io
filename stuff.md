@@ -151,23 +151,25 @@ for the security and privacy ones, there's [a whole evening](/blog/one-boring-ev
 <p id="games">to play:</p>
 
 - [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html): a tiny solar system, 22 minutes, and then again. don't look anything up. just go.
-- [NieR: Automata](https://en.wikipedia.org/wiki/Nier:_Automata): androids fight machines to take the earth back for humans. finishing it once doesn't count.
 - [Z.A.T.O.](https://nopanamaman.itch.io/z-a-t-o-i-love-the-world-and-everything-in-it): a girl goes missing in a closed soviet town, and only the quiet one cares.
 - [The NOexistenceN of you AND me](https://store.steampowered.com/app/2873080/): a girl shows up in your room. yes, yours.
 - [Lobotomy Corporation](https://en.wikipedia.org/wiki/Lobotomy_Corporation): you run a power company. the power comes from monsters. good luck, manager.
 - [Library of Ruina](https://en.wikipedia.org/wiki/Library_of_Ruina): what happens after Lobotomy Corporation. now it's a library, and the guests turn into books.
 - [Reverse: 1999](https://re1999.bluepoch.com/en/): a storm keeps turning time back, and you save people from being washed away with their era.
-- [Stardew Valley](https://www.stardewvalley.net/): you inherit an old farm. one person made the whole game.
 - [Lushfoil Photography Sim](https://annapurnainteractive.com/games/lushfoil-photography-sim): you walk around beautiful places with a camera. that's the game, and that's enough.
-- [Journey](https://thatgamecompany.com/journey/): a desert, a mountain, and a stranger who can only talk to you by singing.
-- [Sky: Children of the Light](https://www.thatskygame.com/): from the people who made Journey, but with more strangers to hold hands with.
 - [Hoa](https://pmstudios.itch.io/hoa): a small hand-painted platformer by a vietnamese studio.
-- [Dark Souls](https://en.wikipedia.org/wiki/Dark_Souls): you die. you go back for your souls. you die again.
-- [Bloodborne](https://www.playstation.com/en-us/games/bloodborne/): a gothic city, a plague in the blood, and one night to hunt through.
-- [Sekiro](https://www.sekirothegame.com/): one sword, one arm, one lord to save. stop dodging and parry.
-- [Elden Ring](https://en.bandainamcoent.eu/elden-ring/elden-ring): the same dying, but now there's a horse and a whole world to do it in.
-- [Minecraft](https://www.minecraft.net/en-us): blocks. you already know.
 - [Persona 3](https://en.wikipedia.org/wiki/Persona_3): school by day, a tower full of monsters at midnight, and about a year to live it.
+- [Kara no Shoujo](https://vndb.org/v810): a detective in 1956 tokyo, a string of murders, and a girl who asks him to find her true self. gory, and adults only.
+- [Until Then](https://untilthengame.com/): a student in the philippines, a disaster that hit the whole world, and the feeling that all of this happened before.
+- [Signalis](https://rose-engine.org/signalis/): an android looks for her missing pilot in a mine full of androids gone wrong. survival horror, the old kind.
+- [Ultrakill](https://hakita.itch.io/ultrakill-prelude): you're a machine that runs on blood, so you go to hell to get more. be fast. the link is a free demo.
+- [Omori](https://www.omori-game.com/en): a boy who never leaves the house, and the dream world he goes to instead. it deals with depression and suicide, so know that before you start.
+- [Disco Elysium](https://discoelysium.com/): a detective with no idea who he is has to solve a murder.
+- [OneShot](https://en.wikipedia.org/wiki/OneShot): a kid carries the sun to the top of a tower. the sun is a lightbulb, and the game knows you're there.
+- [In Other Waters](https://www.fellowtraveller.games/in-other-waters): you're the AI that guides a stranded scientist through an alien ocean.
+- [A Space for the Unbound](https://www.togeproductions.com/project/a-space-for-the-unbound/): a boy, his girlfriend, and some strange powers in indonesia at the end of the 90s.
+- [FAR: Lone Sails](https://www.far-game.com/): you cross a dried-out ocean in one odd vehicle, and you keep it moving.
+- [Hello Charlotte](https://etherane.itch.io/hello-charlotte-ep1): charlotte is a puppet, and you're the one controlling her. keep her safe. or don't.
 
 ## what this site is made of
 
