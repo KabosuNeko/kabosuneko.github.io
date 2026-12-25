@@ -48,7 +48,8 @@ Ratios are against the page.
   check and the gallery, which made it hard to tell that they were a menu.
 - Between them is a small note about rights: CC0 for the words and code, or the photos' copyright in the
   gallery. It does not say "all content", because the photos and the drawings are not CC0.
-- Nadeshiko's greeting is a line of text in a reserved space above her: nothing moves when it appears.
+- Nadeshiko says hello and Rin answers in a few words, each above her own drawing, in a reserved space:
+  nothing moves when the lines appear.
 - Projects are rows with a full-width target. Descriptions stay on phones, because the names alone say
   nothing about the projects.
 - Star counts are written as words: no icon to load, and a screen reader gets it right.
@@ -62,7 +63,7 @@ Ratios are against the page.
 - The OpenStreetMap and Open-Meteo credit is a licence condition, not decoration.
 - Blog posts are Markdown files and the HTML is committed. One short script and `cmark` do the work, so
   deploying is still a plain push and the site does not depend on a generator to keep running.
-- Blog pages load no JavaScript, so their mascots do not say hello.
+- Blog pages load no JavaScript, so their mascots stay quiet.
 - The 404 page has the same header and footer, so an error does not look like another site.
 
 ## Constraints

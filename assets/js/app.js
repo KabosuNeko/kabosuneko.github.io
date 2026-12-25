@@ -1,4 +1,4 @@
-// Shared app logic: toast, email copy, Nadeshiko greeting, star counts, camp check.
+// Shared app logic: toast, email copy, mascot greeting, star counts, camp check.
 (function () {
     'use strict';
 
@@ -26,20 +26,24 @@
         });
     }
 
+    // Nadeshiko's line and Rin's answer to it.
     var GREETINGS = {
-        morning: ['Ohayou!', 'Morning, camper.', 'Breakfast time.'],
-        afternoon: ['Konnichiwa!', 'Nice weather today.', 'Tea break?'],
-        evening: ['Konbanwa!', 'Campfire time.', 'Dinner smells good.'],
-        night: ['Oyasumi...', 'Still up?', 'Mata ashita!']
+        morning: [['Ohayou!', '...morning.'], ['Morning, camper.', 'five more minutes.'], ['Breakfast time.', 'already ate.']],
+        afternoon: [['Konnichiwa!', 'hey.'], ['Nice weather today.', 'mm.'], ['Tea break?', 'sure.']],
+        evening: [['Konbanwa!', 'evening.'], ['Campfire time.', "i'll get the wood."], ['Dinner smells good.', "it's curry noodles."]],
+        night: [['Oyasumi...', 'night.'], ['Still up?', 'you too.'], ['Mata ashita!', 'see you.']]
     };
 
-    function greetNadeshiko() {
-        var bubble = document.getElementById('nadeBubble');
-        if (!bubble) return;
+    function greet() {
+        var nade = document.getElementById('nadeBubble');
+        var rin = document.getElementById('rinBubble');
+        if (!nade || !rin) return;
         var h = new Date().getHours();
         var slot = h < 5 ? 'night' : h < 11 ? 'morning' : h < 17 ? 'afternoon' : h < 22 ? 'evening' : 'night';
         var lines = GREETINGS[slot];
-        bubble.textContent = lines[Math.floor(Math.random() * lines.length)];
+        var pair = lines[Math.floor(Math.random() * lines.length)];
+        nade.textContent = pair[0];
+        rin.textContent = pair[1];
     }
 
     function updateStars() {
@@ -420,7 +424,7 @@
 
         updateStars();
 
-        greetNadeshiko();
+        greet();
 
         if (document.getElementById('campBody')) {
             var radius = document.getElementById('campRadius');

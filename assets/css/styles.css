@@ -177,8 +177,15 @@ select {
 
 .greeting {
   grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
   min-height: 2.15em;
   text-align: left;
+}
+
+.greeting span + span {
+  text-align: right;
 }
 
 section {
