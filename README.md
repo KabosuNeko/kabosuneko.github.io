@@ -117,3 +117,18 @@ Push to `main`. GitHub Pages serves the repository root as is.
 - `404.html` uses root-relative paths (`/`, `/assets/...`) because GitHub Pages serves that file for
   missing paths at any depth. The gallery and the camp check use them too; only the home page is
   relative.
+
+## License
+
+The code and the writing (`blog/`, `why.md`, `stuff.md` and the HTML made from them) are
+[CC0 1.0](LICENSE): use them for anything, no credit needed.
+
+Not covered by CC0:
+
+- The photos in `assets/gallery/` and `assets/img/og-image.jpg`: © Nainne, all rights reserved.
+- The drawings: not mine, they belong to their owners.
+  - Avatar: cropped from [a drawing](https://www.pixiv.net/en/artworks/111319418) by lmay, FeBeiW on Pixiv.
+  - Nadeshiko and Rin: by inishie ([Pixiv](https://www.pixiv.net/en/users/16722)). They are characters from
+    Yuru Camp.
+- The logo.
+- The fonts: SIL Open Font License, see the files in `assets/fonts/`.
