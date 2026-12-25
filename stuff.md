@@ -88,7 +88,7 @@ for the security and privacy ones, there's [a whole evening](/blog/one-boring-ev
 - [Moto G86 Power](https://www.gsmarena.com/motorola_moto_g86_power_5g-13918.php): my main phone. the system is barebones, and i like that. a good pick if you just want a phone and don't have a lot of money.
 - [Sony Xperia 1 II](https://www.gsmarena.com/sony_xperia_1_ii-10096.php): my old phone, insanely thin and light, with a 4K screen. i broke it by accident, so now it's my offline music player. good 3.5mm jack.
 - [Xiaomi Mix 4](https://www.gsmarena.com/xiaomi_mix_4-11040.php): great hardware, and a gorgeous screen with the camera hidden under it. but it runs HyperOS 1. hell nah.
-- [Moondrop LAN II Pop](https://moondroplab.com/en/products/lan-ii): my main IEMs. i like how they're tuned, and the cable in the box is surprisingly good.
+- [Moondrop LAN II](https://moondroplab.com/en/products/lan-ii): my main IEMs. i like how they're tuned, and the cable in the box is surprisingly good.
 - [Moondrop Pudding](https://moondroplab.com/en/products/pudding): my wireless earbuds, for when i can't bring the LAN II. good noise canceling, and the battery lasts forever.
 
 <h2 id="fiction">fiction</h2>
