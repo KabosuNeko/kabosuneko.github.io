@@ -1,5 +1,6 @@
 #!/bin/sh
 # Turn each blog/<name>.md into blog/<name>/index.html and list them in blog/index.html.
+# why.md becomes why/index.html the same way, but is not listed.
 # Needs cmark. The first three lines of a post are "# Title", YYYY-MM-DD and a one-sentence summary.
 # The date may be followed by ", updated YYYY".
 set -eu
@@ -49,20 +50,19 @@ $(cat)
 EOF
 }
 
-rows=$(
-    for post in blog/*.md; do
-        name=$(basename "$post" .md)
-        title=$(sed -n '1s/^# //p' "$post" | escape)
-        dates=$(sed -n '2{/^[0-9]\{4\}-[0-9][0-9]-[0-9][0-9]\(, updated [0-9]\{4\}\)\{0,1\}$/p;}' "$post")
-        date=${dates%%,*}
-        summary=$(sed -n 3p "$post" | escape)
-        if [ -z "$title" ] || [ -z "$date" ] || [ -z "$summary" ]; then
-            echo "$post: the first three lines must be '# Title', YYYY-MM-DD and a summary" >&2
-            exit 1
-        fi
-        body=$(tail -n +4 "$post" | cmark --unsafe)
-        mkdir -p "blog/$name"
-        page "$title" "$summary" "/blog/$name/" article > "blog/$name/index.html" <<EOF
+# article <file.md> <directory>; leaves title, date and summary set for the caller
+article() {
+    title=$(sed -n '1s/^# //p' "$1" | escape)
+    dates=$(sed -n '2{/^[0-9]\{4\}-[0-9][0-9]-[0-9][0-9]\(, updated [0-9]\{4\}\)\{0,1\}$/p;}' "$1")
+    date=${dates%%,*}
+    summary=$(sed -n 3p "$1" | escape)
+    if [ -z "$title" ] || [ -z "$date" ] || [ -z "$summary" ]; then
+        echo "$1: the first three lines must be '# Title', YYYY-MM-DD and a summary" >&2
+        exit 1
+    fi
+    body=$(tail -n +4 "$1" | cmark --unsafe)
+    mkdir -p "$2"
+    page "$title" "$summary" "/$2/" article > "$2/index.html" <<EOF
 <h1>$title</h1>
 <p class="lead">$summary</p>
 <p class="meta"><time datetime="$date">$date</time>${dates#"$date"}</p>
@@ -70,6 +70,14 @@ rows=$(
 $body
 </article>
 EOF
+}
+
+article why.md why
+
+rows=$(
+    for post in blog/*.md; do
+        name=$(basename "$post" .md)
+        article "$post" "blog/$name"
         # One line per post, so the list can be sorted by the date in front.
         echo "$date<li><a class=\"row\" href=\"/blog/$name/\"><span class=\"row-name\">$title</span><span class=\"meta\">$date</span><span class=\"row-desc\">$summary</span></a></li>"
     done

@@ -12,7 +12,8 @@ No dependencies, no framework. Plain HTML, CSS, and JavaScript. Blog posts are M
     gallery/index.html  photo gallery
     camp/index.html     camp check: weather and nearby camp sites
     blog/               posts as .md, and the HTML that build.sh makes from them
-    build.sh            blog generator, needs cmark
+    why.md, why/        why this site exists, written like a post but not listed in the blog
+    build.sh            generator for blog/ and why/, needs cmark
     404.html            error page
     robots.txt          crawler policy
     sitemap.xml         indexable URLs
