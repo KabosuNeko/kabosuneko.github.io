@@ -12,13 +12,13 @@ i was putting in extra work to be easier to find.
 
 websites don't need cookies to recognize you. they can look at your screen size, your fonts, your graphics card and a pile of other boring details, and the combination is often enough. in 2010 the EFF tested around half a million browsers, and [84%](https://www.eff.org/deeplinks/2010/05/every-browser-unique-results-fom-panopticlick) were unique.
 
-those were people who went looking for a privacy test, though. on a big, ordinary french website in 2018, only [33.6%](https://www.doc.ic.ac.uk/~maffeis/331/docs/EffectivenessOfFingerprinting.pdf) of about 2 million fingerprints were. so there is a crowd to hide in, but change a few details and you'll very probably stick out of it.
+those were people who went looking for a privacy test, though. a 2018 study looked at about 2 million fingerprints from a big, ordinary french website, and only [33.6%](https://www.doc.ic.ac.uk/~maffeis/331/docs/EffectivenessOfFingerprinting.pdf) were. so there is a crowd to hide in, but if even one detail changes, you'll very probably stick out of it.
 
-and hiding shows. [another 2018 study](https://www.usenix.org/conference/usenixsecurity18/presentation/vastel) built a scanner that spots anti-fingerprinting tools by the contradictions they leave behind, and it could even work out things like the real browser or system underneath.
+and hiding shows. [another 2018 study](https://www.usenix.org/conference/usenixsecurity18/presentation/vastel) built a scanner that spots anti-fingerprinting tools by the contradictions they leave behind, and it could even work out things like the real browser or system underneath. getting caught doesn't always make you easier to track, the authors say. a lot depends on how many other people use the same tool. millions, and you're still in a crowd. a handful, and good luck.
 
 it's like wearing a ski mask to the supermarket. nobody sees your face, but everyone remembers you.
 
-even the way you move your mouse can give you away: researchers have [spent years](https://arxiv.org/abs/2208.09061) telling people apart by it, mostly to check logins. there's no setting for "move the mouse like someone else".
+even the way you move your mouse can help give you away: researchers have [spent years](https://arxiv.org/abs/2208.09061) telling people apart by it, mostly to check logins. there's no setting for "move the mouse like someone else".
 
 ## be boring
 
