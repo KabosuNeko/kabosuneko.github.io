@@ -52,7 +52,6 @@ Ratios are against the page.
   nothing moves when the lines appear.
 - Projects are rows with a full-width target. Descriptions stay on phones, because the names alone say
   nothing about the projects.
-- Star counts are written as words: no icon to load, and a screen reader gets it right.
 - Contact rows show the address itself, so it can be read and copied with scripts off.
 - The forecast is a table, since it is one: named columns say what each number is.
 - The lightbox uses the page colour and text buttons, and works by click and by arrow keys.

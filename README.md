@@ -55,8 +55,6 @@ In `assets/js/app.js`:
 - Weather comes from Open-Meteo, camp sites from OpenStreetMap through Overpass. No keys, but both licences
   require the credit on the page.
 
-Star counts come from GitHub. The numbers in `index.html` show when that fails, so refresh them now and then.
-
 ## License
 
 The code and the writing are [CC0 1.0](LICENSE): use them for anything, no credit needed. That covers

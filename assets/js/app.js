@@ -1,4 +1,4 @@
-// Shared app logic: toast, email copy, mascot greeting, star counts, camp check.
+// Shared app logic: toast, email copy, mascot greeting, camp check.
 (function () {
     'use strict';
 
@@ -44,24 +44,6 @@
         var pair = lines[Math.floor(Math.random() * lines.length)];
         nade.textContent = pair[0];
         rin.textContent = pair[1];
-    }
-
-    function updateStars() {
-        var tags = document.querySelectorAll('[data-repo]');
-        if (!tags.length) return;
-        fetch('https://api.github.com/users/KabosuNeko/repos?per_page=100')
-            .then(function (res) { return res.ok ? res.json() : null; })
-            .then(function (list) {
-                if (!Array.isArray(list)) return;
-                var stars = {};
-                list.forEach(function (repo) { stars[repo.name.toLowerCase()] = repo.stargazers_count; });
-                tags.forEach(function (tag) {
-                    var count = stars[tag.getAttribute('data-repo').toLowerCase()];
-                    if (typeof count !== 'number') return;
-                    tag.textContent = tag.getAttribute('data-lang') + ' · ' + count + (count === 1 ? ' star' : ' stars');
-                });
-            })
-            .catch(function () {});
     }
 
     // Camp check: the one part of the page that reaches outside itself. Weather comes from
@@ -421,8 +403,6 @@
         document.querySelectorAll('[data-copy-email]').forEach(function (link) {
             link.addEventListener('click', copyEmail);
         });
-
-        updateStars();
 
         greet();
 
