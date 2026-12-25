@@ -62,10 +62,10 @@ to either needs new HTML, raise the `?v=` number in the four hand-written pages 
    so the grid does not jump, a `srcset` of the variants plus the original with `w` descriptors, and
    the shared `sizes` value.
 
-The `sizes` attribute matches the grid in `gallery.css`: one column below 640px, then two columns of 292px
-in the 600px page column.
+The `sizes` attribute matches the grid in `gallery.css`: two columns with an 8px gap on phones, and
+two columns of 292px from 640px up.
 
-    sizes="(min-width: 640px) 292px, calc(100vw - 40px)"
+    sizes="(min-width: 640px) 292px, calc(50vw - 24px)"
 
 The first photo in the grid loads eagerly with `fetchpriority="high"`; the rest stay `loading="lazy"`.
 

@@ -1,20 +1,14 @@
 .gallery-grid {
-  columns: 1;
-  column-gap: 16px;
+  --gap: 8px;
+  columns: 2;
+  column-gap: var(--gap);
   margin: 48px 0 32px;
-}
-
-/* The sizes attribute of every photo repeats this breakpoint. */
-@media (min-width: 640px) {
-  .gallery-grid {
-    columns: 2;
-  }
 }
 
 .gallery-item {
   display: block;
   width: 100%;
-  margin-bottom: 16px;
+  margin-bottom: var(--gap);
   break-inside: avoid;
   border-radius: 8px;
 }
@@ -36,7 +30,7 @@
   height: 100%;
   max-width: none;
   max-height: none;
-  padding: 8px 20px;
+  padding: 8px 0;
   border: 0;
   background: var(--page);
   color: var(--text);
@@ -46,6 +40,11 @@
   display: grid;
   grid-template: auto minmax(0, 1fr) auto / minmax(0, 1fr);
   gap: 8px;
+}
+
+/* Without this, swiping to the previous photo makes the browser go back a page. */
+html:has(.lightbox[open]) {
+  overscroll-behavior-x: none;
 }
 
 .lightbox-img {
@@ -73,4 +72,15 @@
   align-items: center;
   justify-content: center;
   gap: 16px;
+}
+
+/* The sizes attribute of every photo repeats this breakpoint. */
+@media (min-width: 640px) {
+  .gallery-grid {
+    --gap: 16px;
+  }
+
+  .lightbox {
+    padding: 8px 20px;
+  }
 }
