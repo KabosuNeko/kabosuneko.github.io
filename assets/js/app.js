@@ -1,13 +1,6 @@
-// Shared app logic: clock, toast, email copy, Nadeshiko greeting, star counts, camp check.
+// Shared app logic: toast, email copy, Nadeshiko greeting, star counts, camp check.
 (function () {
     'use strict';
-
-    function updateClock() {
-        var now = new Date();
-        var h = now.getHours();
-        var m = now.getMinutes();
-        document.getElementById('clock').textContent = (h < 10 ? '0' : '') + h + ':' + (m < 10 ? '0' : '') + m;
-    }
 
     function showToast(msg) {
         var toast = document.getElementById('copyToast');
@@ -39,7 +32,6 @@
         evening: ['Konbanwa!', 'Campfire time.', 'Dinner smells good.'],
         night: ['Oyasumi...', 'Still up?', 'Mata ashita!']
     };
-    var nadeTimer = null;
 
     function greetNadeshiko() {
         var bubble = document.getElementById('nadeBubble');
@@ -48,10 +40,6 @@
         var slot = h < 5 ? 'night' : h < 11 ? 'morning' : h < 17 ? 'afternoon' : h < 22 ? 'evening' : 'night';
         var lines = GREETINGS[slot];
         bubble.textContent = lines[Math.floor(Math.random() * lines.length)];
-        clearTimeout(nadeTimer);
-        nadeTimer = setTimeout(function () {
-            bubble.textContent = '';
-        }, 3000);
     }
 
     function updateStars() {
@@ -418,33 +406,13 @@
     }
 
     document.addEventListener('DOMContentLoaded', function () {
-        if (document.getElementById('clock')) {
-            updateClock();
-            // One write per displayed minute instead of 60: re-align to the next minute.
-            (function scheduleClock() {
-                var now = new Date();
-                var delay = 60000 - (now.getSeconds() * 1000 + now.getMilliseconds()) + 50;
-                setTimeout(function () { updateClock(); scheduleClock(); }, delay);
-            })();
-        }
-
         document.querySelectorAll('[data-copy-email]').forEach(function (link) {
             link.addEventListener('click', copyEmail);
         });
 
         updateStars();
 
-        var nade = document.querySelector('.nadeshiko');
-        if (nade) {
-            // On the camp page she re-runs the lookup; every other page links her to that page.
-            if (nade.tagName === 'BUTTON' && document.getElementById('campBody')) {
-                nade.addEventListener('click', function () {
-                    greetNadeshiko();
-                    runCampCheck(true);
-                });
-            }
-            setTimeout(greetNadeshiko, 500); // greet once shortly after the page appears
-        }
+        greetNadeshiko();
 
         if (document.getElementById('campBody')) {
             var radius = document.getElementById('campRadius');

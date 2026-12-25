@@ -25,29 +25,27 @@ Ratios are against the page.
 | `--heading` | `#171717` (17.9) | `#ffffff` (17.9) | titles, row names, focus outline |
 | `--text` | `#383838` (11.7) | `#f8f8f8` (16.9) | body |
 | `--muted` | `#6b6b6b` (5.3) | `#a4a4a4` (7.2) | secondary text |
-| `--accent` | `#8a6700` (5.2) | `#eed55b` (12.2) | current page only |
 | `--fill` | `#f3f3f3` | `#262626` | the two controls on the camp check |
 | `--line` | `#ededed` | `#333333` | hairlines |
 
-- The accent is the yellow of the tent logo, darkened for the light ground. It appears on the mark and
-  on the line under the mascot whose page you are on. Links, hover and focus stay gray.
+- No accent colour. Yellow stays in the tent logo; links, hover and focus are gray.
 - Light and dark follow the system. No switch: it would need a control to explain, stored state and a
   script before first paint, all to repeat a choice the visitor has already made.
 
 ## Layout
 
 - Column 600px, side margin 20px, 80px between sections (48px on phones).
-- The gallery is 1052px wide because its content is photos.
-- A 44px top bar holds the logo and the clock. On inner pages the logo and name link home, which
-  replaced the separate back button.
+- The gallery keeps the same column, with two photos side by side: a wider page made the whole layout jump
+  when moving between pages. The lightbox shows the photos large.
+- No top bar. Every page starts with the same row of five small links at the top of its column, so the
+  way around stays in one place. The current page is not underlined.
 
 ## Decisions and reasons
 
-- Mascots stand on a hairline in the page header, with a visible label. Both drawings are cut flat at
-  the bottom, so a line suits them. As fixed corner figures they covered the project rows on phones, and
-  their tooltips never showed on touch screens.
+- Mascots look over the bottom edge of the page, as decoration. Both drawings are cut flat at the
+  bottom, so the edge hides the cut. They used to be the links to the camp check and the gallery, which
+  made it hard to tell that they were a menu.
 - Nadeshiko's greeting is a line of text in a reserved space above her: nothing moves when it appears.
-- They are the only way to the camp check and the gallery. A second set of links would be noise.
 - Projects are rows with a full-width target. Descriptions stay on phones, because the names alone say
   nothing about the projects.
 - Star counts are written as words: no icon to load, and a screen reader gets it right.
@@ -61,10 +59,8 @@ Ratios are against the page.
 - The OpenStreetMap and Open-Meteo credit is a licence condition, not decoration.
 - Blog posts are Markdown files and the HTML is committed. One short script and `cmark` do the work, so
   deploying is still a plain push and the site does not depend on a generator to keep running.
-- Blog pages load no JavaScript. That leaves out the clock and the greeting, so they have no mascots:
+- Blog pages load no JavaScript. That leaves out the greeting, so they have no mascots:
   they are for reading.
-- The blog is linked from the top bar once it has a post, never before: an empty list is a placeholder.
-  The mascots already have their two places.
 - The 404 page has the same header and mascots, so an error does not look like another site.
 
 ## Constraints

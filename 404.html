@@ -12,42 +12,30 @@
     <meta property="og:title" content="Page Not Found - Nainne">
     <!-- Root-relative paths: GitHub Pages serves this file for missing paths at any depth. -->
     <link rel="icon" type="image/png" href="/assets/img/logo.png">
-    <script src="/assets/js/app.js" defer></script>
+    <script src="/assets/js/app.js?v=3" defer></script>
     <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="stylesheet" href="/assets/css/styles.css?v=8">
 </head>
 <body>
-    <header class="bar">
-        <a class="meta" href="/">
-            <img src="/assets/img/logo-40.webp" alt="" width="20" height="20">
-            Nainne
-        </a>
-        <span class="meta" id="clock"></span>
-    </header>
-
     <main class="wrap">
-        <div class="intro">
-            <div>
-                <p class="meta">404</p>
-                <h1>Lost in the woods 🏕️</h1>
-                <p class="lead">The page you're looking for wandered off on a camping trip.</p>
-                <p class="meta"><a href="/">Back to camp</a></p>
-            </div>
-            <nav class="mascots" aria-label="Other pages">
-                <p class="meta" id="nadeBubble" role="status"></p>
-                <div>
-                    <a class="mascot nadeshiko" href="/camp/">
-                        <img src="/assets/img/nadeshiko.webp" alt="" width="64" height="96">
-                        <span>Camp check</span>
-                    </a>
-                    <a class="mascot" href="/gallery/">
-                        <img src="/assets/img/rin.webp" alt="" width="64" height="96">
-                        <span>Photo gallery</span>
-                    </a>
-                </div>
-            </nav>
-        </div>
+        <nav class="meta links">
+            <a href="/">home</a>
+            <a href="/blog/">blog</a>
+            <a href="/gallery/">photos</a>
+            <a href="/camp/">camp</a>
+            <a href="/why/">why this site</a>
+        </nav>
+
+        <p class="meta">404</p>
+        <h1>Lost in the woods 🏕️</h1>
+        <p class="lead">The page you're looking for wandered off on a camping trip.</p>
     </main>
+
+    <footer class="mascots">
+        <p class="meta" id="nadeBubble"></p>
+        <img src="/assets/img/nadeshiko.webp" alt="" width="64" height="96">
+        <img src="/assets/img/rin.webp" alt="" width="64" height="96">
+    </footer>
 </body>
 </html>

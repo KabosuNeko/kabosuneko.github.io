@@ -31,22 +31,29 @@ page() {
     <link rel="icon" type="image/png" href="/assets/img/logo.png">
     <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="stylesheet" href="/assets/css/styles.css?v=8">
 </head>
 <body>
-    <header class="bar">
-        <a class="meta" href="/">
-            <img src="/assets/img/logo-40.webp" alt="" width="20" height="20">
-            Nainne
-        </a>
-        <a class="meta" href="/blog/">Blog</a>
-    </header>
-
     <main class="wrap">
+$(links "$3")
 $(cat)
     </main>
 </body>
 </html>
+EOF
+}
+
+# links <path>: the row at the top of every page, with that page marked as current.
+# The four hand-written pages carry a copy of it.
+links() {
+    sed "s|href=\"$1\"|& aria-current=\"page\"|" <<'EOF'
+<nav class="meta links">
+    <a href="/">home</a>
+    <a href="/blog/">blog</a>
+    <a href="/gallery/">photos</a>
+    <a href="/camp/">camp</a>
+    <a href="/why/">why this site</a>
+</nav>
 EOF
 }
 

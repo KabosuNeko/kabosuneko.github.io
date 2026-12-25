@@ -24,39 +24,22 @@
     <link rel="icon" type="image/png" href="/assets/img/logo.png">
     <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/assets/css/styles.css">
-    <script src="/assets/js/app.js" defer></script>
+    <link rel="stylesheet" href="/assets/css/styles.css?v=8">
+    <script src="/assets/js/app.js?v=3" defer></script>
 </head>
 
 <body>
-    <header class="bar">
-        <a class="meta" href="/">
-            <img src="/assets/img/logo-40.webp" alt="" width="20" height="20">
-            Nainne
-        </a>
-        <span class="meta" id="clock"></span>
-    </header>
-
     <main class="wrap">
-        <div class="intro">
-            <div>
-                <h1>Camp check</h1>
-                <p class="lead">Weather and the camp sites mapped in OpenStreetMap, for deciding whether tonight is a camping night.</p>
-            </div>
-            <nav class="mascots" aria-label="Other pages">
-                <p class="meta" id="nadeBubble" role="status"></p>
-                <div>
-                    <button class="mascot nadeshiko" type="button" aria-current="page">
-                        <img src="/assets/img/nadeshiko.webp" alt="" width="64" height="96">
-                        <span>Look up again</span>
-                    </button>
-                    <a class="mascot" href="/gallery/">
-                        <img src="/assets/img/rin.webp" alt="" width="64" height="96">
-                        <span>Photo gallery</span>
-                    </a>
-                </div>
-            </nav>
-        </div>
+        <nav class="meta links">
+            <a href="/">home</a>
+            <a href="/blog/">blog</a>
+            <a href="/gallery/">photos</a>
+            <a href="/camp/" aria-current="page">camp</a>
+            <a href="/why/">why this site</a>
+        </nav>
+
+        <h1>Camp check</h1>
+        <p class="lead">Weather and the camp sites mapped in OpenStreetMap, for deciding whether tonight is a camping night.</p>
 
         <div class="camp-controls">
             <label for="campRadius">Radius</label>
@@ -75,6 +58,12 @@
             weather from Open-Meteo and the camp sites from OpenStreetMap.</p>
         </noscript>
     </main>
+
+    <footer class="mascots">
+        <p class="meta" id="nadeBubble"></p>
+        <img src="/assets/img/nadeshiko.webp" alt="" width="64" height="96">
+        <img src="/assets/img/rin.webp" alt="" width="64" height="96">
+    </footer>
 </body>
 
 </html>

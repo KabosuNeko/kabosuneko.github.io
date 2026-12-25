@@ -4,16 +4,10 @@
   margin: 48px 0 32px;
 }
 
-/* The sizes attribute of every photo repeats these two breakpoints. */
+/* The sizes attribute of every photo repeats this breakpoint. */
 @media (min-width: 640px) {
   .gallery-grid {
     columns: 2;
-  }
-}
-
-@media (min-width: 1092px) {
-  .gallery-grid {
-    columns: 3;
   }
 }
 

@@ -19,7 +19,7 @@ No dependencies, no framework. Plain HTML, CSS, and JavaScript. Blog posts are M
     sitemap.xml         indexable URLs
     DESIGN.md           design direction and the reason for each decision
     assets/css/         styles.css (shared, colour tokens, font faces), gallery.css (grid, lightbox)
-    assets/js/          app.js (clock, email copy, greeting, star counts, camp check), gallery.js (lightbox)
+    assets/js/          app.js (email copy, greeting, star counts, camp check), gallery.js (lightbox)
     assets/fonts/       Inter and Newsreader subsets with their OFL licences
     assets/img/         logo, avatar, mascots
     assets/gallery/     photos and their display variants
@@ -42,6 +42,12 @@ No dependencies, no framework. Plain HTML, CSS, and JavaScript. Blog posts are M
 rename a post, remove its old `blog/<name>/` directory as well. The page head in `build.sh` is a copy of
 the other pages' head, so change both.
 
+## Changing the shared CSS or JavaScript
+
+Browsers keep `styles.css` and `app.js` for a while, so a new page can load with an old file. When a change
+to either needs new HTML, raise the `?v=` number in the four hand-written pages and `build.sh`, then run
+`./build.sh`.
+
 ## Adding a photo
 
 1. Put a `.webp` file in `assets/gallery/` (the original is the largest candidate each `srcset`
@@ -56,21 +62,20 @@ the other pages' head, so change both.
    so the grid does not jump, a `srcset` of the variants plus the original with `w` descriptors, and
    the shared `sizes` value.
 
-The `sizes` attribute matches the grid in `gallery.css`, which is one column up to 640px, two up to
-1092px, then three columns in a 1052px container with 16px gaps:
+The `sizes` attribute matches the grid in `gallery.css`: one column below 640px, then two columns of 292px
+in the 600px page column.
 
-    sizes="(min-width: 1092px) 340px, (min-width: 640px) calc(50vw - 28px), calc(100vw - 40px)"
+    sizes="(min-width: 640px) 292px, calc(100vw - 40px)"
 
 The first photo in the grid loads eagerly with `fetchpriority="high"`; the rest stay `loading="lazy"`.
 
 ## Camp check
 
 `/camp/` shows the weather and the camp sites mapped in OpenStreetMap around you, sorted by distance,
-with a radius switch (10/50/100 km) and a seven day forecast. Nadeshiko links to it from every
-other page; on this one she is a button that re-runs the lookup.
+with a radius switch (10/50/100 km) and a seven day forecast.
 
 The page opens on `DEFAULT_PLACE` in `assets/js/app.js` (Hanoi) and says so. It asks the browser for a
-location only when the visitor presses "Use my location" or Nadeshiko, waits 15 s at most, and goes back
+location only when the visitor presses "Use my location", waits 15 s at most, and goes back
 to the default place, with a message, if there is no answer. The forecast paints as soon as it arrives, so a slow camp list never holds it back.
 
 Two keyless services are involved, and both licences require the attribution the page displays:
@@ -97,7 +102,7 @@ Push to `main`. GitHub Pages serves the repository root as is.
 ## Notes
 
 - The pages read fine without JavaScript, except the camp check, which says it needs it. JavaScript
-  adds the clock, the Nadeshiko greeting, fresh star counts, and the gallery lightbox.
+  adds the Nadeshiko greeting, fresh star counts, and the gallery lightbox.
 - The Email row copies the address and says so next to the heading; without a working clipboard it
   opens the mail client instead of doing nothing.
 - Light and dark follow `prefers-color-scheme`. There is no switch and no script: the tokens are at the

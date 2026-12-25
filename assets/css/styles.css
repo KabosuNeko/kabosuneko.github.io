@@ -39,7 +39,6 @@
   --heading: #171717;
   --text: #383838;
   --muted: #6b6b6b;
-  --accent: #8a6700;
   --fill: #f3f3f3;
   --gap: 80px;
 }
@@ -51,7 +50,6 @@
     --heading: #ffffff;
     --text: #f8f8f8;
     --muted: #a4a4a4;
-    --accent: #eed55b;
     --fill: #262626;
   }
 }
@@ -63,6 +61,9 @@
 }
 
 body {
+  display: grid;
+  grid-template: 1fr auto / minmax(0, 1fr);
+  min-height: 100vh;
   background: var(--page);
   color: var(--text);
   font: 420 0.9375rem/1.55 'Inter', system-ui, sans-serif;
@@ -116,48 +117,23 @@ select {
   padding: 12px 0;
 }
 
-.bar {
+.links {
   display: flex;
-  align-items: center;
-  gap: 16px;
-  height: 44px;
-  padding: 0 20px;
-  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+  gap: 0 20px;
+  margin: -12px 0 20px;
 }
 
-.bar > :first-child {
-  margin-right: auto;
-}
-
-.bar a {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-width: 44px;
-  height: 44px;
+.links [aria-current] {
+  color: var(--heading);
   text-decoration: none;
 }
 
-#clock {
-  font-variant-numeric: tabular-nums;
-}
-
 .wrap {
+  width: 100%;
   max-width: 640px;
   margin: 0 auto;
   padding: var(--gap) 20px;
-}
-
-.wide {
-  max-width: 1092px;
-}
-
-.intro {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 24px;
 }
 
 .avatar {
@@ -173,43 +149,19 @@ select {
   line-height: 1.5;
 }
 
-/* Both drawings are cut flat at the bottom, so they stand on a line instead of floating. */
+/* Both drawings are cut flat at the bottom, so they look over the bottom edge of the page. */
 .mascots {
-  flex: none;
+  text-align: center;
 }
 
 .mascots p {
-  min-height: 24px;
+  min-height: 28px;
 }
 
-.mascots div {
-  display: flex;
-}
-
-.mascot {
-  width: 96px;
-  color: var(--muted);
-  font-size: 0.8125rem;
-  text-align: center;
-  text-decoration: none;
-}
-
-.mascot img {
-  display: block;
+.mascots img {
   height: 96px;
-  margin: 0 auto;
-}
-
-.mascot span {
-  display: block;
-  padding-top: 8px;
-  border-top: 1px solid var(--line);
-}
-
-.mascot[aria-current] span {
-  padding-top: 7px;
-  border-top: 2px solid var(--accent);
-  color: var(--heading);
+  margin: 0 8px;
+  vertical-align: bottom;
 }
 
 section {
@@ -249,9 +201,8 @@ section {
   color: var(--muted);
 }
 
-.bar a:hover,
-.row:hover .row-name,
-.mascot:hover span {
+.links a:hover,
+.row:hover .row-name {
   color: var(--heading);
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -380,13 +331,5 @@ tr > :last-child {
   h1 {
     font-size: 1.875rem;
     line-height: 1.2;
-  }
-
-  .intro {
-    display: block;
-  }
-
-  .mascots {
-    margin-top: 16px;
   }
 }
