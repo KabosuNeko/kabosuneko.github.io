@@ -28,6 +28,6 @@ there are no ads, no analytics and no cookies. the page you're reading has no ja
 
 there's a page that looks for camp sites near you. there are photos. there are two girls from an anime about camping, and one of them says hello. none of that has a reason. i like it, and it's my site.
 
-i think that's the actual answer. most places online already decided what your page looks like, and who gets to see it. here i can put a tent in the corner.
+i think that's the actual answer. most places online already decided what your page looks like, and who gets to see it. here i can put a tent in the browser tab.
 
-so there's a tent in the corner.
+so there's a tent in the browser tab.
