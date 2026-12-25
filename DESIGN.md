@@ -38,7 +38,7 @@ Ratios are against the page.
 - The gallery keeps the same column, with two photos side by side: a wider page made the whole layout jump
   when moving between pages. The lightbox shows the photos large,
   edge to edge on phones, where a swipe changes the photo.
-- No top bar. Every page starts with the same row of five small links at the top of its column, so the
+- No top bar. Every page starts with the same row of six small links at the top of its column, so the
   way around stays in one place. The current page is not underlined.
 
 ## Decisions and reasons

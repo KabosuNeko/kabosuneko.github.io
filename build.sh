@@ -1,6 +1,6 @@
 #!/bin/sh
 # Turn each blog/<name>.md into blog/<name>/index.html and list them in blog/index.html.
-# why.md becomes why/index.html the same way, but is not listed.
+# why.md and stuff.md become why/ and stuff/ the same way, but are not listed.
 # Needs cmark. The first three lines of a post are "# Title", YYYY-MM-DD and a one-sentence summary.
 # The date may be followed by ", updated YYYY".
 set -eu
@@ -52,7 +52,8 @@ links() {
     <a href="/blog/">blog</a>
     <a href="/gallery/">photos</a>
     <a href="/camp/">camp</a>
-    <a href="/why/">why this site</a>
+    <a href="/stuff/">stuff</a>
+    <a href="/why/">why</a>
 </nav>
 EOF
 }
@@ -80,6 +81,7 @@ EOF
 }
 
 article why.md why
+article stuff.md stuff
 
 rows=$(
     for post in blog/*.md; do
