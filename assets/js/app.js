@@ -13,10 +13,9 @@
         var toast = document.getElementById('copyToast');
         if (!toast) return;
         toast.textContent = msg;
-        toast.classList.add('show');
         clearTimeout(toast._timer);
         toast._timer = setTimeout(function () {
-            toast.classList.remove('show');
+            toast.textContent = '';
         }, 2500);
     }
 
@@ -43,25 +42,20 @@
     var nadeTimer = null;
 
     function greetNadeshiko() {
-        var el = document.querySelector('.nadeshiko');
         var bubble = document.getElementById('nadeBubble');
-        if (!el || !bubble) return;
-        el.classList.remove('bounce');
-        void el.offsetWidth; // restart the bounce animation
-        el.classList.add('bounce');
+        if (!bubble) return;
         var h = new Date().getHours();
         var slot = h < 5 ? 'night' : h < 11 ? 'morning' : h < 17 ? 'afternoon' : h < 22 ? 'evening' : 'night';
         var lines = GREETINGS[slot];
         bubble.textContent = lines[Math.floor(Math.random() * lines.length)];
-        bubble.classList.add('show');
         clearTimeout(nadeTimer);
         nadeTimer = setTimeout(function () {
-            bubble.classList.remove('show');
+            bubble.textContent = '';
         }, 3000);
     }
 
     function updateStars() {
-        var tags = document.querySelectorAll('.tag[data-repo]');
+        var tags = document.querySelectorAll('[data-repo]');
         if (!tags.length) return;
         fetch('https://api.github.com/users/KabosuNeko/repos?per_page=100')
             .then(function (res) { return res.ok ? res.json() : null; })
@@ -72,17 +66,7 @@
                 tags.forEach(function (tag) {
                     var count = stars[tag.getAttribute('data-repo').toLowerCase()];
                     if (typeof count !== 'number') return;
-                    var lang = tag.getAttribute('data-lang');
-                    tag.textContent = lang + ' · ' + count;
-                    // The star comes from the sprite: the rounded font has no U+2605, so a text
-                    // glyph would be drawn by whichever symbol font the visitor happens to have.
-                    var star = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-                    star.setAttribute('role', 'img');
-                    star.setAttribute('aria-label', 'stars');
-                    var use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
-                    use.setAttribute('href', '#icon-star');
-                    star.appendChild(use);
-                    tag.appendChild(star);
+                    tag.textContent = tag.getAttribute('data-lang') + ' · ' + count + (count === 1 ? ' star' : ' stars');
                 });
             })
             .catch(function () {});
