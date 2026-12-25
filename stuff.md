@@ -111,13 +111,12 @@ for the security and privacy ones, there's [a whole evening](/blog/one-boring-ev
 - [Super Cub](https://anilist.co/anime/113418): a lonely girl buys a Honda Cub and her world gets bigger. people call it a honda ad. they're wrong. best at night.
 - [Hello World](https://anilist.co/anime/106240): a boy in kyoto meets himself from ten years later, and they try to save a girl.
 - [The Tale of the Princess Kaguya](https://anilist.co/anime/16664): a girl found inside a bamboo stalk, drawn like the sketch is still moving.
-- [Call of the Night](https://anilist.co/anime/141391): a boy who can't sleep meets a vampire, and the city at night is the best part.
+- [Call of the Night](https://anilist.co/anime/141391): a boy who can't sleep meets a vampire. nothing else has an atmosphere like this, and it's my favorite one. watch it at night, of course.
 - [To Me, the One Who Loved You](https://anilist.co/anime/139311) and [To Every You I've Loved Before](https://anilist.co/anime/139310): two films about the same boy in parallel worlds. the ending changes depending on which one you watch first, so choose carefully. or don't.
 - [The Wind Rises](https://anilist.co/anime/16662): he only wants to build beautiful airplanes. the world wants them for war.
 - [Girls' Last Tour](https://anilist.co/anime/99420): the world already ended. two girls ride through what's left of it, looking for fuel and their next bowl of soup.
 - [Kaguya-sama: Love is War](https://anilist.co/anime/101921): two geniuses like each other, and each one is trying to make the other say it first.
-- [Clannad](https://anilist.co/anime/2167): a delinquent meets a girl who's repeating the school year, and his life starts to change. then comes [After Story](https://anilist.co/anime/4181).
-- [Saint Cecilia and Pastor Lawrence](https://anilist.co/anime/150972): the whole town looks up to the saint. only the pastor knows she's hopeless once everyone goes home.
+- [Saint Cecilia and Pastor Lawrence](https://anilist.co/anime/150972): the whole town looks up to the saint. only the pastor knows she's hopeless once everyone goes home. i'm not just here for the chill romcom: the side stories really mean something.
 
 <p id="films">films:</p>
 
