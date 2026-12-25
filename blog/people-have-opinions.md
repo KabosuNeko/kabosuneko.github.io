@@ -1,5 +1,5 @@
 # people have opinions.
-2026-12-25
+2025-08-11, updated 2026
 someone asks how to fix windows. "use linux" is not a fix.
 
 i use linux. i care about privacy, probably more than is good for me. so these are my people, and i say this with love: some of us are really annoying.
@@ -20,7 +20,7 @@ if you know the fix, say the fix. if you don't, you can also say nothing. it's f
 
 ## "lol, you use chrome"
 
-the other one i can't stand goes like this: "using chrome in 2026, lol", or "you're on windows and you talk about privacy and security?"
+the other one i can't stand goes like this: "people still using chrome, lol", or "you're on windows and you talk about privacy and security?"
 
 yes. and?
 
