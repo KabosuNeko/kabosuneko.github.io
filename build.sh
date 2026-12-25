@@ -77,6 +77,7 @@ rows=$(echo "$rows" | sort -r | cut -c11-)
 
 page Blog "Notes on the things Nainne builds." /blog/ website > blog/index.html <<EOF
 <h1>Blog</h1>
+<p class="lead">this is where i talk to myself. most of these were written a long time ago, i just only recently felt like posting them.</p>
 <ul class="rows posts">
 $rows
 </ul>

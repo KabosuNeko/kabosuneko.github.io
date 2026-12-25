@@ -35,9 +35,6 @@ No dependencies, no framework. Plain HTML, CSS, and JavaScript. Blog posts are M
 2. Run `./build.sh` (needs `cmark`), look at it with the local server, and commit the `.md` and the HTML
    together. Forgetting to run it means the change does not show up.
 
-There are no posts yet, so nothing links to the blog. With the first one, add
-`<a class="meta" href="blog/">Blog</a>` before the clock in `index.html`, and `/blog/` to `sitemap.xml`.
-
 `cmark` has no table syntax; write an HTML `<table>` in the Markdown when one is needed. To delete or
 rename a post, remove its old `blog/<name>/` directory as well. The page head in `build.sh` is a copy of
 the other pages' head, so change both.
