@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+    <meta name="referrer" content="no-referrer">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>don't let a stranger clean your windows - Nainne</title>
+    <meta name="description" content="windows comes with junk. you can take it out yourself, it's not that heavy.">
+    <meta property="og:title" content="don't let a stranger clean your windows - Nainne">
+    <meta property="og:description" content="windows comes with junk. you can take it out yourself, it's not that heavy.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://nainne.living-the.life/blog/debloat/">
+    <meta property="og:image" content="https://nainne.living-the.life/assets/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://nainne.living-the.life/blog/debloat/">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#171717" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/png" href="/assets/img/logo.png">
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/css/styles.css?v=11">
+</head>
+<body>
+    <main class="wrap">
+<nav class="meta links">
+    <a href="/">home</a>
+    <a href="/blog/">blog</a>
+    <a href="/gallery/">photos</a>
+    <a href="/stuff/">stuff</a>
+    <a href="/camp/">camp</a>
+    <a href="/why/">why</a>
+</nav>
+<h1>don't let a stranger clean your windows</h1>
+<p class="lead">windows comes with junk. you can take it out yourself, it's not that heavy.</p>
+<p class="meta"><time datetime="2025-07-27">2025-07-27</time>, updated 2026</p>
+<article class="post">
+<p>let's start with the part where everybody agrees. you buy a new laptop, you turn it on for the first time, and it's already full of things. an app you never asked for. a news feed. a suggestion to try another app. it's like moving into a new house and finding a salesman in the kitchen.</p>
+<p>so you look up how to fix it, and the internet has an answer: a debloat script. one command, two clicks, all clean.</p>
+<p>wait.</p>
+<h2>what you're actually doing</h2>
+<p>you're taking a program from somebody you've never met and running it as administrator, so it can change whatever it wants in your system. all because you wanted fewer strangers in your computer.</p>
+<p>at least one of these tools goes further. it asks you to tell your antivirus to ignore the whole C: drive first, because otherwise the antivirus complains. you can turn it back on later, they say.</p>
+<p>the C: drive is the computer. microsoft has <a href="https://learn.microsoft.com/en-us/defender-endpoint/common-exclusion-mistakes-microsoft-defender-antivirus">a list of folders you should never do that to</a>, and C: is right there on it.</p>
+<p>i'm not saying the tool is bad. i'm saying that &quot;turn off the guard, then let me in&quot; is also what a bad one would say.</p>
+<h2>the boring way</h2>
+<p>most of what annoys people has a normal switch:</p>
+<ul>
+<li><strong>apps you don't want</strong>: settings &gt; apps &gt; installed apps. <a href="https://support.microsoft.com/en-us/windows/uninstall-or-remove-apps-and-programs-in-windows-4b55f974-2cc6-2d2b-d092-5905080eaf98">uninstall</a>. a few are built in and won't leave.</li>
+<li><strong>suggestions and the advertising ID</strong>: settings &gt; privacy &amp; security. they're under <a href="https://support.microsoft.com/en-us/windows/general-privacy-settings-in-windows-7c7f6a09-cebd-5589-c376-7f505e5bf65a">general</a>, or &quot;recommendations &amp; offers&quot; on newer versions.</li>
+<li><strong>&quot;tips&quot; in your notifications</strong>: settings &gt; system &gt; notifications, all the way at the bottom.</li>
+<li><strong>extra data for microsoft</strong>: settings &gt; privacy &amp; security &gt; diagnostics &amp; feedback. turn off the optional part. it <a href="https://support.microsoft.com/en-us/windows/diagnostics-feedback-and-privacy-in-windows-28808a2b-a31b-dd73-dcd3-4559a5199319">can include</a> the websites you visit.</li>
+</ul>
+<p>it takes a while, and it's not fun. but when something acts weird next month, you'll know what you changed. after a script, all you know is that you clicked twice.</p>
+<h2>to be fair</h2>
+<p>you can't switch off everything this way. microsoft still gets the &quot;required&quot; data, and a big update may bring some of the junk back. that's annoying, and it's microsoft's fault, not yours.</p>
+<p>and some of the scripts are decent. <a href="https://github.com/Raphire/Win11Debloat">Win11Debloat</a> is open source, lets you pick each change, and can undo most of them. its own page still says to use it at your own risk, and i like that. it's honest.</p>
+<p>if you go that way: pick the changes yourself, make a restore point first, and leave your antivirus on. if it only works with the antivirus off, that's your answer.</p>
+<p>(and please don't install a whole windows that somebody else already &quot;cleaned&quot; for you. you have no idea what they left in there.)</p>
+<h2>one more thing</h2>
+<p>don't expect a faster computer. removing the weather app doesn't do much for an old hard drive. i've <a href="/blog/ccleaner/">said this before</a>, about a different broom.</p>
+<p>you're doing it so the computer stops trying to sell you things. that's a good enough reason.</p>
+</article>
+    </main>
+
+    <footer class="mascots">
+        <img src="/assets/img/nadeshiko.webp" alt="" width="64" height="96" loading="lazy">
+        <p class="meta">the words and code here are <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a><br>everything i know came from somebody. pass it on.</p>
+        <img src="/assets/img/rin.webp" alt="" width="64" height="96" loading="lazy">
+    </footer>
+</body>
+</html>
