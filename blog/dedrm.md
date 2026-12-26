@@ -20,7 +20,7 @@ it doesn't get you anything for free. you already paid. it just turns "you may r
 
 what got me thinking about this was a button. kindle used to have one that saved your books to a computer, and in february 2025 amazon [took it away](https://www.theverge.com/news/612898/amazon-removing-kindle-book-download-transfer-usb). the books are still there. there's just one less way out.
 
-so do it while you still can, not after the goodbye message. (it's already harder than it was. in 2026 amazon [changed the lock](https://blog.the-ebook-reader.com/2026/03/10/amazon-breaking-drm-removal-on-some-older-kindles-now/) on some older kindles too, so for some kindle books it may not work anymore.)
+so do it while you still can. in 2026 amazon [changed the lock](https://blog.the-ebook-reader.com/2026/03/10/amazon-breaking-drm-removal-on-some-older-kindles-now/) on some older kindles too, so for some books it may already be too late.
 
 ## is that allowed?
 
@@ -36,6 +36,4 @@ buy it first, and keep the copy to yourself.
 
 that's the whole difference. a backup is for you. if you upload it for everyone, it isn't a backup anymore, and the person who wrote the book gets nothing.
 
-(i don't think [piracy is fine just because the buy button lies](/blog/owning/). i do think you get to keep what you bought.)
-
-you wouldn't let a bookstore keep a key to your house so it can check on your shelf. don't leave one in the books.
+i don't think [piracy is fine just because the buy button lies](/blog/owning/). i do think you get to keep what you bought.

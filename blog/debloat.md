@@ -16,7 +16,7 @@ at least one of these tools goes further. it asks you to tell your antivirus to 
 
 the C: drive is the computer. microsoft has [a list of folders you should never do that to](https://learn.microsoft.com/en-us/defender-endpoint/common-exclusion-mistakes-microsoft-defender-antivirus), and C: is right there on it.
 
-i'm not saying the tool is bad. i'm saying that "turn off the guard, then let me in" is also what a bad one would say.
+"turn off the guard, then let me in" is also what a bad tool would say.
 
 ## the boring way
 
@@ -41,6 +41,4 @@ if you go that way: pick the changes yourself, make a restore point first, and l
 
 ## one more thing
 
-don't expect a faster computer. removing the weather app doesn't do much for an old hard drive. i've [said this before](/blog/ccleaner/), about a different broom.
-
-you're doing it so the computer stops trying to sell you things. that's a good enough reason.
+don't expect a faster computer. you're doing it so the computer stops trying to sell you things.

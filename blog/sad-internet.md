@@ -47,5 +47,3 @@ both of these are true for me. i'm happy that i get to make the things i dreamed
 i don't have a fix, and i'm not the right person to have one.
 
 but to everyone whose work i'm standing on: thank you. i'm trying to make something good with it.
-
-i just wanted to say it out loud somewhere.

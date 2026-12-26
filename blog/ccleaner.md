@@ -37,4 +37,4 @@ that can happen to any program, and it was years ago, so i don't think it means 
 
 it's from 2004. windows was a different animal back then, and a tool that cleaned up after it made sense. it's also nice to have everything in one window, and if you know what you're clicking, it probably won't hurt you.
 
-but if someone asks you why their computer is slow, please don't send them a broom. ask them what starts when they turn it on.
+but if someone asks you why their computer is slow, ask them what starts when they turn it on.

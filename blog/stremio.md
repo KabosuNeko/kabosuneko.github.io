@@ -35,13 +35,13 @@ compare that with Popcorn Time, which came before it. same idea, same nice poste
 
 with Stremio, if an addon dies, the app doesn't even notice. somebody makes another one. the guide for making them is public, and an addon can be small enough to be a few text files.
 
-(it's good engineering even if you forget about the movies. addons usually don't run on your computer, so a bad one has a harder time doing anything to it. not impossible: in 2017 researchers found a way in [through subtitles](https://research.checkpoint.com/2017/hacked-in-translation/), and it got fixed. still, the thing that confuses the lawyers also keeps most of the strangers' code away from your files.)
+(addons usually don't run on your computer, so a bad one has a harder time doing anything to it. not impossible: in 2017 there was a way in [through subtitles](https://research.checkpoint.com/2017/hacked-in-translation/), fixed since.)
 
 ## did it work?
 
 mostly. around new year 2026 it [disappeared from google play](https://en.wikipedia.org/wiki/Stremio#Availability), and the light version on apple's store, the one that couldn't even play torrents, got removed too. a couple of weeks later it was [back on google play](https://troypoint.com/stremio-returns-to-google-play-removed-from-amazon-apple-app-stores/). its website says it has more than 30 million users.
 
-but clever isn't the same as legal. splitting the thing into pieces makes it hard to say *who* is responsible, and [people who study this](https://vu.edu.au/about-vu/news-events/news/apps-such-as-stremio-let-you-stream-for-free-how-do-they-work-and-are-they-legal) say the same: the app isn't illegal by itself, but watching a pirated movie through it with torrents generally is. (they're talking about australia. look up your own country.) look at the list again. everyone on it has a good excuse except the last one. (and with a torrent, that crowd of strangers can see your ip address.)
+but clever isn't the same as legal. splitting the thing into pieces makes it hard to say *who* is responsible, and [people who study this](https://vu.edu.au/about-vu/news-events/news/apps-such-as-stremio-let-you-stream-for-free-how-do-they-work-and-are-they-legal) say the same: the app isn't illegal by itself, but in australia, watching a pirated movie through it with torrents generally is. look at the list again. everyone on it has a good excuse except the last one. (and with a torrent, that crowd of strangers can see your ip address.)
 
 and the people who made the movie still don't get paid. good architecture doesn't fix that.
 
