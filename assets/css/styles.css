@@ -232,8 +232,8 @@ section {
   text-underline-offset: 3px;
 }
 
-.posts {
-  margin-top: 24px;
+.lead + .links {
+  margin-bottom: -32px;
 }
 
 h1 + .lead + .meta {

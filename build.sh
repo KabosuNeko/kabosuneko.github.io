@@ -3,7 +3,8 @@
 # why.md and stuff.md become why/ and stuff/ the same way, but are not listed.
 # Every page goes into sitemap.xml.
 # Needs cmark. The first three lines of a post are "# Title", YYYY-MM-DD and a one-sentence summary.
-# The date may be followed by ", updated YYYY".
+# The date may be followed by ", updated YYYY". A post ends that line with ", topic", one of these, in page order:
+topics="privacy computers owning fiction thoughts"
 set -eu
 cd "$(dirname "$0")"
 
@@ -34,7 +35,7 @@ page() {
     <link rel="icon" type="image/png" href="/assets/img/logo.png">
     <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/assets/css/styles.css?v=11">
+    <link rel="stylesheet" href="/assets/css/styles.css?v=12">
 </head>
 <body>
     <main class="wrap">
@@ -67,10 +68,11 @@ links() {
 EOF
 }
 
-# article <file.md> <directory>; leaves title, date and summary set for the caller
+# article <file.md> <directory>; leaves title, date, topic and summary set for the caller
 article() {
     title=$(sed -n '1s/^# //p' "$1" | escape)
-    dates=$(sed -n '2{/^[0-9]\{4\}-[0-9][0-9]-[0-9][0-9]\(, updated [0-9]\{4\}\)\{0,1\}$/p;}' "$1")
+    topic=$(sed -n '2s/.*, \([a-z]*\)$/\1/p' "$1")
+    dates=$(sed -n '2{s/, [a-z]*$//;/^[0-9]\{4\}-[0-9][0-9]-[0-9][0-9]\(, updated [0-9]\{4\}\)\{0,1\}$/p;}' "$1")
     date=${dates%%,*}
     summary=$(sed -n 3p "$1" | escape)
     if [ -z "$title" ] || [ -z "$date" ] || [ -z "$summary" ]; then
@@ -96,19 +98,33 @@ rows=$(
     for post in blog/*.md; do
         name=$(basename "$post" .md)
         article "$post" "blog/$name"
-        # One line per post, so the list can be sorted by the date in front.
-        echo "$date<li><a class=\"row\" href=\"/blog/$name/\"><span class=\"row-name\">$title</span><span class=\"meta\">$date</span><span class=\"row-desc\">$summary</span></a></li>"
+        case " $topics " in
+            *" $topic "*) ;;
+            *) echo "$post: line 2 must end with ', ' and a topic: $topics" >&2; exit 1 ;;
+        esac
+        # One line per post, so the list can be split by topic and sorted by date.
+        echo "$topic $date<li><a class=\"row\" href=\"/blog/$name/\"><span class=\"row-name\">$title</span><span class=\"meta\">$date</span><span class=\"row-desc\">$summary</span></a></li>"
     done
 )
-# Sorted outside the loop: in a pipe, a bad post would not stop the script.
-rows=$(echo "$rows" | sort -r | cut -c11-)
+# Split outside the loop: in a pipe, a bad post would not stop the script.
+sections=$(
+    echo '<nav class="meta links" aria-label="on this page">'
+    for topic in $topics; do echo "<a href=\"#$topic\">$topic</a>"; done
+    echo '</nav>'
+    for topic in $topics; do
+        echo "<section aria-labelledby=\"$topic\">"
+        echo "<div class=\"section-head\"><h2 id=\"$topic\">$topic</h2></div>"
+        echo '<ul class="rows">'
+        echo "$rows" | sed -n "s/^$topic //p" | sort -r | cut -c11-
+        echo '</ul>'
+        echo '</section>'
+    done
+)
 
 page Blog "Posts about privacy, browsers and people, mostly opinions." /blog/ website > blog/index.html <<EOF
 <h1>Blog</h1>
 <p class="lead">this is where i talk to myself. most of these are old, i just only recently felt like cleaning them up, updating them and posting them.</p>
-<ul class="rows posts">
-$rows
-</ul>
+$sections
 EOF
 
 {

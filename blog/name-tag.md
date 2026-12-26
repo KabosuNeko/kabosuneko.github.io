@@ -1,5 +1,5 @@
 # your extensions are a name tag
-2024-10-20, updated 2026
+2024-10-20, privacy
 one privacy extension helps you. a whole collection introduces you.
 
 i already wrote about [trying too hard](/blog/please-track-me/) to be private. extensions deserve their own post, because they're the easiest way to do it. one click, one more shield icon, and you feel safer.

@@ -1,5 +1,5 @@
 # nobody cares (it's fine)
-2024-01-20, updated 2026
+2024-01-20, thoughts
 most people aren't thinking about you. that's the bad news, and it's also the good news.
 
 the world doesn't care about you by default.

@@ -1,5 +1,5 @@
 # if buying isn't owning
-2025-02-14, updated 2026
+2025-02-14, owning
 then piracy isn't stealing. it's a great line. i think it's about half right.
 
 in 2009, amazon reached into people's kindles and [deleted two books they had paid for](https://en.wikipedia.org/wiki/Amazon_Kindle#Removal_of_Nineteen_Eighty-Four_and_Animal_Farm).

@@ -1,5 +1,5 @@
 # please track me like everyone else
-2024-02-03, updated 2026
+2024-02-03, privacy
 i tried every privacy tip i could find, and all i got was easier to recognize.
 
 i used to have a vpn on 24/7. i tried to use Tor Browser, Mullvad Browser and LibreWolf as my normal, everyday browser. if a privacy tip existed on the internet, i had probably done it.

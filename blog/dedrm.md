@@ -1,5 +1,5 @@
 # take the lock off your books
-2025-03-15, updated 2026
+2025-03-15, owning
 two bookstores closed. only one of them told people what to do.
 
 in 2013, a small ebook store was closing. it sent its customers a goodbye message, and somewhere in there was the most useful thing a store has ever said: [you can strip the DRM from your books](https://www.eff.org/deeplinks/2014/12/pointing-users-drm-stripping-software-isnt-copyright-infringement-judge-rules), so they can follow you to your next device after we're gone.

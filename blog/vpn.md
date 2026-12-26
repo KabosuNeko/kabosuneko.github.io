@@ -1,5 +1,5 @@
 # a vpn is just someone else's internet
-2024-05-15, updated 2026
+2024-05-15, privacy
 it's a tunnel. somebody owns the other end.
 
 if you learned about VPNs from ads, here's what you know: hackers live in the cafe wifi, everyone can see your bank account, and for the price of a coffee a month a nice company will make you invisible.

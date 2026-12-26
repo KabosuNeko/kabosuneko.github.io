@@ -1,5 +1,5 @@
 # the piracy app with no piracy in it
-2026-03-12, updated 2026
+2026-03-12, owning
 it might be the best streaming app there is, and technically it did nothing wrong.
 
 the app is called [Stremio](https://www.stremio.com/). you've maybe seen it: movie posters, a search bar, you press play, it plays. it looks like netflix, except it doesn't care which company owns the movie.

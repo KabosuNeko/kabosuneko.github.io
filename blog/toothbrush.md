@@ -1,5 +1,5 @@
 # your toothbrush is innocent
-2024-02-09, updated 2026
+2024-02-09, updated 2026, privacy
 three million toothbrushes attacked a website. then somebody asked which ones.
 
 in early 2024, a swiss newspaper told a scary story. somebody is in the bathroom, brushing their teeth. meanwhile the toothbrush has been hacked, and together with three million other toothbrushes it's taking down a company's website. four hours offline. millions in damage.

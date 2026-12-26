@@ -1,5 +1,5 @@
 # the internet runs on some guy
-2025-09-15, updated 2026
+2025-09-15, computers
 or some girl. somebody with a normal job who fixes it on sundays, anyway.
 
 you'd think the internet is held up by giant companies with giant buildings. and it is, sort of. but if you look at what the giant companies are standing on, at the very bottom there's often one person, and they're tired.

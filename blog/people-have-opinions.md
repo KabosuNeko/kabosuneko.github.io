@@ -1,5 +1,5 @@
 # people have opinions.
-2025-08-11, updated 2026
+2025-08-11, computers
 someone asks how to fix windows. "use linux" is not a fix.
 
 i use linux. i care about privacy, probably more than is good for me. so these are my people, and i say this with love: some of us are really annoying.

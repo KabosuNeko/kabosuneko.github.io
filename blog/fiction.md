@@ -1,5 +1,5 @@
 # fiction is more than just a story
-2023-09-20, updated 2026
+2023-09-20, updated 2026, fiction
 none of it happened. it still did something to me.
 
 when i was preparing for the high school entrance exam, i watched an anime about girls who go camping.

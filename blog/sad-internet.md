@@ -1,5 +1,5 @@
 # the sad truth about the internet right now
-2026-01-30, updated 2026
+2026-01-30, thoughts
 everyone can make anything now. so everyone does, alone.
 
 a while ago i wrote that [AI will do everything we do](/blog/original/) one day. i was pretty calm about it.

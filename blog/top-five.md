@@ -1,5 +1,5 @@
 # there are 118 things in the top 5
-2024-09-11, updated 2026
+2024-09-11, updated 2026, privacy
 i followed the internet's privacy advice. all of it. that was the problem.
 
 ask a privacy community how to be a bit more private and you'll get a list. new browser, new email, new DNS, a vpn, a pile of extensions, a different operating system, and a different phone to go with it.

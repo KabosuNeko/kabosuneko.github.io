@@ -1,5 +1,5 @@
 # don't let a stranger clean your windows
-2025-07-27, updated 2026
+2025-07-27, computers
 windows comes with junk. you can take it out yourself, it's not that heavy.
 
 let's start with the part where everybody agrees. you buy a new laptop, you turn it on for the first time, and it's already full of things. an app you never asked for. a news feed. a suggestion to try another app. it's like moving into a new house and finding a salesman in the kitchen.

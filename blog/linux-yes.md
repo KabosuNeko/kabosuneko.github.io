@@ -1,5 +1,5 @@
 # the real reason i use linux and recommend it
-2025-08-15, updated 2026
+2025-08-15, updated 2026, computers
 it's the same reason i don't recommend it.
 
 people expect a serious answer. privacy. freedom. microsoft.

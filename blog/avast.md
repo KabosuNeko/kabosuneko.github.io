@@ -1,5 +1,5 @@
 # the guard was selling the keys
-2024-02-14, updated 2026
+2024-02-14, updated 2026, privacy
 Avast was supposed to watch for spies. it got a bit confused about the job.
 
 an antivirus gets to see everything. it reads your files, it checks what you download, it looks at every website before you do. you let it, because that's the deal: it watches your computer so nobody else does.

@@ -1,5 +1,5 @@
 # i have nothing to hide either
-2024-04-13, updated 2026
+2024-04-13, updated 2026, privacy
 my brother studied information security, and even he said it.
 
 i went to my older brother with all the privacy stuff i'd been digging up. he told me he has nothing to hide.

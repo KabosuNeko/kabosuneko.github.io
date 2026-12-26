@@ -20,7 +20,7 @@
     <link rel="icon" type="image/png" href="/assets/img/logo.png">
     <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/assets/css/styles.css?v=11">
+    <link rel="stylesheet" href="/assets/css/styles.css?v=12">
 </head>
 <body>
     <main class="wrap">
@@ -34,10 +34,32 @@
 </nav>
 <h1>Blog</h1>
 <p class="lead">this is where i talk to myself. most of these are old, i just only recently felt like cleaning them up, updating them and posting them.</p>
-<ul class="rows posts">
+<nav class="meta links" aria-label="on this page">
+<a href="#privacy">privacy</a>
+<a href="#computers">computers</a>
+<a href="#owning">owning</a>
+<a href="#fiction">fiction</a>
+<a href="#thoughts">thoughts</a>
+</nav>
+<section aria-labelledby="privacy">
+<div class="section-head"><h2 id="privacy">privacy</h2></div>
+<ul class="rows">
+<li><a class="row" href="/blog/one-boring-evening/"><span class="row-name">one boring evening</span><span class="meta">2025-03-08</span><span class="row-desc">that's about all the security and privacy a normal person needs.</span></a></li>
+<li><a class="row" href="/blog/very-private/"><span class="row-name">very private, also hacked</span><span class="meta">2025-01-28</span><span class="row-desc">people mix up privacy and security. i care about one a lot more.</span></a></li>
+<li><a class="row" href="/blog/small-crowd/"><span class="row-name">hiding in a very small crowd</span><span class="meta">2025-01-06</span><span class="row-desc">a privacy browser hides you among its other users. so how many are there?</span></a></li>
+<li><a class="row" href="/blog/name-tag/"><span class="row-name">your extensions are a name tag</span><span class="meta">2024-10-20</span><span class="row-desc">one privacy extension helps you. a whole collection introduces you.</span></a></li>
+<li><a class="row" href="/blog/top-five/"><span class="row-name">there are 118 things in the top 5</span><span class="meta">2024-09-11</span><span class="row-desc">i followed the internet's privacy advice. all of it. that was the problem.</span></a></li>
+<li><a class="row" href="/blog/vpn/"><span class="row-name">a vpn is just someone else's internet</span><span class="meta">2024-05-15</span><span class="row-desc">it's a tunnel. somebody owns the other end.</span></a></li>
+<li><a class="row" href="/blog/nothing-to-hide/"><span class="row-name">i have nothing to hide either</span><span class="meta">2024-04-13</span><span class="row-desc">my brother studied information security, and even he said it.</span></a></li>
+<li><a class="row" href="/blog/avast/"><span class="row-name">the guard was selling the keys</span><span class="meta">2024-02-14</span><span class="row-desc">Avast was supposed to watch for spies. it got a bit confused about the job.</span></a></li>
+<li><a class="row" href="/blog/toothbrush/"><span class="row-name">your toothbrush is innocent</span><span class="meta">2024-02-09</span><span class="row-desc">three million toothbrushes attacked a website. then somebody asked which ones.</span></a></li>
+<li><a class="row" href="/blog/please-track-me/"><span class="row-name">please track me like everyone else</span><span class="meta">2024-02-03</span><span class="row-desc">i tried every privacy tip i could find, and all i got was easier to recognize.</span></a></li>
+</ul>
+</section>
+<section aria-labelledby="computers">
+<div class="section-head"><h2 id="computers">computers</h2></div>
+<ul class="rows">
 <li><a class="row" href="/blog/yuzufox/"><span class="row-name">firefox was mostly fine without me</span><span class="meta">2026-07-15</span><span class="row-desc">i put everyone's firefox tweaks in one file. it got worse with every line.</span></a></li>
-<li><a class="row" href="/blog/stremio/"><span class="row-name">the piracy app with no piracy in it</span><span class="meta">2026-03-12</span><span class="row-desc">it might be the best streaming app there is, and technically it did nothing wrong.</span></a></li>
-<li><a class="row" href="/blog/sad-internet/"><span class="row-name">the sad truth about the internet right now</span><span class="meta">2026-01-30</span><span class="row-desc">everyone can make anything now. so everyone does, alone.</span></a></li>
 <li><a class="row" href="/blog/nier/"><span class="row-name">somebody just wanted to play nier</span><span class="meta">2025-09-16</span><span class="row-desc">and that's a big part of why your windows games run on linux.</span></a></li>
 <li><a class="row" href="/blog/some-guy/"><span class="row-name">the internet runs on some guy</span><span class="meta">2025-09-15</span><span class="row-desc">or some girl. somebody with a normal job who fixes it on sundays, anyway.</span></a></li>
 <li><a class="row" href="/blog/linux-yes/"><span class="row-name">the real reason i use linux and recommend it</span><span class="meta">2025-08-15</span><span class="row-desc">it's the same reason i don't recommend it.</span></a></li>
@@ -45,23 +67,31 @@
 <li><a class="row" href="/blog/people-have-opinions/"><span class="row-name">people have opinions.</span><span class="meta">2025-08-11</span><span class="row-desc">someone asks how to fix windows. &quot;use linux&quot; is not a fix.</span></a></li>
 <li><a class="row" href="/blog/debloat/"><span class="row-name">don't let a stranger clean your windows</span><span class="meta">2025-07-27</span><span class="row-desc">windows comes with junk. you can take it out yourself, it's not that heavy.</span></a></li>
 <li><a class="row" href="/blog/manifest-v3/"><span class="row-name">they fixed extensions and broke the best one</span><span class="meta">2025-07-24</span><span class="row-desc">manifest v3 made extensions safer. uBlock Origin paid for it.</span></a></li>
-<li><a class="row" href="/blog/dedrm/"><span class="row-name">take the lock off your books</span><span class="meta">2025-03-15</span><span class="row-desc">two bookstores closed. only one of them told people what to do.</span></a></li>
-<li><a class="row" href="/blog/one-boring-evening/"><span class="row-name">one boring evening</span><span class="meta">2025-03-08</span><span class="row-desc">that's about all the security and privacy a normal person needs.</span></a></li>
-<li><a class="row" href="/blog/owning/"><span class="row-name">if buying isn't owning</span><span class="meta">2025-02-14</span><span class="row-desc">then piracy isn't stealing. it's a great line. i think it's about half right.</span></a></li>
-<li><a class="row" href="/blog/very-private/"><span class="row-name">very private, also hacked</span><span class="meta">2025-01-28</span><span class="row-desc">people mix up privacy and security. i care about one a lot more.</span></a></li>
-<li><a class="row" href="/blog/small-crowd/"><span class="row-name">hiding in a very small crowd</span><span class="meta">2025-01-06</span><span class="row-desc">a privacy browser hides you among its other users. so how many are there?</span></a></li>
-<li><a class="row" href="/blog/name-tag/"><span class="row-name">your extensions are a name tag</span><span class="meta">2024-10-20</span><span class="row-desc">one privacy extension helps you. a whole collection introduces you.</span></a></li>
-<li><a class="row" href="/blog/top-five/"><span class="row-name">there are 118 things in the top 5</span><span class="meta">2024-09-11</span><span class="row-desc">i followed the internet's privacy advice. all of it. that was the problem.</span></a></li>
-<li><a class="row" href="/blog/vpn/"><span class="row-name">a vpn is just someone else's internet</span><span class="meta">2024-05-15</span><span class="row-desc">it's a tunnel. somebody owns the other end.</span></a></li>
-<li><a class="row" href="/blog/original/"><span class="row-name">i was going to say something original</span><span class="meta">2024-04-20</span><span class="row-desc">people are easy to predict. me too, apparently.</span></a></li>
-<li><a class="row" href="/blog/nothing-to-hide/"><span class="row-name">i have nothing to hide either</span><span class="meta">2024-04-13</span><span class="row-desc">my brother studied information security, and even he said it.</span></a></li>
-<li><a class="row" href="/blog/avast/"><span class="row-name">the guard was selling the keys</span><span class="meta">2024-02-14</span><span class="row-desc">Avast was supposed to watch for spies. it got a bit confused about the job.</span></a></li>
-<li><a class="row" href="/blog/toothbrush/"><span class="row-name">your toothbrush is innocent</span><span class="meta">2024-02-09</span><span class="row-desc">three million toothbrushes attacked a website. then somebody asked which ones.</span></a></li>
-<li><a class="row" href="/blog/please-track-me/"><span class="row-name">please track me like everyone else</span><span class="meta">2024-02-03</span><span class="row-desc">i tried every privacy tip i could find, and all i got was easier to recognize.</span></a></li>
-<li><a class="row" href="/blog/nobody-cares/"><span class="row-name">nobody cares (it's fine)</span><span class="meta">2024-01-20</span><span class="row-desc">most people aren't thinking about you. that's the bad news, and it's also the good news.</span></a></li>
-<li><a class="row" href="/blog/fiction/"><span class="row-name">fiction is more than just a story</span><span class="meta">2023-09-20</span><span class="row-desc">none of it happened. it still did something to me.</span></a></li>
 <li><a class="row" href="/blog/ccleaner/"><span class="row-name">your computer isn't that dirty</span><span class="meta">2023-08-12</span><span class="row-desc">you don't need CCleaner. windows already has a broom.</span></a></li>
 </ul>
+</section>
+<section aria-labelledby="owning">
+<div class="section-head"><h2 id="owning">owning</h2></div>
+<ul class="rows">
+<li><a class="row" href="/blog/stremio/"><span class="row-name">the piracy app with no piracy in it</span><span class="meta">2026-03-12</span><span class="row-desc">it might be the best streaming app there is, and technically it did nothing wrong.</span></a></li>
+<li><a class="row" href="/blog/dedrm/"><span class="row-name">take the lock off your books</span><span class="meta">2025-03-15</span><span class="row-desc">two bookstores closed. only one of them told people what to do.</span></a></li>
+<li><a class="row" href="/blog/owning/"><span class="row-name">if buying isn't owning</span><span class="meta">2025-02-14</span><span class="row-desc">then piracy isn't stealing. it's a great line. i think it's about half right.</span></a></li>
+</ul>
+</section>
+<section aria-labelledby="fiction">
+<div class="section-head"><h2 id="fiction">fiction</h2></div>
+<ul class="rows">
+<li><a class="row" href="/blog/fiction/"><span class="row-name">fiction is more than just a story</span><span class="meta">2023-09-20</span><span class="row-desc">none of it happened. it still did something to me.</span></a></li>
+</ul>
+</section>
+<section aria-labelledby="thoughts">
+<div class="section-head"><h2 id="thoughts">thoughts</h2></div>
+<ul class="rows">
+<li><a class="row" href="/blog/sad-internet/"><span class="row-name">the sad truth about the internet right now</span><span class="meta">2026-01-30</span><span class="row-desc">everyone can make anything now. so everyone does, alone.</span></a></li>
+<li><a class="row" href="/blog/original/"><span class="row-name">i was going to say something original</span><span class="meta">2024-04-20</span><span class="row-desc">people are easy to predict. me too, apparently.</span></a></li>
+<li><a class="row" href="/blog/nobody-cares/"><span class="row-name">nobody cares (it's fine)</span><span class="meta">2024-01-20</span><span class="row-desc">most people aren't thinking about you. that's the bad news, and it's also the good news.</span></a></li>
+</ul>
+</section>
     </main>
 
     <footer class="mascots">

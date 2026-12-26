@@ -1,5 +1,5 @@
 # somebody just wanted to play nier
-2025-09-16, updated 2026
+2025-09-16, updated 2026, computers
 and that's a big part of why your windows games run on linux.
 
 here's something that shouldn't work. you take a game made for windows, you press play on linux, and it plays. nobody ported it. the people who made it may not even know you're doing this.

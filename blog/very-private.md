@@ -1,5 +1,5 @@
 # very private, also hacked
-2025-01-28, updated 2026
+2025-01-28, updated 2026, privacy
 people mix up privacy and security. i care about one a lot more.
 
 privacy and security are completely different things. privacy is about who gets to watch you. security is about who gets to break in.

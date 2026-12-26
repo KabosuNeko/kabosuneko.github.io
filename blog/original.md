@@ -1,5 +1,5 @@
 # i was going to say something original
-2024-04-20, updated 2026
+2024-04-20, updated 2026, thoughts
 people are easy to predict. me too, apparently.
 
 people are really predictable, and one day AI will do everything we do.

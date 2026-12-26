@@ -1,5 +1,5 @@
 # hiding in a very small crowd
-2025-01-06, updated 2026
+2025-01-06, privacy
 a privacy browser hides you among its other users. so how many are there?
 
 LibreWolf, Mullvad Browser and Tor Browser were all my daily browser at some point. not for one scary website. for gmail.

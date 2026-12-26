@@ -1,5 +1,5 @@
 # your computer isn't that dirty
-2023-08-12, updated 2026
+2023-08-12, updated 2026, computers
 you don't need CCleaner. windows already has a broom.
 
 somebody's computer is slow, so somebody else says "install CCleaner". it scans, it finds a scary amount of junk, you press the button, and the number goes to zero. it feels amazing.

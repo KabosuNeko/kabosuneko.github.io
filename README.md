@@ -28,10 +28,11 @@ contact other sites, so a new service has to be added to its `connect-src`.
 Create `blog/<name>.md`. It becomes `/blog/<name>/`. The first three lines are fixed:
 
     # Title
-    2026-12-25
+    2026-12-25, privacy
     One sentence that says what the post is about.
 
-The date can end with `, updated 2026`. For a table, write HTML: `cmark` has no syntax for it. Run
+The word after the date is the section of the blog page; `topics` in `build.sh` lists them. `, updated 2026`
+can go between the two. For a table, write HTML: `cmark` has no syntax for it. Run
 `./build.sh` and commit the `.md` and the HTML together. To delete or rename a post, also remove its old
 `blog/<name>/`.
 

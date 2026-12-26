@@ -1,5 +1,5 @@
 # firefox was mostly fine without me
-2026-07-15, updated 2026
+2026-07-15, updated 2026, computers
 i put everyone's firefox tweaks in one file. it got worse with every line.
 
 if you read about firefox for long enough, you end up at a user.js: one big file of settings that somebody else figured out for you. everyone talks about [arkenfox](https://github.com/arkenfox/user.js), [Betterfox](https://github.com/yokoffing/Betterfox) and [Narsil's](https://codeberg.org/Narsil/user.js). then i moved to CachyOS, and found out it has [its own](https://github.com/CachyOS/CachyOS-PKGBUILDS/tree/master/cachyos-firefox-settings) too.

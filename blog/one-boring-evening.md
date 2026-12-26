@@ -1,5 +1,5 @@
 # one boring evening
-2025-03-08, updated 2026
+2025-03-08, updated 2026, privacy
 that's about all the security and privacy a normal person needs.
 
 i keep telling people to [be boring](/blog/please-track-me/) and [do security first](/blog/very-private/). fair question: ok, but with what? so here's a list. take one thing from each line. (yes, i also wrote [a post](/blog/top-five/) making fun of lists. this one is short.)

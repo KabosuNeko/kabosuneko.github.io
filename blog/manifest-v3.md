@@ -1,5 +1,5 @@
 # they fixed extensions and broke the best one
-2025-07-24, updated 2026
+2025-07-24, updated 2026, computers
 manifest v3 made extensions safer. uBlock Origin paid for it.
 
 manifest v3 is the current rulebook for chrome extensions: what they can do, and how. the internet mostly has one opinion about it, which is that google is evil and wants you to watch ads.
