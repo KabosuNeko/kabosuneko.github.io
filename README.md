@@ -32,14 +32,11 @@ To delete a post, also remove its `blog/<name>/`.
 
 ## Add a photo
 
-Put `photo.webp` in `assets/gallery/` and make the smaller copies. Skip 700 if the photo is narrower.
+    ./photo.sh photo.jpg "what the photo shows"
 
-    magick photo.webp -resize '368x>' -strip -quality 75 -define webp:method=6 photo-368.webp
-    magick photo.webp -resize '480x>' -strip -quality 75 -define webp:method=6 photo-480.webp
-    magick photo.webp -resize '700x>' -strip -quality 80 -define webp:method=6 photo-700.webp
-
-368 covers a 414px wide phone at 2x. If a copy is far heavier than the others, lower its quality: `photo_8`
-uses 50. Then copy a `<button class="gallery-item">` in `gallery/index.html` and change files, size and `alt`.
+Needs ImageMagick. It turns the photo upright, removes EXIF and GPS, puts it with its smaller copies in
+`assets/gallery/` and adds it at the end of the grid. Look at the page, then commit. If a copy is far heavier
+than the others, make it again with a lower quality: `photo_8` uses 50.
 
 ## License
 
