@@ -46,7 +46,7 @@
     --page: #171717;
     --line: #333333;
     --heading: #ffffff;
-    --text: #f8f8f8;
+    --text: #dedede;
     --muted: #a4a4a4;
     --fill: #262626;
   }
@@ -239,9 +239,13 @@ h1 + .lead + .meta {
   margin-top: 8px;
 }
 
+.lead:has(~ .post) {
+  font-size: 1.2rem;
+}
+
 .post {
   margin-top: 40px;
-  font-size: 1rem;
+  font-size: 1.1rem;
   line-height: 1.7;
   overflow-wrap: anywhere;
 }
@@ -252,6 +256,15 @@ h1 + .lead + .meta {
 
 .post h2 {
   margin-top: 56px;
+  font-size: 1.35rem;
+}
+
+.post p {
+  text-wrap: pretty;
+}
+
+.post :is(p, li) a {
+  text-underline-offset: 3px;
 }
 
 .post ul {
@@ -264,7 +277,7 @@ h1 + .lead + .meta {
 
 .post code {
   font-family: ui-monospace, monospace;
-  font-size: 0.875rem;
+  font-size: 0.875em;
 }
 
 .camp-controls {
