@@ -41,8 +41,14 @@ can go between the two. For a table, write HTML: `cmark` has no syntax for it. R
 Put `photo.webp` in `assets/gallery/` and make the smaller copies. Skip 700 if the photo is narrower.
 
     cd assets/gallery
+    magick photo.webp -resize '368x>' -strip -quality 75 -define webp:method=6 photo-368.webp
     magick photo.webp -resize '480x>' -strip -quality 75 -define webp:method=6 photo-480.webp
     magick photo.webp -resize '700x>' -strip -quality 80 -define webp:method=6 photo-700.webp
+
+368 is for phones: on a 414 px wide 2x screen a photo in the grid needs 366 pixels.
+
+If a copy is far heavier than the others (most 480 copies are under 40 KB), make it again with a lower
+`-quality` and compare the two by eye. `photo_8` uses 50 for both 368 and 480.
 
 Then copy a `<button class="gallery-item">` in `gallery/index.html` and change the files, `width`, `height`
 and `alt`. Keep `sizes`: it matches the grid in `gallery.css`. Only the first photo loads eagerly.
