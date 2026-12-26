@@ -154,6 +154,7 @@ for the security and privacy ones, there's [a whole evening](/blog/one-boring-ev
 <p id="games">to play:</p>
 
 - [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html): a tiny solar system, 22 minutes, and then again. don't look anything up. just go.
+- [NieR: Automata](https://en.wikipedia.org/wiki/Nier:_Automata): androids fight machines on a ruined earth. when the credits roll, you're not done. keep going.
 - [Z.A.T.O.](https://nopanamaman.itch.io/z-a-t-o-i-love-the-world-and-everything-in-it): a girl goes missing in a closed soviet town, and only the quiet one cares.
 - [The NOexistenceN of you AND me](https://store.steampowered.com/app/2873080/): a girl shows up in your room. yes, yours.
 - [Lobotomy Corporation](https://en.wikipedia.org/wiki/Lobotomy_Corporation): you run a power company. the power comes from monsters. good luck, manager.
