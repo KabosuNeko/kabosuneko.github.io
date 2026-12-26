@@ -1,9 +1,5 @@
 #!/bin/sh
-# Turn each blog/<name>.md into blog/<name>/index.html and list them in blog/index.html.
-# why.md and stuff.md become why/ and stuff/ the same way, but are not listed.
-# Every page goes into sitemap.xml.
-# Needs cmark. The first three lines of a post are "# Title", YYYY-MM-DD and a one-sentence summary.
-# The date may be followed by ", updated YYYY". A post ends that line with ", topic", one of these, in page order:
+# Topics of the blog page, in page order.
 topics="privacy computers owning fiction thoughts"
 set -eu
 cd "$(dirname "$0")"
@@ -52,8 +48,7 @@ $(cat)
 EOF
 }
 
-# links <path>: the row at the top of every page, with that page marked as current.
-# The four hand-written pages carry a copy of it, and of the footer.
+# links <current path>. The four hand-written pages have their own copy of this and of the footer.
 links() {
     sed "s|href=\"$1\"|& aria-current=\"page\"|" <<'EOF'
 <nav class="meta links">
@@ -67,7 +62,7 @@ links() {
 EOF
 }
 
-# article <file.md> <directory>; leaves title, date, topic and summary set for the caller
+# article <file.md> <directory>. The caller uses title, date, topic and summary.
 article() {
     title=$(sed -n '1s/^# //p' "$1" | escape)
     topic=$(sed -n '2s/.*, \([a-z]*\)$/\1/p' "$1")
@@ -101,7 +96,7 @@ rows=$(
             *" $topic "*) ;;
             *) echo "$post: line 2 must end with ', ' and a topic: $topics" >&2; exit 1 ;;
         esac
-        # One line per post, so the list can be split by topic and sorted by date.
+        # Keep this on one line: it is split by topic and sorted by date below.
         echo "$topic $date<li><a class=\"row\" href=\"/blog/$name/\"><span class=\"row-name\">$title</span><span class=\"meta\">$date</span><span class=\"row-desc\">$summary</span></a></li>"
     done
 )

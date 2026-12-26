@@ -1,4 +1,3 @@
-// Photo lightbox for the static gallery grid.
 (function () {
     'use strict';
 
@@ -31,7 +30,7 @@
         else if (!e.target.closest('.lightbox-img')) dialog.close();
     });
 
-    // A swipe with one finger changes the photo; pinching and moving around a zoomed photo do not.
+    // Pinching and moving around a zoomed photo must not change the photo.
     var start = null;
     dialog.addEventListener('touchstart', function (e) {
         var zoomed = window.visualViewport && window.visualViewport.scale > 1.01;
