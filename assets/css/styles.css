@@ -106,7 +106,8 @@ select {
   outline-offset: 2px;
 }
 
-.meta {
+.meta,
+th {
   color: var(--muted);
   font-size: 0.8125rem;
 }
@@ -129,11 +130,16 @@ select {
   text-decoration: none;
 }
 
-.wrap {
+.wrap,
+.mascots {
   width: 100%;
   max-width: 640px;
   margin: 0 auto;
-  padding: var(--gap) 20px;
+  padding: 0 20px;
+}
+
+.wrap {
+  padding-block: var(--gap);
 }
 
 .avatar {
@@ -155,10 +161,6 @@ select {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
-  width: 100%;
-  max-width: 640px;
-  margin: 0 auto;
-  padding: 0 20px;
   text-align: center;
 }
 
@@ -255,25 +257,12 @@ h1 + .lead + .meta {
   margin-top: 56px;
 }
 
-.post ul,
-.post ol {
+.post ul {
   padding-left: 20px;
 }
 
 .post li + li {
   margin-top: 12px;
-}
-
-.post img {
-  max-width: 100%;
-  height: auto;
-}
-
-.post pre {
-  padding: 16px;
-  overflow-x: auto;
-  border-radius: 8px;
-  background: var(--fill);
 }
 
 .post code {
@@ -330,8 +319,6 @@ table {
 }
 
 th {
-  color: var(--muted);
-  font-size: 0.8125rem;
   font-weight: 420;
 }
 
