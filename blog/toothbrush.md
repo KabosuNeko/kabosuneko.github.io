@@ -30,7 +30,7 @@ here's the annoying bit. the idea isn't stupid at all, they just picked the wron
 
 in 2016 a real army like this knocked twitter, netflix and reddit offline for a lot of people. it was called [Mirai](https://en.wikipedia.org/wiki/Mirai_(malware)), and it was made of home routers and security cameras. many of them were still using the password they came with in the box.
 
-(it's named after an anime. the people who made it were using it to attack minecraft servers. you can't make this up, and this time nobody had to.)
+(it's [named after an anime](https://krebsonsecurity.com/who-is-anna-senpai-mirai-story-glossary/). the people who made it were using it to attack minecraft servers. you can't make this up, and this time nobody had to.)
 
 but "please change the password on your camera" isn't a headline. so people remember the toothbrushes, and the camera is still on admin/admin.
 

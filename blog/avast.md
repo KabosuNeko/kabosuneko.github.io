@@ -40,4 +40,4 @@ maybe it's completely clean today. i can't prove that it isn't.
 
 but they didn't stop because they felt bad. they stopped because somebody published it. and an antivirus is the one program where "we don't do that anymore" isn't enough for me, because if it does it again, it's also the program that's supposed to tell you.
 
-Avast owns AVG too, by the way. and [CCleaner](/blog/ccleaner/). i'm not saying anything. i'm just reading the label.
+Avast has the same owner as AVG, by the way. and [CCleaner](/blog/ccleaner/). i'm not saying anything. i'm just reading the label.

@@ -32,7 +32,7 @@ and on paper they aren't soldiers. they're equipment. so if one of them dies, no
 
 they're scared of him, so he makes pudding. it works. (it would work on me.)
 
-then one day they're playing, and Almita goes after a ball and falls off a cliff. she's six. there's blood everywhere, and nobody panics. she doesn't either. only Willem does, because he's new.
+then one day they're playing, and Almita goes after a ball and falls off a cliff. there's blood everywhere, and nobody panics. she doesn't either. only Willem does, because he's new.
 
 i keep going back to that one. not the fights, not even the ending.
 

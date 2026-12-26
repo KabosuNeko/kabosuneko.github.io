@@ -18,7 +18,7 @@ so: nothing to win, and windows to lose.
 
 ## you already have all of it
 
-- **junk files**: [Storage Sense](https://support.microsoft.com/en-us/windows/free-up-drive-space-in-windows-85529ccb-c365-490d-b548-831022bc9b32), in settings, under system and storage. turn it on and forget it exists.
+- **junk files**: [Storage Sense](https://support.microsoft.com/en-us/windows/free-up-drive-space-in-windows-85529ccb-c365-490d-b548-831022bc9b32), in settings, under system and storage. turn it on and forget it exists. (it can empty old things out of the recycle bin too, so don't keep anything you need in there.)
 - **history and cookies**: your browser has a button for that. it can even do it every time you close it.
 - **programs that start with windows**: task manager, startup tab. this is the one that actually helps.
 - **drivers**: windows update does most of them. for the graphics card, go to whoever made it.

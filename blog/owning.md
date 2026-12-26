@@ -1,5 +1,5 @@
 # if buying isn't owning
-2025-02-14, owning
+2025-02-14, updated 2026, owning
 then piracy isn't stealing. it's a great line. i think it's about half right.
 
 in 2009, amazon reached into people's kindles and [deleted two books they had paid for](https://en.wikipedia.org/wiki/Amazon_Kindle#Removal_of_Nineteen_Eighty-Four_and_Animal_Farm).
@@ -12,7 +12,7 @@ one of them was 1984.
 
 if i buy a chair, it's my chair. the chair company can go bankrupt, change its mind, or lose the license for wood. i'm still sitting.
 
-now buy a game. in 2024, ubisoft [shut down The Crew](https://en.wikipedia.org/wiki/The_Crew_(video_game)#Shutdown_and_reactions). there was no offline mode, so nobody could play it anymore, and then they took the license back from people who had paid for it.
+now buy a game. in 2024, ubisoft [shut down The Crew](https://en.wikipedia.org/wiki/The_Crew_(video_game)#Shutdown_and_reactions). there was no offline mode, so nobody could play it anymore, and then they took the license back from people who had paid for it. (fans got it running again later, by themselves.)
 
 or a tv show. in 2023, playstation told people that the discovery shows they had bought [would be removed from their library](https://www.playstation.com/en-us/legal/psvideocontent/). it got called off before the date came. so it was fine! you just had to find out that it was possible.
 
