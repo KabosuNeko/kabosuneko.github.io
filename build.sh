@@ -29,7 +29,6 @@ page() {
     <meta property="og:image" content="https://nainne.living-the.life/assets/img/og-image.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://nainne.living-the.life$3">
-    <meta name="color-scheme" content="light dark">
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#171717" media="(prefers-color-scheme: dark)">
     <link rel="icon" type="image/png" href="/assets/img/logo.png">
