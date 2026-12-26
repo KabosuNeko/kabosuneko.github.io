@@ -26,15 +26,9 @@ i don't think you can disappear from the internet and still use it like a normal
 
 Tor Browser is the serious version of this idea. it tries to make its users look alike, and even they [say](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) that making everyone identical is practically impossible.
 
-## when i leave the house
+## when i pay for things
 
-public wifi is the one place where i still put in some effort. if i'm about to do something intimate, like paying for things, i switch to mobile data. if there's no mobile data, i turn the vpn on.
-
-that's the best use of a vpn for a normal person, tbh. all it does is move your trust from the cafe's router to the vpn company, but at the cafe that's a pretty good deal. at home, 24/7, it was just a hobby.
-
-(the EFF [says](https://ssd.eff.org/module/choosing-vpn-thats-right-you) even that is less necessary now, because most of the web is encrypted anyway. they're probably right. i'm still not paying for things on cafe wifi without one.)
-
-for the paying part i use a virtual credit card and a phone wallet, so the shop [doesn't get](https://safety.google/pay/) my real card number.
+paying is the one place where i still put in some effort. i use a virtual credit card and a phone wallet, so the shop [doesn't get](https://safety.google/pay/) my real card number.
 
 the phone wallet is google wallet. yes, google. in a post about privacy. go ahead, laugh.
 
