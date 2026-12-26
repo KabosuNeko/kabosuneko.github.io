@@ -15,13 +15,20 @@ GitHub Pages serves the files.
     blog/*.md, why.md, stuff.md             sources; build.sh makes the HTML next to them
     build.sh                                also writes blog/index.html and sitemap.xml
     assets/                                 css, js, fonts, images, photos
-    DESIGN.md                               how it looks, and why
 
 The page head, the links row and the footer exist in `build.sh` and in the four hand-written pages. Change
 them together.
 
 The browser blocks everything a page's `Content-Security-Policy` does not name. Only the camp check may
 contact other sites, so a new service has to be added to its `connect-src`.
+
+## Keep in mind
+
+- No shadows, animation or accent colour. Light and dark follow the system.
+- Text has WCAG AA contrast in both, and anything to tap is 44px tall.
+- Blog pages load no JavaScript.
+- The camp check requests nothing before the button is pressed, and sends a rounded location.
+- That location lives in `sessionStorage`, so it goes away with the tab.
 
 ## Write a post
 
