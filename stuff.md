@@ -95,7 +95,7 @@ for the security and privacy ones, there's [a whole evening](/blog/one-boring-ev
 
 <p id="anime">anime:</p>
 
-- [SukaSuka](https://anilist.co/anime/21860): girls raised as weapons, and the one person who wants them to come home. my favorite anime of all time.
+- [SukaSuka](https://anilist.co/anime/21860): girls raised as weapons, and the one person who wants them to come home. my favorite fiction of all time.
 - [Yuru Camp](https://anilist.co/anime/98444): just an anime about camping. it saved me when i was preparing for the high school entrance exam. rin and nadeshiko, at the bottom of the front page, are from there.
 - [Weathering With You](https://anilist.co/anime/106286): the best film by makoto shinkai, the wizard of love. a runaway meets a girl who can stop the rain.
 - [86](https://anilist.co/anime/116589): a war with "no casualties", because the people dying in it don't count as people. absolute peak.
