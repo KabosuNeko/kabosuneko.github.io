@@ -18,6 +18,6 @@ i think it's a lot simpler than that. you can see a drawing. everybody notices a
 
 even steam works like that. [the form](https://www.gamingonlinux.com/2026/01/valve-tweak-steam-ai-disclosure-form-for-developers-to-clarify-its-for-content-consumed-by-players/) for developers asks about AI in the art, the sound, the story, whatever the player gets to see. tools that save you time are "not the focus of this section". that makes sense for a label, players want to know what they're looking at. but it means one AI picture goes on the store page, and a whole game's worth of AI code doesn't have to.
 
-and a label like that changes what people see. in [one study](https://pubmed.ncbi.nlm.nih.gov/37401999/), people rated paintings marked "human" or "AI". they found the "human" ones more beautiful, deeper, and worth more. but AI had made all of them, and the labels were random. i'm sure i would have fallen for it too.
+and a label like that changes what people see. in [one study](https://pubmed.ncbi.nlm.nih.gov/37401999/), people rated paintings marked "human" or "AI". they found the "human" ones more beautiful, deeper, and worth more. but AI had made all of them, and the labels were random. i'm sure i would have [fallen for it](/blog/banana/) too.
 
 so i'm not asking anybody to be nicer to AI art, or meaner to AI code. both of those are fine opinions. i just think it should be the same opinion for both, even if it's the one where i get yelled at too.

@@ -14,6 +14,6 @@ now, i'm one person and i don't know what i'm doing. youtube has a whole buildin
 
 (some people [do like it](https://www.yahoo.com/tech/youtube-testing-layout-internet-hates-210333891.html). everybody else gets no off switch. even i could make a button.)
 
-meanwhile, on my ugly little site, you click on a title, you read the text, and then it's over. nothing pops up. nobody asks if you'd like eight bigger texts instead. it's simple and i love it here.
+meanwhile, on [my ugly little site](/why/), you click on a title, you read the text, and then it's over. nothing pops up. nobody asks if you'd like eight bigger texts instead. it's simple and i love it here.
 
 i'll be used to the new youtube in a month, which is when they'll move everything back.

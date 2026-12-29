@@ -22,7 +22,7 @@ it's a computer that acts like you own it.
 
 ## it's less scary than they say
 
-i use [CachyOS](https://cachyos.org/). it's fast, and my nvidia card worked out of the box, which according to the internet is not supposed to happen.
+i use [CachyOS](https://cachyos.org/). it's fast, and [my nvidia card worked](/blog/no-reason/) out of the box, which according to the internet is not supposed to happen.
 
 you also don't have to do what i do. plenty of versions of linux just give you a normal desktop with a browser in it, and you can stop right there. the narrower menu is optional.
 

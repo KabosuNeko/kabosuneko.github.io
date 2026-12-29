@@ -31,7 +31,7 @@ in 2017, hackers got into CCleaner itself. the official download, properly signe
 
 those people did nothing wrong. they downloaded a famous program from its own website.
 
-that can happen to any program, and it was years ago, so i don't think it means CCleaner is evil. but every program you install is one more thing you have to trust. that's a fair price for something you need. it's a lot for a button that empties a folder.
+that can happen to any program, and it was years ago, so i don't think it means CCleaner is evil. but every program you install is [one more thing you have to trust](/blog/debloat/). that's a fair price for something you need. it's a lot for a button that empties a folder.
 
 ## to be fair
 

@@ -38,6 +38,6 @@ but look who else gets full points in the same table. Microsoft Defender. it's a
 
 maybe it's completely clean today. i can't prove that it isn't.
 
-but they only stopped after somebody published it. and an antivirus is the one program where "we don't do that anymore" isn't enough for me, because if it does it again, it's also the program that's supposed to tell you.
+but they only stopped after somebody published it. and an antivirus is the one program where "we don't do that anymore" [isn't enough for me](/blog/trust/), because if it does it again, it's also the program that's supposed to tell you.
 
 Avast has the same owner as AVG, by the way. and [CCleaner](/blog/ccleaner/).

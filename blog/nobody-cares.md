@@ -26,7 +26,7 @@ that dumb thing you said, the one you still think about at 3 a.m.? they've forgo
 
 there's [a study](https://pubmed.ncbi.nlm.nih.gov/10707330/) where people had to wear an embarrassing t-shirt and guess how many others noticed it. they guessed too high. we all walk around like there's a light on us, and there mostly isn't one.
 
-so you can wear the shirt. you can start the thing you'll be bad at, or put a tent in the tab of your website. nobody is watching closely enough to stop you.
+so you can wear the shirt. you can start the thing you'll be bad at, or [put a tent in the tab](/why/) of your website. nobody is watching closely enough to stop you.
 
 ## by default
 

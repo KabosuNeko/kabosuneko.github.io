@@ -2,7 +2,7 @@
 2025-01-06, privacy
 a privacy browser hides you among its other users. so how many are there?
 
-LibreWolf, Mullvad Browser and Tor Browser were all my daily browser at some point. not for one scary website. for gmail.
+LibreWolf, Mullvad Browser and Tor Browser were all [my daily browser](/blog/please-track-me/) at some point. not for one scary website. for gmail.
 
 they're not bad. they're really good, and the people who make them know far more than i do. LibreWolf is probably the best one you can actually use every day. i just think most people can't live in one, and that includes me.
 
@@ -31,6 +31,6 @@ i touch things. and then i logged into gmail. the best disguise in the world, an
 
 ## so use two
 
-one normal browser for daily life, with your accounts in it. mine is plain firefox with the junk turned off. Brave is fine too.
+one normal browser for daily life, with your accounts in it. mine is [plain firefox](/blog/yuzufox/) with the junk turned off. Brave is fine too.
 
 one privacy browser for strange links and websites you don't know. no logins, default settings. it's much harder to connect that one to your name. (not impossible, they still share your ip address. and it won't stop a scam or a virus. LibreWolf even turns firefox's scam warnings off.)

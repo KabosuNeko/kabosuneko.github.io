@@ -16,7 +16,7 @@ that's fine, right until the store closes, or your account does, or you buy an e
 
 so here's my opinion: if you paid for it, deDRM it. everyone should.
 
-it doesn't get you anything for free. you already paid. it just turns "you may read this for now" into a file in a folder, and files in folders are great. they don't have terms of service. they don't close.
+it doesn't get you anything for free. you already paid. it just turns "you may read this for now" into a file in a folder, and [files in folders are great](/blog/xperia/). they don't have terms of service. they don't close.
 
 what got me thinking about this was a button. kindle used to have one that saved your books to a computer, and in february 2025 amazon [took it away](https://www.theverge.com/news/612898/amazon-removing-kindle-book-download-transfer-usb). the books are still there. there's just one less way out.
 

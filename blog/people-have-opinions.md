@@ -42,4 +42,4 @@ then it's their computer again.
 
 so use linux. or don't. i'm still going to help you with the printer.
 
-(i'm not good with printers. nobody is.)
+([i'm not good with printers](/blog/no-reason/). nobody is.)

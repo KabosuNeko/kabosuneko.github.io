@@ -28,7 +28,7 @@ so a security company and a newspaper were fighting in public over who made up t
 
 here's the annoying bit. the idea isn't stupid at all, they just picked the wrong gadget.
 
-in 2016 a real army like this knocked twitter, netflix and reddit offline for a lot of people. it was called [Mirai](https://en.wikipedia.org/wiki/Mirai_(malware)), and it was made of home routers and security cameras. many of them were still using the password they came with in the box.
+in 2016 a real army like this knocked twitter, netflix and reddit offline for a lot of people. it was called [Mirai](https://en.wikipedia.org/wiki/Mirai_(malware)), and it was made of home routers and security cameras. many of them were still using [the password they came with](/blog/very-private/) in the box.
 
 (it's [named after an anime](https://krebsonsecurity.com/who-is-anna-senpai-mirai-story-glossary/). the people who made it were using it to attack minecraft servers. you can't make this up, and this time nobody had to.)
 

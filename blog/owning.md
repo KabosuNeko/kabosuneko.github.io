@@ -32,7 +32,7 @@ so to me it's a complaint, and a really good one.
 
 gabe newell, who runs the biggest game store on pc, [said](https://en.wikiquote.org/wiki/Gabe_Newell) piracy is almost always "a service problem and not a pricing problem". i think he's right. it's hard to compete with free, but it's really hard when free is also the version that doesn't disappear.
 
-the fix is boring. sell me the file. no server that has to be alive, no permission that can expire. some places already do: [GOG](https://www.gog.com/en/about_gog) sells games without DRM, with an installer you can keep.
+the fix is boring. [sell me the file](/blog/dedrm/). no server that has to be alive, no permission that can expire. some places already do: [GOG](https://www.gog.com/en/about_gog) sells games without DRM, with an installer you can keep.
 
 that's a buy button i can respect. then it's mine, like the chair.
 

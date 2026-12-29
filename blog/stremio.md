@@ -47,7 +47,7 @@ and the people who made the movie still don't get paid. good architecture doesn'
 
 ## the embarrassing part
 
-the best streaming app shouldn't be this one. netflix has the money, the movies and thousands of engineers. and what people want isn't complicated: one search bar, everything in it, press play.
+the best streaming app shouldn't be this one. netflix has the money, the movies and thousands of engineers. and [what people want isn't complicated](/blog/convenient/): one search bar, everything in it, press play.
 
 nobody can sell that, because every company wants to be the one with the app. so it got made at [a small company in bulgaria](https://en.wikipedia.org/wiki/Stremio#Development_and_release), as an empty box, by people who would really prefer not to know what you put in it.
 

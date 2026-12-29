@@ -36,7 +36,7 @@ your cookies are the same. your browser looks the same. your accounts have your 
 
 this is the part the ads skip. everything your internet provider used to see, the VPN company can see now. there's still a person in the middle. you just picked this one yourself, and you're paying them.
 
-that can be a good trade, if you trust them more. but "we keep no logs" is a sentence on a website, and you can't check it from your chair. in 2017 a VPN company's records [helped the FBI find a man](https://www.theregister.com/2017/10/08/vpn_logs_helped_unmask_alleged_net_stalker_say_feds/) accused of stalking someone. i'm glad they did. it also means the records were there.
+that can be a good trade, [if you trust them more](/blog/trust/). but "we keep no logs" is a sentence on a website, and you can't check it from your chair. in 2017 a VPN company's records [helped the FBI find a man](https://www.theregister.com/2017/10/08/vpn_logs_helped_unmask_alleged_net_stalker_say_feds/) accused of stalking someone. i'm glad they did. it also means the records were there.
 
 and if the VPN is free, think about who's paying for all those servers.
 
@@ -44,4 +44,4 @@ and if the VPN is free, think about who's paying for all those servers.
 
 if something on my list is on yours too, sure. get one from a company you've actually read about, and turn it on when you need it.
 
-if your reason is "i don't know, hackers?", keep your money. update your stuff, use a password manager, install an ad blocker. it's less exciting, and nobody will give you a discount code for it.
+if your reason is "i don't know, hackers?", keep your money. [update your stuff](/blog/one-boring-evening/), use a password manager, install an ad blocker. it's less exciting, and nobody will give you a discount code for it.

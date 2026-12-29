@@ -14,7 +14,7 @@ that was the first [YuzuFox](https://github.com/KabosuNeko/YuzuFox): 845 lines, 
 
 and it kept getting worse. every firefox update meant going through the whole thing again, and i couldn't tell you which settings were dead, which ones firefox already did by itself, and which ones made it slower. one line turned off Pocket. mozilla had [shut Pocket down](https://support.mozilla.org/en-US/kb/future-of-pocket) a year earlier.
 
-one of them wasn't funny. i had also copied the part that turns off Safe Browsing, the thing that warns you about phishing and malware, and i published it like that for almost four weeks. if you share a config, other people live in it.
+one of them wasn't funny. i had also copied the part that turns off Safe Browsing, the thing that warns you about phishing and malware, and i published it like that for almost four weeks. if you share a config, [other people live in it](/blog/trust/).
 
 ## so i measured it
 

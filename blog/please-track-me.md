@@ -1,5 +1,5 @@
 # please track me like everyone else
-2024-02-03, privacy
+2024-02-03, updated 2026, privacy
 i tried every privacy tip i could find, and all i got was easier to recognize.
 
 i used to have a vpn on 24/7. i tried to use Tor Browser, Mullvad Browser and LibreWolf as my normal, everyday browser. if a privacy tip existed on the internet, i had probably done it.
@@ -14,7 +14,7 @@ websites don't need cookies to recognize you. they can look at your screen size,
 
 those were people who went looking for a privacy test, though. a 2018 study looked at about 2 million fingerprints from a big, ordinary french website, and only [33.6%](https://www.doc.ic.ac.uk/~maffeis/331/docs/EffectivenessOfFingerprinting.pdf) were. so there is a crowd to hide in, but if even one detail changes, you'll very probably stick out of it.
 
-and hiding shows. [another 2018 study](https://www.usenix.org/conference/usenixsecurity18/presentation/vastel) built a scanner that spots anti-fingerprinting tools by the contradictions they leave behind, and it could even work out things like the real browser or system underneath. getting caught doesn't always make you easier to track, the authors say. a lot depends on how many other people use the same tool. millions, and you're still in a crowd. a handful, and good luck.
+and hiding shows. [another 2018 study](https://www.usenix.org/conference/usenixsecurity18/presentation/vastel) built a scanner that spots anti-fingerprinting tools by the contradictions they leave behind, and it could even work out things like the real browser or system underneath. getting caught doesn't always make you easier to track, the authors say. a lot depends on how many other people use the same tool. millions, and you're still in a crowd. [a handful](/blog/small-crowd/), and good luck.
 
 it's like wearing a ski mask to the supermarket. nobody sees your face, but everyone remembers you.
 
@@ -25,6 +25,12 @@ and some of it you can't cover at all. even the way you move your mouse can help
 so i don't think you can disappear from the internet and still use it like a normal person. you can be less interesting, though, and that's a lot less work.
 
 Tor Browser is the serious version of this idea. it tries to make its users look alike, and even they [say](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) that making everyone identical is practically impossible.
+
+honestly, most of the advice from privacy communities online is shit, and the fights about which browser is the best one are pretty pointless to me.
+
+and out of everything you can try to hide, your browser fingerprint is the silliest. if you really care about privacy, there's something better, and it's a lot simpler: use a different email for every account. that does way more for you than trying to make your browser blend in.
+
+i don't do it, though. [i want things to be convenient](/blog/convenient/).
 
 ## the part where i'm a hypocrite
 
