@@ -18,7 +18,7 @@ function el(tag, props = {}, ...children) {
     node.append(...children);
     return node;
 }
-const note = textContent => el('p', { className: 'meta', textContent });
+const note = textContent => el('p', { textContent });
 const link = (href, textContent) => el('a', { href, target: '_blank', rel: 'noopener', textContent });
 
 async function getJson(url, ms) {
@@ -119,7 +119,7 @@ function forecast(weather) {
         el('p', {},
             el('span', { className: 'camp-temp', textContent: `${Math.round(temp)}°C` }),
             el('span', { textContent: ` ${SKY[code] || `Weather code ${code}`}` })),
-        note(`Rain today ${days[0].rain}% · ${range(days[0])}C · wind ${Math.round(wind)} km/h`),
+        el('p', { className: 'meta', textContent: `Rain today ${days[0].rain}% · ${range(days[0])}C · wind ${Math.round(wind)} km/h` }),
         el('p', { textContent: verdict(weather) }),
         el('h2', { textContent: `Next ${days.length} days` }),
         el('div', { className: 'table-scroll' },
@@ -128,7 +128,7 @@ function forecast(weather) {
 }
 
 function osmFallback() {
-    return el('p', { className: 'meta' },
+    return el('p', {},
         'OpenStreetMap did not answer just now: its Overpass instances get busy. ',
         link(`https://www.openstreetmap.org/#map=10/${place.roughLat}/${place.roughLon}`, 'Look it up on openstreetmap.org'),
         '.');
