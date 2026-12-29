@@ -28,7 +28,7 @@ in 2024 the helper [put a back door in it](https://research.swtch.com/xz-timelin
 
 it was caught because a developer noticed that logging in took [half a second longer](https://www.openwall.com/lists/oss-security/2024/03/29/4) than it should, and got annoyed enough to look.
 
-so one volunteer was the way in, and one annoyed person was the alarm. that was the whole security system.
+so one volunteer was the way in, and one annoyed person was the alarm.
 
 ## i'm a very small some guy
 

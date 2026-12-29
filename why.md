@@ -20,7 +20,7 @@ i'm not an expert in any of it. i check what i can, i link where i got it from, 
 
 i spend a lot of words here complaining about websites that watch you, so it would be a bit embarrassing if this one did.
 
-there are no ads, no analytics and no cookies. the page you're reading has no javascript at all. every post is a text file, and a small shell script turns it into this. there's no comment section either. you can read, and then you can leave. that's the whole feature list.
+there are no ads, no analytics and no cookies. the page you're reading has no javascript at all. every post is a text file, and a small shell script turns it into this. there's no comment section either. you can read, and then you can leave.
 
 (the camp page still has to ask somebody about the weather. i'm only human.)
 

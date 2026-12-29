@@ -34,6 +34,6 @@ but be careful with that story, because it's about *telling* people. doing it is
 
 buy it first, and keep the copy to yourself.
 
-that's the whole difference. a backup is for you. if you upload it for everyone, it isn't a backup anymore, and the person who wrote the book gets nothing.
+a backup is for you. if you upload it for everyone, it isn't a backup anymore, and the person who wrote the book gets nothing.
 
 i don't think [piracy is fine just because the buy button lies](/blog/owning/). i do think you get to keep what you bought.

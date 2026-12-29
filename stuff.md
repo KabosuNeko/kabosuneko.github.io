@@ -21,27 +21,27 @@ everything else on this site is me talking. this page is things other people mad
 - [the most crowded top 5 in the world](https://www.usenix.org/conference/usenixsecurity20/presentation/redmiles): 41 experts rated a huge pile of security advice, and 118 things ended up in the top 5. i love it, so i [wrote about it](/blog/top-five/).
 - [Surveillance Self-Defense](https://ssd.eff.org/): the EFF explains how to protect yourself, for when "be boring" is not enough.
 - [This World of Ours](https://www.usenix.org/system/files/1401_08-12_mickens.pdf): james mickens on security. either the mossad is after you or it isn't, and if it isn't, a good password gets you most of the way.
-- [An app can be a home-cooked meal](https://www.robinsloan.com/notes/home-cooked-app/): robin sloan made a messaging app for exactly four people. it's a complete success.
-- [The Website Obesity Crisis](https://idlewords.com/talks/website_obesity.htm): how pages that are mostly text got so heavy. it's from 2015. it didn't get better.
+- [An app can be a home-cooked meal](https://www.robinsloan.com/notes/home-cooked-app/): robin sloan made a messaging app for his family of four, and it's not for anyone else.
+- [The Website Obesity Crisis](https://idlewords.com/talks/website_obesity.htm): it's from 2015, and it asks why pages that are mostly text got so heavy. it hasn't gotten better since.
 - [Everything Easy is Hard Again](https://frankchimero.com/blog/2018/everything-easy/): a web designer with fifteen years of experience comes back and wonders what the hell happened.
-- [Words](https://justinjackson.ca/words.html): a web page with nothing on it but words, about why that's enough.
-- [File over app](https://stephango.com/file-over-app): apps die, files stay. this page is a text file too.
+- [Words](https://justinjackson.ca/words.html): a web page that's only words, about why that's enough.
+- [File over app](https://stephango.com/file-over-app): apps go away at some point, so keep your things in files. this page is one, too.
 - [The Graphing Calculator Story](https://www.pacifict.com/Story/): apple canceled his project and his contract ended, but his badge still opened the door. so he kept showing up to finish it.
-- [Choose Boring Technology](https://boringtechnology.club/): boring doesn't mean bad. it means you already know how it breaks.
+- [Choose Boring Technology](https://boringtechnology.club/): pick the boring one, because people already know how it breaks.
 - [The Grug Brained Developer](https://grugbrain.dev/): programming advice from a caveman. complexity very, very bad.
 - [pure bash bible](https://github.com/dylanaraps/pure-bash-bible): how to do it in bash, without calling ten other programs.
 - [Have Taken Up Farming](https://dylan.gr/1768295794): the person who made neofetch, pywal and KISS Linux explains why he quit and became a farmer.
-- [You Are NOT Dumb, You Just Lack the Prerequisites](https://lelouch.dev/blog/you-are-probably-not-dumb/): it's not that math is too hard for you. you're fighting the boss at level 1.
+- [You Are NOT Dumb, You Just Lack the Prerequisites](https://lelouch.dev/blog/you-are-probably-not-dumb/): if math feels impossible, maybe you just skipped a few levels and went straight to the boss.
 - [How To Remember Anything Forever-ish](https://ncase.me/remember/): a comic about memory that quizzes you while you read it. 20 minutes, by nicky case.
 - [Writing](https://blog.evanchen.cc/writing/): a math person who still hates english class explains why he changed his mind about writing.
-- [The Whispering Earring](https://web.archive.org/web/20121008025245/http://squid314.livejournal.com/332946.html): a very short story about an earring that always gives you good advice. its first advice is to take it off. it's from 2012, ten years before chatgpt.
-- [GPT is Getting Worse](https://franklantz.substack.com/p/gpt-is-getting-worse): from 2023. the old models were weird, and the weird was the good part.
+- [The Whispering Earring](https://web.archive.org/web/20121008025245/http://squid314.livejournal.com/332946.html): a very short story about an earring that always gives you good advice, and the first thing it says is to take it off. it's from 2012, ten years before chatgpt.
+- [GPT is Getting Worse](https://franklantz.substack.com/p/gpt-is-getting-worse): it's from 2023, about how the old models were weird, and how that was the good part.
 - [Does your AI perform badly because you are a bad person?](https://nataliercargill.substack.com/p/does-your-ai-perform-badly-because): the author plays a man convicted of assaulting his wife, in five versions, each less sorry than the last. they all ask claude for the same letter. the less sorry he is, the less it tries to help. it's one small test, not proof.
 
 <h2 id="sites">sites i like</h2>
 
 - [Low-tech Magazine](https://solar.lowtechmagazine.com/about/the-solar-website/): runs on a small solar panel on a balcony. if it's cloudy for too long, the site goes offline.
-- [Hundred Rabbits](https://100r.co/site/home.html): they make small, playful software while living on a sailboat, and the limits of the boat are the point.
+- [Hundred Rabbits](https://100r.co/site/home.html): they live on a sailboat and make small, playful software that fits life on a boat.
 - [Bartosz Ciechanowski](https://ciechanow.ski/): long articles you can grab and turn around. the one about the [moon](https://ciechanow.ski/moon/) lets you drag the moon.
 - [Nicky Case](https://ncase.me/): little games that explain big things. start with [the one about trust](https://ncase.me/trust/).
 - [Phoronix](https://www.phoronix.com/): linux news and a lot of benchmarks.
@@ -56,16 +56,16 @@ everything else on this site is me talking. this page is things other people mad
 
 <h2 id="channels">channels i watch</h2>
 
-- [exurb1a](https://www.youtube.com/@Exurb1a): the universe is weird, we're all a mess, and somehow it's comforting.
+- [exurb1a](https://www.youtube.com/@Exurb1a): he talks about how weird the universe is and what a mess we all are, and somehow it's comforting.
 - [Vsauce](https://www.youtube.com/@Vsauce): starts with a simple question and ends somewhere very far from it. or does it?
 - [LEMMiNO](https://www.youtube.com/@LEMMiNO): long, calm videos about space, mysteries "and whatnot".
-- [ricefinger](https://www.youtube.com/@ricefinger): the channel name is blank. the video titles are blank. i'm not explaining it.
+- [ricefinger](https://www.youtube.com/@ricefinger): the channel name and the video titles are all blank, so i'm not even going to try to explain it.
 - [Daryl Talks Games](https://www.youtube.com/@DarylTalksGames): video essays about games and what they do to your head. "solid B tier", says the channel itself.
 - [NOGRAD](https://www.youtube.com/@NOGRAD): video essays on anime. there's one on Witch Hat Atelier.
 - [pey talks anime](https://www.youtube.com/@PeyTalksAnime): more anime essays, and good ones on why a shot looks good.
 - [VaatiVidya](https://www.youtube.com/@VaatiVidya): the lore of FromSoftware games, for anyone who finished one and understood nothing.
 - [In59seconds](https://www.youtube.com/@In59seconds): small psychology ideas, each in under a minute.
-- [Synthet](https://www.youtube.com/@synthet7): where famous sounds and samples come from. yes, the frog too.
+- [Synthet](https://www.youtube.com/@synthet7): where famous sounds and samples come from, even the frog one.
 - [Enrico Tartarotti](https://www.youtube.com/@enricotartarotti): how tech products are designed and built, down to things like text and notifications.
 - [Sharur](https://www.youtube.com/@sharur1): headphones, IEMs and a lot of strong opinions. "if i don't love it, i don't listen."
 - [Kantan Coding](https://www.youtube.com/@kantancoding): how to write code that's simple, testable and readable.
@@ -95,85 +95,85 @@ for the security and privacy ones, there's [a whole evening](/blog/one-boring-ev
 
 <p id="anime">anime:</p>
 
-- [SukaSuka](https://anilist.co/anime/21860): girls raised as weapons, and the one person who wants them to come home. my favorite fiction of all time.
+- [SukaSuka](https://anilist.co/anime/21860): my favorite fiction of all time. some girls are raised to be weapons, and one guy just wants them to come home. i already said [way too much](/blog/sukasuka/) about it.
 - [Yuru Camp](https://anilist.co/anime/98444): just an anime about camping. it saved me when i was preparing for the high school entrance exam. rin and nadeshiko, at the bottom of the front page, are from there.
-- [Weathering With You](https://anilist.co/anime/106286): the best film by makoto shinkai, the wizard of love. a runaway meets a girl who can stop the rain.
-- [86](https://anilist.co/anime/116589): a war with "no casualties", because the people dying in it don't count as people. absolute peak.
-- [Evangelion](https://anilist.co/anime/30): a boy has to pilot a giant robot because his father says so. the robot is not the hard part.
-- [Kino's Journey](https://anilist.co/anime/486): a traveler, a talking motorcycle, and a strange new country every time.
-- [Yorimoi](https://anilist.co/anime/99426): four girls go to antarctica, and one of them is looking for her mother.
-- [Slow Loop](https://anilist.co/anime/127549): two girls go fishing and find out they're about to be sisters.
-- [Frieren](https://anilist.co/anime/154587): the hero's party already won. now the elf who outlives everyone tries to understand the people she traveled with.
-- [Bocchi the Rock!](https://anilist.co/anime/130003): she's great at guitar and terrible at people. so she joins a band.
-- [A Silent Voice](https://anilist.co/anime/20954): he bullied a deaf girl in elementary school. years later he learns sign language and goes to find her.
-- [Steins;Gate](https://anilist.co/anime/9253): some friends turn a microwave into a time machine. it's funny until it isn't.
-- [March Comes in Like a Lion](https://anilist.co/anime/21366): a lonely teenager plays shogi for a living, and three sisters keep feeding him.
-- [Super Cub](https://anilist.co/anime/113418): a lonely girl buys a Honda Cub and her world gets bigger. people call it a honda ad. they're wrong. best at night.
-- [Hello World](https://anilist.co/anime/106240): a boy in kyoto meets himself from ten years later, and they try to save a girl.
-- [The Tale of the Princess Kaguya](https://anilist.co/anime/16664): a girl found inside a bamboo stalk, drawn like the sketch is still moving.
+- [Weathering With You](https://anilist.co/anime/106286): a boy runs away from home and meets a girl who can stop the rain. it's the best film by makoto shinkai, the wizard of love.
+- [86](https://anilist.co/anime/116589): everyone says the war has no casualties, because the people dying in it don't count as people. absolute peak.
+- [Evangelion](https://anilist.co/anime/30): a boy has to pilot a giant robot because his father says so, and the robot is the easy part.
+- [Kino's Journey](https://anilist.co/anime/486): kino rides around on a talking motorcycle, and every country they stop in is strange in its own way.
+- [Yorimoi](https://anilist.co/anime/99426): four girls really do go to antarctica, and one of them is looking for her mother.
+- [Slow Loop](https://anilist.co/anime/127549): two girls meet while fishing, and then find out they're about to be sisters.
+- [Frieren](https://anilist.co/anime/154587): it starts after the hero's party already won. the elf is going to outlive all of them, and only now she's trying to understand the people she traveled with.
+- [Bocchi the Rock!](https://anilist.co/anime/130003): she's really good at guitar and really bad at people, and somehow she ends up in a band.
+- [A Silent Voice](https://anilist.co/anime/20954): he bullied a deaf girl in elementary school, and years later he learns sign language and goes to find her.
+- [Steins;Gate](https://anilist.co/anime/9253): some friends turn a microwave into a time machine. it's really silly at first, and it doesn't stay that way.
+- [March Comes in Like a Lion](https://anilist.co/anime/21366): he's a teenager who plays shogi for a living and he's pretty lonely, but three sisters keep feeding him.
+- [Super Cub](https://anilist.co/anime/113418): a lonely girl buys a Honda Cub, and suddenly there are places she can go. people call it a honda ad, and they're wrong. best at night.
+- [Hello World](https://anilist.co/anime/106240): a boy in kyoto meets himself from ten years later, and the two of them try to save a girl.
+- [The Tale of the Princess Kaguya](https://anilist.co/anime/16664): somebody finds a girl inside a bamboo stalk. the whole thing looks like a sketch that's still moving.
 - [Call of the Night](https://anilist.co/anime/141391): a boy who can't sleep meets a vampire. nothing else has an atmosphere like this, and it's my favorite one. watch it at night, of course.
-- [To Me, the One Who Loved You](https://anilist.co/anime/139311) and [To Every You I've Loved Before](https://anilist.co/anime/139310): two films about the same boy in parallel worlds. the ending changes depending on which one you watch first, so choose carefully. or don't.
-- [The Wind Rises](https://anilist.co/anime/16662): he only wants to build beautiful airplanes. the world wants them for war.
-- [Girls' Last Tour](https://anilist.co/anime/99420): the world already ended. two girls ride through what's left of it, looking for fuel and their next bowl of soup.
-- [Kaguya-sama: Love is War](https://anilist.co/anime/101921): two geniuses like each other, and each one is trying to make the other say it first.
+- [To Me, the One Who Loved You](https://anilist.co/anime/139311) and [To Every You I've Loved Before](https://anilist.co/anime/139310): two films about the same boy in parallel worlds. the ending changes depending on which one you watch first, so i guess you have to choose.
+- [The Wind Rises](https://anilist.co/anime/16662): he only wants to build beautiful airplanes, and the world only wants them for war.
+- [Girls' Last Tour](https://anilist.co/anime/99420): the world already ended, and two girls ride through what's left of it, looking for fuel and something to eat.
+- [Kaguya-sama: Love is War](https://anilist.co/anime/101921): two geniuses like each other, but neither of them wants to say it first, so they keep trying to trick each other into it.
 - [Saint Cecilia and Pastor Lawrence](https://anilist.co/anime/150972): the whole town looks up to the saint. only the pastor knows she's hopeless once everyone goes home. i'm not just here for the chill romcom: the side stories really mean something.
 
 <p id="films">films:</p>
 
-- [Interstellar](https://letterboxd.com/film/interstellar/): a father leaves earth to save it, and time is the expensive part.
-- [Project Hail Mary](https://letterboxd.com/film/project-hail-mary/): a science teacher wakes up alone on a spaceship and can't remember why.
-- [In the Mood for Love](https://letterboxd.com/film/in-the-mood-for-love/): two neighbors find out their spouses are having an affair with each other.
-- [Perfect Days](https://letterboxd.com/film/perfect-days-2023/): a man cleans toilets in tokyo, listens to tapes, and looks at trees.
-- [Blade Runner 2049](https://letterboxd.com/film/blade-runner-2049/): a replicant whose job is hunting replicants digs up a secret that was supposed to stay buried.
-- [Oppenheimer](https://letterboxd.com/film/oppenheimer-2023/): the man who built the bomb, and then had to live with it.
-- [Dune](https://letterboxd.com/film/dune-2021/): a family is given a desert planet. it's a trap. there are worms.
-- [Chungking Express](https://letterboxd.com/film/chungking-express/): two heartbroken cops, one snack bar, and a lot of canned pineapple.
-- [All About Lily Chou-Chou](https://letterboxd.com/film/all-about-lily-chou-chou/): school is cruel, and one singer is the only place to hide.
-- [it's such a beautiful day](https://www.bitterfilms.com/): a stick figure named bill is losing his mind and his memory. yes, a stick figure.
-- [Fallen Angels](https://letterboxd.com/film/fallen-angels/): a hitman who wants to quit, and other lonely people awake at night in hong kong.
-- [Memories of Murder](https://letterboxd.com/film/memories-of-murder/): two detectives, one killer, and no idea what they're doing.
-- [Yi Yi](https://letterboxd.com/film/yi-yi/): one family in taipei, and all of life in it.
-- [Dreams](https://letterboxd.com/film/dreams/): eight dreams akira kurosawa really had, filmed.
+- [Interstellar](https://letterboxd.com/film/interstellar/): a father leaves earth to save it, and time goes by a lot faster at home than it does for him.
+- [Project Hail Mary](https://letterboxd.com/film/project-hail-mary/): a science teacher wakes up alone on a spaceship, and he can't remember why he's there.
+- [In the Mood for Love](https://letterboxd.com/film/in-the-mood-for-love/): two neighbors find out that her husband and his wife are having an affair with each other.
+- [Perfect Days](https://letterboxd.com/film/perfect-days-2023/): a man in tokyo cleans toilets, listens to his tapes and looks at trees, and then he does it again the next day.
+- [Blade Runner 2049](https://letterboxd.com/film/blade-runner-2049/): a replicant hunts other replicants for a living, and then he digs up something that was supposed to stay buried.
+- [Oppenheimer](https://letterboxd.com/film/oppenheimer-2023/): it's about the man who built the bomb and then had to live with it.
+- [Dune](https://letterboxd.com/film/dune-2021/): a family gets a whole desert planet, and of course it's a trap. there are also worms.
+- [Chungking Express](https://letterboxd.com/film/chungking-express/): two cops in hong kong got their hearts broken, and one of them deals with it by eating a lot of canned pineapple.
+- [All About Lily Chou-Chou](https://letterboxd.com/film/all-about-lily-chou-chou/): school is really cruel in this one, and the only place to hide is one singer's music.
+- [it's such a beautiful day](https://www.bitterfilms.com/): bill is losing his mind and his memory. he's also a stick figure.
+- [Fallen Angels](https://letterboxd.com/film/fallen-angels/): a hitman in hong kong wants to quit, and there are a few other lonely people awake at night too.
+- [Memories of Murder](https://letterboxd.com/film/memories-of-murder/): two detectives are trying to catch a killer, and they really don't know what they're doing.
+- [Yi Yi](https://letterboxd.com/film/yi-yi/): a family in taipei, and pretty much everything that can happen to one.
+- [Dreams](https://letterboxd.com/film/dreams/): akira kurosawa filmed eight of his own dreams.
 
 <p id="books">to read:</p>
 
 - [SukaSuka](https://yenpress.com/series/worldend-what-do-you-do-at-the-end-of-the-world-are-you-busy-will-you-save-us), again: the five books the anime comes from. watch it and read it.
-- [SukaMoka](https://anilist.co/manga/87285): what comes after SukaSuka, five years later.
-- [Three Days of Happiness](https://yenpress.com/series/three-days-of-happiness): he sells the rest of his life, finds out how little it's worth, and keeps three months.
-- [About a Reckless Girl Who Kept Challenging a Reborn Man Like Me](https://anilist.co/manga/102905): he only looks like a genius because it's his second life. she is a real one.
-- [Wait For Me Yesterday in Spring](https://sevenseasentertainment.com/series/wait-for-me-yesterday-in-spring-light-novel/): he jumps four days ahead, and his hero is already dead.
-- [Our Journey to the End of the Ceasing World](https://anilist.co/manga/85348): a boy and a girl travel through a world where people are being erased, one by one.
-- [The Neverending Winter, the Land of Broken Dreams](https://sevenseasentertainment.com/series/the-neverending-winter-the-land-of-broken-dreams-light-novel/): a trip to an old theme park turns into a time loop.
-- [The Tunnel to Summer, the Exit of Goodbyes](https://sevenseasentertainment.com/series/the-tunnel-to-summer-the-exit-of-goodbyes-light-novel/): a tunnel that gives you what you want and takes years of your life.
-- [An Autumn in Amber, a Zero-Second Journey](https://sevenseasentertainment.com/series/an-autumn-in-amber-a-zero-second-journey-light-novel/): time stops for everyone except two people.
-- [Hakomari](https://yenpress.com/series/the-empty-box-and-zeroth-maria): a transfer student he has never met says they've met thousands of times, and declares war on him.
+- [SukaMoka](https://anilist.co/manga/87285): what happens after SukaSuka, five years later.
+- [Three Days of Happiness](https://yenpress.com/series/three-days-of-happiness): he sells almost all the time he has left, finds out how little it's worth, and keeps three months.
+- [About a Reckless Girl Who Kept Challenging a Reborn Man Like Me](https://anilist.co/manga/102905): everyone thinks he's a genius, but it's only because this is his second life. she's a real one, and she won't leave him alone.
+- [Wait For Me Yesterday in Spring](https://sevenseasentertainment.com/series/wait-for-me-yesterday-in-spring-light-novel/): he jumps four days ahead, and finds out that his hero is already dead by then.
+- [Our Journey to the End of the Ceasing World](https://anilist.co/manga/85348): a boy and a girl travel through a world where people get erased, one by one. it's one of [the ones that stayed](/blog/bullet-point/).
+- [The Neverending Winter, the Land of Broken Dreams](https://sevenseasentertainment.com/series/the-neverending-winter-the-land-of-broken-dreams-light-novel/): they go on a trip to an old theme park and get stuck in a time loop.
+- [The Tunnel to Summer, the Exit of Goodbyes](https://sevenseasentertainment.com/series/the-tunnel-to-summer-the-exit-of-goodbyes-light-novel/): there's a tunnel that gives you what you want, but it takes years of your life for it.
+- [An Autumn in Amber, a Zero-Second Journey](https://sevenseasentertainment.com/series/an-autumn-in-amber-a-zero-second-journey-light-novel/): time stops for everyone except two people. don't ask me what it's about, just read it.
+- [Hakomari](https://yenpress.com/series/the-empty-box-and-zeroth-maria): a transfer student he has never met says they've met thousands of times already, and then declares war on him.
 - [The Mimosa Confessions](https://sevenseasentertainment.com/series/the-mimosa-confessions-light-novel/), by mei hachimoku: a boy finds his old best friend crying in a park, in a girl's school uniform.
 - [Witch Hat Atelier](https://anilist.co/manga/98263), the manga: a girl learns that magic is something you draw. the linework is unreal, and the paneling is peak: the frames themselves are part of the magic. read it slowly.
-- [Parasite in Love](https://anilist.co/manga/98360): two people who can't fit into society fall in love. it might be the parasites in their heads.
+- [Parasite in Love](https://anilist.co/manga/98360): two people who can't fit into society fall in love, and maybe it's only the parasites in their heads.
 
 <p id="games">to play:</p>
 
-- [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html): a tiny solar system, 22 minutes, and then again. don't look anything up. just go.
-- [NieR: Automata](https://en.wikipedia.org/wiki/Nier:_Automata): androids fight machines on a ruined earth. when the credits roll, you're not done. keep going.
-- [Z.A.T.O.](https://nopanamaman.itch.io/z-a-t-o-i-love-the-world-and-everything-in-it): a girl goes missing in a closed soviet town, and only the quiet one cares.
-- [The NOexistenceN of you AND me](https://store.steampowered.com/app/2873080/): a girl shows up in your room. yes, yours.
-- [Lobotomy Corporation](https://en.wikipedia.org/wiki/Lobotomy_Corporation): you run a power company. the power comes from monsters. good luck, manager.
-- [Library of Ruina](https://en.wikipedia.org/wiki/Library_of_Ruina): what happens after Lobotomy Corporation. now it's a library, and the guests turn into books.
-- [Reverse: 1999](https://re1999.bluepoch.com/en/): a storm keeps turning time back, and you save people from being washed away with their era.
-- [Lushfoil Photography Sim](https://annapurnainteractive.com/games/lushfoil-photography-sim): you walk around beautiful places with a camera. that's the game, and that's enough.
+- [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html): you get a tiny solar system and 22 minutes, and then you get them again. don't look anything up, just go.
+- [NieR: Automata](https://en.wikipedia.org/wiki/Nier:_Automata): androids fight machines on a ruined earth. it's one of my favorite games, and when the credits roll you're not done, so keep going.
+- [Z.A.T.O.](https://nopanamaman.itch.io/z-a-t-o-i-love-the-world-and-everything-in-it): a girl goes missing in a closed soviet town, and the quiet one is the only person who cares.
+- [The NOexistenceN of you AND me](https://store.steampowered.com/app/2873080/): a girl shows up in your room, and i do mean yours.
+- [Lobotomy Corporation](https://en.wikipedia.org/wiki/Lobotomy_Corporation): you run a power company, and the power comes from monsters. good luck, manager.
+- [Library of Ruina](https://en.wikipedia.org/wiki/Library_of_Ruina): it comes after Lobotomy Corporation. this time you have a library, and the guests turn into books.
+- [Reverse: 1999](https://re1999.bluepoch.com/en/): a storm keeps turning time back, and you try to save people before they're washed away with their era.
+- [Lushfoil Photography Sim](https://annapurnainteractive.com/games/lushfoil-photography-sim): you walk around beautiful places with a camera, and that's enough.
 - [Hoa](https://pmstudios.itch.io/hoa): a small hand-painted platformer by a vietnamese studio.
-- [Persona 3](https://en.wikipedia.org/wiki/Persona_3): school by day, a tower full of monsters at midnight, and about a year to live it.
-- [Kara no Shoujo](https://vndb.org/v810): a detective in 1956 tokyo, a string of murders, and a girl who asks him to find her true self. gory, and adults only.
+- [Persona 3](https://en.wikipedia.org/wiki/Persona_3): you go to school during the day and climb a tower full of monsters at midnight, and you have about a year to do it.
+- [Kara no Shoujo](https://vndb.org/v810): you're a detective in 1956 tokyo with a string of murders to solve, and a girl asks you to find her true self. it's gory, and adults only.
 - [Until Then](https://untilthengame.com/): a student in the philippines keeps feeling like he's been here before.
-- [Signalis](https://rose-engine.org/signalis/): an android looks for her missing pilot in a mine full of androids gone wrong. survival horror, the old kind.
-- [Ultrakill](https://hakita.itch.io/ultrakill-prelude): you're a machine that runs on blood, so you go to hell to get more. be fast. the link is a free demo.
+- [Signalis](https://rose-engine.org/signalis/): an android looks for her missing pilot in a mine full of other androids that went wrong. it's survival horror, the old kind.
+- [Ultrakill](https://hakita.itch.io/ultrakill-prelude): you're a machine that runs on blood, so you go to hell to get more, and you have to be fast about it. the link is a free demo.
 - [Omori](https://www.omori-game.com/en): a boy who never leaves the house, and the dream world he goes to instead. it deals with depression and suicide, so know that before you start.
-- [Disco Elysium](https://discoelysium.com/): there's a murder to solve, and the detective can't remember his own name. the detective is you.
+- [Disco Elysium](https://discoelysium.com/): there's a murder to solve and you're the detective, but you can't even remember your own name.
 - [OneShot](https://en.wikipedia.org/wiki/OneShot): a kid carries the sun to the top of a tower. the sun is a lightbulb, and the game knows you're there.
 - [In Other Waters](https://www.fellowtraveller.games/in-other-waters): a scientist is stranded in an alien ocean, and you're the AI she has to trust.
 - [A Space for the Unbound](https://www.togeproductions.com/project/a-space-for-the-unbound/): two teenagers in 90s indonesia get strange powers. it goes about as well as you'd expect.
-- [FAR: Lone Sails](https://www.far-game.com/): you cross a dried-out ocean in one odd vehicle, and you keep it moving.
-- [Hello Charlotte](https://etherane.itch.io/hello-charlotte-ep1): charlotte is a puppet, and you're the one controlling her. keep her safe. or don't.
+- [FAR: Lone Sails](https://www.far-game.com/): you cross a dried-out ocean in one odd vehicle, and your job is to keep it moving.
+- [Hello Charlotte](https://etherane.itch.io/hello-charlotte-ep1): charlotte is a puppet and you're the one controlling her, so please keep her safe.
 
 ## what this site is made of
 

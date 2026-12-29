@@ -6,8 +6,6 @@ if you learned about VPNs from ads, here's what you know: hackers live in the ca
 
 here's what a VPN actually does. your traffic goes to the VPN company first, and then to the internet.
 
-that's it. that's the product.
-
 ## what changes
 
 two things, and they're both real:
@@ -20,7 +18,7 @@ two things, and they're both real:
 - **torrents.** everyone sharing the same file can see your IP address. with a VPN they see the VPN's.
 - **blocked websites.** your provider can't block a website it can't see you opening. (it can try to block the VPN, but that's another fight.)
 
-that's the whole list. notice that "hackers in the cafe" isn't on it.
+"hackers in the cafe" isn't on the list.
 
 ## the cafe isn't that scary
 
@@ -36,7 +34,7 @@ your cookies are the same. your browser looks the same. your accounts have your 
 
 ## who's at the other end
 
-this is the part the ads skip. everything your internet provider used to see, the VPN company can see now. you didn't remove the person in the middle. you picked a new one, and you're paying them.
+this is the part the ads skip. everything your internet provider used to see, the VPN company can see now. there's still a person in the middle. you just picked this one yourself, and you're paying them.
 
 that can be a good trade, if you trust them more. but "we keep no logs" is a sentence on a website, and you can't check it from your chair. in 2017 a VPN company's records [helped the FBI find a man](https://www.theregister.com/2017/10/08/vpn_logs_helped_unmask_alleged_net_stalker_say_feds/) accused of stalking someone. i'm glad they did. it also means the records were there.
 

@@ -4,7 +4,7 @@ none of it happened. it still did something to me.
 
 when i was preparing for the high school entrance exam, i watched an anime about girls who go camping.
 
-that's the whole plot. they put up a tent. they eat noodles. the mountain looks nice. nobody saves the world.
+not much happens. they put up a tent. they eat noodles. the mountain looks nice. nobody saves the world.
 
 it saved me, though. i'm not saying it to be dramatic, that's just how i remember that time. and years later there's a [camp page](/camp/) on this site, and two of those girls are sitting at the bottom of the front page.
 

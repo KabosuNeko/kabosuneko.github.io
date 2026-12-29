@@ -103,10 +103,10 @@ async function loadCamps(from, meters) {
 }
 
 function verdict({ wind, days: [today] }) {
-    if (today.sum >= 5 || today.rain >= 60) return 'Rain is likely. Bring a tarp.';
-    if (today.min <= 8) return 'Cold night ahead. Pack a warmer bag.';
-    if (wind >= 35) return 'Windy. Look for a sheltered pitch.';
-    return 'Good night for a camp.';
+    if (today.sum >= 5 || today.rain >= 60) return 'rain is likely. bring a tarp.';
+    if (today.min <= 8) return 'cold night ahead. pack a warmer bag.';
+    if (wind >= 35) return 'windy. look for a sheltered pitch.';
+    return 'good night for a camp.';
 }
 
 function forecast(weather) {
@@ -130,7 +130,7 @@ function forecast(weather) {
 function osmFallback() {
     return el('p', {},
         'OpenStreetMap did not answer just now: its Overpass instances get busy. ',
-        link(`https://www.openstreetmap.org/#map=10/${place.roughLat}/${place.roughLon}`, 'Look it up on openstreetmap.org'),
+        link(`https://www.openstreetmap.org/#map=10/${place.roughLat}/${place.roughLon}`, 'look it up on openstreetmap.org'),
         '.');
 }
 
@@ -139,9 +139,9 @@ function campList(camps) {
     if (!camps?.length) {
         return [
             el('h2', { textContent: `Camp sites ${within}` }),
-            camps === undefined ? note('Looking for camp sites…')
+            camps === undefined ? note('looking for camp sites…')
                 : camps === null ? osmFallback()
-                    : note('Nothing mapped in OpenStreetMap at this radius. The map is thin outside cities.')
+                    : note('nothing mapped in OpenStreetMap at this radius. the map is thin outside cities.')
         ];
     }
     const rows = camps.map(({ name, km, url }) => {
@@ -160,14 +160,14 @@ function campList(camps) {
 function render(weather, camps) {
     if (!weather && !camps) {
         if (weather === null && camps === null) {
-            body.replaceChildren(note('Cannot reach the forecast right now.'), osmFallback());
+            body.replaceChildren(note('cannot reach the forecast right now.'), osmFallback());
         } else {
-            body.replaceChildren(note('Checking the sky…'));
+            body.replaceChildren(note('checking the sky…'));
         }
         return;
     }
     body.replaceChildren(
-        ...(weather ? forecast(weather) : weather === null ? [note('Cannot reach the forecast right now.')] : []),
+        ...(weather ? forecast(weather) : weather === null ? [note('cannot reach the forecast right now.')] : []),
         ...campList(camps),
         // Both licences require this line.
         el('p', { className: 'meta camp-credit' },
@@ -194,11 +194,11 @@ document.getElementById('campLocate').addEventListener('click', async () => {
     const current = ++run;
     place = null; // a radius change must wait for the new place
     body.ariaBusy = true;
-    body.replaceChildren(note('Looking for you…'));
+    body.replaceChildren(note('looking for you…'));
     const found = await locate().catch(() => null);
     if (current !== run) return; // the button was pressed again meanwhile
     if (!found) {
-        body.replaceChildren(note('Could not get your location.'));
+        body.replaceChildren(note('could not get your location.'));
         body.ariaBusy = false;
         return;
     }

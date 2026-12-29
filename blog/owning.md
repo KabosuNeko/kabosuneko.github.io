@@ -26,7 +26,7 @@ it's still illegal, though. "not stealing" and "allowed" are different words, an
 
 and this is where the line stops working for me. a store lying about the word "buy" is a problem between you and the store. the person who drew the thing, or wrote it, or spent five years making it alone, didn't write that button. they still have rent.
 
-so i don't think it's an excuse. i think it's a complaint, and a really good one.
+so to me it's a complaint, and a really good one.
 
 ## give me the file
 

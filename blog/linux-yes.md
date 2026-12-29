@@ -18,7 +18,7 @@ a normal person closed this at "100 pixels narrower". you're still here. maybe y
 
 on linux, it doesn't. don't like the taskbar? move it. remove it. write your own, badly, and then use it every day because it's yours. there's no "you can't change that", only "are you sure?".
 
-that's the whole pitch. it's a computer that acts like you own it.
+it's a computer that acts like you own it.
 
 ## it's less scary than they say
 

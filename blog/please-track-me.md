@@ -18,19 +18,13 @@ and hiding shows. [another 2018 study](https://www.usenix.org/conference/usenixs
 
 it's like wearing a ski mask to the supermarket. nobody sees your face, but everyone remembers you.
 
-even the way you move your mouse can help give you away: researchers have [spent years](https://arxiv.org/abs/2208.09061) telling people apart by it, mostly to check logins. there's no setting for "move the mouse like someone else".
-
 ## be boring
 
-i don't think you can disappear from the internet and still use it like a normal person. you can be less interesting, though, and that's a lot less work.
+and some of it you can't cover at all. even the way you move your mouse can help give you away: researchers have [spent years](https://arxiv.org/abs/2208.09061) telling people apart by it, mostly to check logins. there's no setting for "move the mouse like someone else".
+
+so i don't think you can disappear from the internet and still use it like a normal person. you can be less interesting, though, and that's a lot less work.
 
 Tor Browser is the serious version of this idea. it tries to make its users look alike, and even they [say](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) that making everyone identical is practically impossible.
-
-## when i pay for things
-
-paying is the one place where i still put in some effort. i use a virtual credit card and a phone wallet, so the shop [doesn't get](https://safety.google/pay/) my real card number.
-
-the phone wallet is google wallet. yes, google. in a post about privacy. go ahead, laugh.
 
 ## the part where i'm a hypocrite
 
@@ -38,7 +32,9 @@ being boring only works against websites that try to guess who you are. if you'r
 
 and i am logged in. i have gmail, i have discord, i have zalo, because that's where my friends and my family are. i could delete all of it and be very private and very alone.
 
-i'm fine with that trade. privacy isn't mandatory. i cut down whatever is easy to cut down, and i stop when it turns into a second job.
+paying is the one place where i still put in some effort. i use a virtual credit card and a phone wallet, so the shop [doesn't get](https://safety.google/pay/) my real card number. but the phone wallet is google wallet. yes, google. in a post about privacy. go ahead, laugh.
+
+i'm fine with all of that, though. privacy isn't mandatory. i cut down whatever is easy to cut down, and i stop when it turns into a second job.
 
 and one serious bit: if somebody is actually after you, because of your job, your government or an ex, "be boring" is not a plan. use Tor Browser, and get advice from people who do this for a living, like the EFF's [Surveillance Self-Defense](https://ssd.eff.org/).
 

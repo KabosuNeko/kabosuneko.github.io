@@ -32,7 +32,7 @@ that's what "nothing to hide" misses. daniel solove, a law professor who has wri
 
 ## the thing i said no to
 
-for me it was a whole operating system: HyperOS, the one xiaomi puts on its phones.
+those are all companies i only read about. the one that got to me was in my own pocket: HyperOS, the system xiaomi puts on its phones.
 
 every phone brand tracks you a bit these days, i know. xiaomi is just the worst of them, if you ask me. it came with a pile of bloat, and it felt like everything i did was being watched. that wasn't only a feeling: researchers who tested its older system, MIUI, found the phone [telling xiaomi](https://pmc.ncbi.nlm.nih.gov/articles/PMC9847909/) every time you open or close an app screen, and how long you had it open. even after they'd opted out of analytics.
 
