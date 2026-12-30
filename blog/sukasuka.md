@@ -1,5 +1,5 @@
 # are you busy? will you save us?
-2023-09-21, fiction
+2023-09-21, updated 2026, fiction
 about SukaSuka. probably nobody is going to read this, so i'm going to say all of it.
 
 the full title is *What Do You Do at the End of the World? Are You Busy? Will You Save Us?*
@@ -168,7 +168,13 @@ and she knows. she's still there enough to watch it happen.
 
 the people around her can't do anything either. there's no monster to hit. they call her by her name, and they stay close, and they learn to be happy with today.
 
-she isn't allowed to fight anymore, so she isn't a soldier now. for the first time nobody needs anything from her. what are you, when you can't do the thing you were for? people find out when they get sick, or get fired, or get old. somebody always taught them the answer was "nothing".
+when people talk about scary illnesses, they usually mean cancer, or kidney failure, or a stroke, or a heart that stops one night. those scare me too. but the one that scares me the most is alzheimer's.
+
+i have a friend whose grandmother has it. my friend tried everything she could, and there was nothing she could do that would make her grandmother better. it was really hard on her. you can love somebody that much, and be right there next to them, and it still doesn't stop.
+
+maybe i'm thinking too much, idk. this is an anime, and what my friend is going through is real, and i don't want to pretend they're the same size. but when everybody is around Chtholly and nobody can help her, i think of my friend.
+
+Chtholly isn't allowed to fight anymore, so she isn't a soldier now. for the first time nobody needs anything from her. what are you, when you can't do the thing you were for? people find out when they get sick, or get fired, or get old. somebody always taught them the answer was "nothing".
 
 then Almita falls again, off the roof this time, on a night full of shooting stars. and Chtholly catches her. she knows what it costs, she'll lose more of herself. it was never about being a soldier, i guess.
 
