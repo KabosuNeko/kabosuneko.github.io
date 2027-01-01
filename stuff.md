@@ -117,6 +117,11 @@ for the security and privacy ones, there's [a whole evening](/blog/one-boring-ev
 - [Girls' Last Tour](https://anilist.co/anime/99420): the world already ended, and two girls ride through what's left of it, looking for fuel and something to eat.
 - [Kaguya-sama: Love is War](https://anilist.co/anime/101921): two geniuses like each other, but neither of them wants to say it first, so they keep trying to trick each other into it.
 - [Saint Cecilia and Pastor Lawrence](https://anilist.co/anime/150972): the whole town looks up to the saint. only the pastor knows she's hopeless once everyone goes home. i'm not just here for the chill romcom: the side stories really mean something.
+- [The Disappearance of Haruhi Suzumiya](https://anilist.co/anime/7311): a week before christmas, kyon gets to school and haruhi is gone, and nobody else remembers she was ever there. it comes after the series, so watch that first.
+- [Look Back](https://anilist.co/anime/174788): two girls draw manga together. one of them is really sure she's good at it, until she sees what the other one can draw.
+- [Toradora!](https://anilist.co/anime/4224): he looks scary and loves cleaning, she's tiny and carries a wooden sword. they each like the other one's best friend, so they agree to help each other out.
+- [Clannad](https://anilist.co/anime/2167): a boy who can't stand his town meets a girl who's repeating her last year of school. it keeps going after they graduate, in [After Story](https://anilist.co/anime/4181), so don't stop at the first one.
+- [Erased](https://anilist.co/anime/21234): he gets sent back to when he was a kid, and he has one more chance to save the girl in his class who was always alone.
 
 <p id="films">films:</p>
 
