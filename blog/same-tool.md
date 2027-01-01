@@ -14,6 +14,8 @@ but they sell the bike to everybody. it's the same bike. and the runner still ha
 
 they also know where they're going, and that's the bigger problem for me. when AI writes something wrong, it says it so confidently that i say thank you. somebody who's really good reads the same answer and goes "no". i don't have the "no". you can't download it, it takes years.
 
+and i think most of those years are just being bad at it. you write something terrible, it breaks, you spend the whole evening finding out why, and the next time you see that mistake you get a funny feeling in your stomach. that's where the "no" comes from. AI lets me skip that evening, and i'm really happy to skip it, and then i'm surprised that i don't have the feeling.
+
 [a study in Science](https://pubmed.ncbi.nlm.nih.gov/41570112/) looked at the code of about 160,000 programmers on github. with AI, the experienced ones got more done, and they even moved into new areas more easily. for the ones early in their career, there was no clear benefit. so it mostly helped the people who needed it least. lmao.
 
 i'm still going to use it. i'm faster than i was, and i get to finish things. but everybody got a bike at the same time, so the people who were ahead of me are still ahead of me, and now they're also on a bike.
